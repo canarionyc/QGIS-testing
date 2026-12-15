@@ -291,3 +291,4 @@ QGIS_projects/*/*_files/*
 *.svg
 tarea2.txt
 tarea2.md
+*.qgs

@@ -2,6 +2,12 @@
 	"folders": [
 		{
 			"path": "."
+		},
+		{
+			"path": "../PteZurita"
+		},
+		{
+			"path": "H:/My Drive/Botanical & Gardening"
 		}
 	],
 	"settings": {}

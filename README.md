@@ -64,3 +64,10 @@ C:\OSGeo4W\bin\python-qgis-ltr.bat QGIS_scripts\qgis_create_grouped_legend_layou
 - [Planes Insulares de Ordenación (datos.gob.es)](https://datos.gob.es/es/catalogo/a05003638-planes-insulares-de-ordenacion)
 - [IDECanarias WMS & Spatial Data](https://www.idecanarias.es/)
 - Technical agent environment settings, OSGeo4W suite command list, and runtime variables are documented in [AGENTS.md](file:///c:/dev/QGIS-testing/AGENTS.md).
+
+# PGO 2013
+
+## Clasificación del suelo 
+C:\dev\QGIS-testing\data\Santa Cruz de Tenerife\PGO_20150811\POP\pgo_sctf_po02\pgo_sctf_po02_0.jpg
+## Condiciones de edificabilidad
+C:\dev\QGIS-testing\data\Santa Cruz de Tenerife\PGO_20150811\TNP\pgo_sctf_nu02.pdf
