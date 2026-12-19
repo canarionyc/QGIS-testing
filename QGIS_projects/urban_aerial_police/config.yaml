@@ -1,0 +1,20 @@
+ortho:
+  primary_wms: https://idecan1.grafcan.es/ServicioWMS/OrtoUrb
+  primary_layer: OU
+  fallback_wms: https://idecan1.grafcan.es/ServicioWMS/OrtoExpress
+  fallback_layer: ortoexpress
+  wms_crs: EPSG:32628
+  output_crs: EPSG:4083
+  gsd_m: 0.125
+  tile_px: 2048
+  jpeg_quality: 90
+  workers: 4
+  timeout_s: 30
+  retries: 3
+  cache_dir: H:\My Drive\Programming & GIS\GIS & Mapping\data\ortho_cache\grafcan_ou_125mm
+
+aois:
+  el_fraile:
+    crs: EPSG:4083
+    bbox: [335800, 3100200, 338500, 3101800]
+    output_cog: ElFraile_Orto_125mm_4083.cog.tif
