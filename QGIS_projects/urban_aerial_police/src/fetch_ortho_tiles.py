@@ -32,46 +32,66 @@ ogr.UseExceptions()
 osr.UseExceptions()
 
 
+def _parse_scalar(val: str):
+    unquoted = val.strip("'\"")
+    low = unquoted.lower()
+    if low == "true":
+        return True
+    if low == "false":
+        return False
+    if val.startswith("[") and val.endswith("]"):
+        items = [x.strip().strip("'\"") for x in val[1:-1].split(",") if x.strip()]
+        return [_parse_scalar(x) for x in items]
+    try:
+        if unquoted.isdigit() or (unquoted.startswith("-") and unquoted[1:].isdigit()):
+            return int(unquoted)
+        return float(unquoted)
+    except ValueError:
+        return unquoted
+
+
 def _parse_simple_yaml(text: str) -> Dict:
-    """Minimal fallback parser for flat/2-level YAML configs if PyYAML is absent."""
+    """Minimal fallback parser for nested dicts, scalars, and '- item' lists if PyYAML is absent."""
     root: Dict = {}
-    stack: List[Tuple[int, Dict]] = [(-1, root)]
+    stack: List[Tuple[int, object, Optional[str]]] = [(-1, root, None)]
     for raw_line in text.splitlines():
         line = raw_line.split("#", 1)[0].rstrip()
         if not line.strip():
             continue
         indent = len(line) - len(line.lstrip(" "))
         stripped = line.strip()
+        while stack and indent <= stack[-1][0]:
+            stack.pop()
+        if stripped.startswith("- "):
+            item_val = _parse_scalar(stripped[2:].strip())
+            parent_obj = stack[-1][1]
+            parent_key = stack[-1][2]
+            if isinstance(parent_obj, list):
+                parent_obj.append(item_val)
+            elif isinstance(parent_obj, dict) and parent_key is not None:
+                # Convert empty dict placeholder into a list on first '- ' item
+                parent_container = stack[-2][1] if len(stack) >= 2 else root
+                if isinstance(parent_container, dict) and parent_container.get(parent_key) == {}:
+                    new_list: List = [item_val]
+                    parent_container[parent_key] = new_list
+                    stack[-1] = (stack[-1][0], new_list, parent_key)
+                else:
+                    parent_obj.setdefault("_items", []).append(item_val)
+            continue
         if ":" not in stripped:
             continue
         key, val = stripped.split(":", 1)
         key = key.strip()
         val = val.strip()
-        while stack and indent <= stack[-1][0]:
-            stack.pop()
         parent = stack[-1][1]
+        if not isinstance(parent, dict):
+            continue
         if val == "":
             node: Dict = {}
             parent[key] = node
-            stack.append((indent, node))
-        elif val.startswith("[") and val.endswith("]"):
-            items = [x.strip().strip("'\"") for x in val[1:-1].split(",") if x.strip()]
-            parsed = []
-            for item in items:
-                try:
-                    parsed.append(int(item) if "." not in item else float(item))
-                except ValueError:
-                    parsed.append(item)
-            parent[key] = parsed
+            stack.append((indent, node, key))
         else:
-            unquoted = val.strip("'\"")
-            try:
-                if unquoted.isdigit():
-                    parent[key] = int(unquoted)
-                else:
-                    parent[key] = float(unquoted)
-            except ValueError:
-                parent[key] = unquoted
+            parent[key] = _parse_scalar(val)
     return root
 
 
@@ -416,6 +436,82 @@ def assemble_cog(
                     pass
 
 
+def build_cascading_vrt(vrt_cfg: Dict) -> int:
+    """Build an atomic multi-tier cascading GDAL VRT and RGBA-safe external overviews.
+
+    Tiers are ordered lowest priority -> highest priority so GDAL places sharper
+    or newer tiles on top (Painter's order) while leaving uncached gaps transparent.
+    """
+    output_vrt = str(vrt_cfg["output_vrt"])
+    resolution = str(vrt_cfg.get("resolution", "highest"))
+    add_alpha = bool(vrt_cfg.get("add_alpha", True))
+    build_overviews = bool(vrt_cfg.get("build_overviews", True))
+    overview_levels = [int(lv) for lv in vrt_cfg.get("overview_levels", [2, 4, 8, 16, 32])]
+    cache_tiers = [str(p) for p in vrt_cfg.get("cache_tiers", [])]
+
+    all_tiles: List[str] = []
+    print("\n=== Cascading VRT Engine ===")
+    for tier_dir in cache_tiers:
+        tier_name = os.path.basename(os.path.normpath(tier_dir))
+        if not os.path.isdir(tier_dir):
+            print(f"  Tier '{tier_name}': 0 tiles (folder not created yet)")
+            continue
+        tier_tiles = sorted(
+            os.path.join(tier_dir, fn)
+            for fn in os.listdir(tier_dir)
+            if fn.lower().endswith(".tif")
+            and not fn.lower().endswith(".tmp.tif")
+            and not fn.lower().endswith(".ovr")
+        )
+        print(f"  Tier '{tier_name}': {len(tier_tiles)} tiles")
+        all_tiles.extend(tier_tiles)
+
+    if not all_tiles:
+        print("  No cached tiles found across configured tiers; skipping VRT build.")
+        return 0
+
+    os.makedirs(os.path.dirname(os.path.abspath(output_vrt)), exist_ok=True)
+    tmp_vrt = f"{output_vrt}.tmp.vrt"
+    ovr_path = f"{output_vrt}.ovr"
+    t0 = time.time()
+    try:
+        opts = gdal.BuildVRTOptions(resolution=resolution, addAlpha=add_alpha)
+        ds = gdal.BuildVRT(tmp_vrt, all_tiles, options=opts)
+        if ds is None:
+            raise RuntimeError(f"gdal.BuildVRT returned None for {tmp_vrt}")
+        ds.FlushCache()
+        ds = None
+        os.replace(tmp_vrt, output_vrt)
+    finally:
+        if os.path.exists(tmp_vrt):
+            try:
+                os.remove(tmp_vrt)
+            except OSError:
+                pass
+
+    print(f"  VRT updated: {output_vrt} ({len(all_tiles)} tiles, resolution={resolution}, addAlpha={add_alpha})")
+
+    if build_overviews and overview_levels:
+        if os.path.exists(ovr_path):
+            os.remove(ovr_path)
+        t_ov = time.time()
+        # Use DEFLATE (never JPEG) on 4-band RGBA VRTs to preserve clean alpha transparency.
+        gdal.SetConfigOption("COMPRESS_OVERVIEW", "DEFLATE")
+        gdal.SetConfigOption("PREDICTOR_OVERVIEW", "2")
+        gdal.SetConfigOption("TILED_OVERVIEW", "YES")
+        gdal.SetConfigOption("NUM_THREADS", "ALL_CPUS")
+        vrt_ds = gdal.Open(output_vrt, gdal.GA_ReadOnly)
+        if vrt_ds is None:
+            raise RuntimeError(f"Could not reopen VRT for overviews: {output_vrt}")
+        vrt_ds.BuildOverviews("AVERAGE", overview_levels)
+        vrt_ds = None
+        ovr_mb = os.path.getsize(ovr_path) / (1024 * 1024) if os.path.exists(ovr_path) else 0.0
+        print(f"  Overviews ready in {time.time() - t_ov:.1f}s | levels={overview_levels} | .ovr={ovr_mb:.1f} MB")
+
+    print(f"  VRT total time: {time.time() - t0:.1f}s")
+    return len(all_tiles)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch GRAFCAN WMS orthophoto tiles and build a local COG.")
     parser.add_argument("--config", default="config.yaml", help="Path to YAML config file.")
@@ -427,10 +523,17 @@ def main() -> int:
     parser.add_argument("--buffer", type=float, default=50.0, help="Buffer in meters for --vector mode.")
     parser.add_argument("--out-cog", default=None, help="Output Cloud-Optimized GeoTIFF path.")
     parser.add_argument("--no-cog", action="store_true", help="Only populate tile cache without assembling a COG.")
+    parser.add_argument("--no-vrt", action="store_true", help="Skip auto-updating the cascading VRT after downloading.")
+    parser.add_argument("--rebuild-vrt-only", action="store_true", help="Rebuild cascading VRT from existing caches and exit.")
     parser.add_argument("--workers", type=int, default=None, help="Override concurrent download threads.")
     args = parser.parse_args()
 
     cfg = load_config(args.config)
+    if args.rebuild_vrt_only:
+        if "vrt" not in cfg:
+            parser.error("config.yaml does not contain a 'vrt' section.")
+        build_cascading_vrt(cfg["vrt"])
+        return 0
     ortho_cfg = dict(cfg["ortho"])
     if args.workers is not None:
         ortho_cfg["workers"] = args.workers
@@ -516,6 +619,9 @@ def main() -> int:
         assemble_cog(tile_paths, out_cog, clip_bbox_out, output_crs, gsd_m, jpeg_quality)
         cog_mb = os.path.getsize(out_cog) / (1024 * 1024)
         print(f"COG ready in {time.time() - t1:.1f}s | size={cog_mb:.1f} MB | total={time.time() - t0:.1f}s")
+
+    if not args.no_vrt and cfg.get("vrt"):
+        build_cascading_vrt(cfg["vrt"])
 
     return 0
 

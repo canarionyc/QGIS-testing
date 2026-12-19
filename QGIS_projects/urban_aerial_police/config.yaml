@@ -13,6 +13,17 @@ ortho:
   retries: 3
   cache_dir: H:\My Drive\Programming & GIS\GIS & Mapping\data\ortho_cache\grafcan_ou_125mm
 
+vrt:
+  output_vrt: H:\My Drive\Programming & GIS\GIS & Mapping\data\ortho_cache\grafcan_cascading_cache.vrt
+  resolution: highest
+  add_alpha: true
+  build_overviews: true
+  overview_levels: [2, 4, 8, 16, 32]
+  # Listed lowest priority -> highest priority (GDAL Painter's order: last overrides first).
+  cache_tiers:
+    - H:\My Drive\Programming & GIS\GIS & Mapping\data\ortho_cache\grafcan_oe_250mm
+    - H:\My Drive\Programming & GIS\GIS & Mapping\data\ortho_cache\grafcan_ou_125mm
+
 aois:
   el_fraile:
     crs: EPSG:4083
