@@ -44,9 +44,12 @@ stage2:
   neg_dilate_m: 10.0
   pu_neg_thresh: 0.30
   catastro_exclude_buffer_m: 2.5
-  prob_threshold: 0.65
-  min_area_m2: 12.0
-  max_area_m2: 1500.0
+  prob_threshold: 0.90
+  min_area_m2: 20.0
+  max_area_m2: 800.0
+  min_sam2_iou: 0.72
+  min_solidity: 0.68
+  min_rectangularity: 0.52
   max_catastro_overlap_pct: 30.0
   sam2_pad_m: 6.0
   sam2_max_crop_m: 96.0

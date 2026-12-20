@@ -265,55 +265,105 @@ def extract_candidate_blobs(
     patch_m: float,
     prob_threshold: float,
     min_area_m2: float,
-    max_blob_area_m2: float,
+    dense_cluster_thresh_m2: float,
     crs: str,
-) -> gpd.GeoDataFrame:
+) -> Tuple[gpd.GeoDataFrame, gpd.GeoDataFrame]:
+    """Extract DINO candidate blobs and preserve large dense clusters via peak splitting.
+
+    Returns:
+      - blobs_gdf: all connected components >= min_area_m2 (with is_dense_cluster flag)
+      - seeds_gdf: SAM 2.1 prompt seeds (1 per normal blob; local-maxima seeds inside dense clusters)
+    """
     cand_mask = (prob_map >= prob_threshold) & sr_mask & (~cat_excl_mask)
     num_lbl, labels, stats, _ = cv2.connectedComponentsWithStats(cand_mask.astype(np.uint8), connectivity=8)
 
     patch_area = patch_m * patch_m
-    records = []
+    blobs: List[Dict] = []
+    seeds: List[Dict] = []
+
+    # 5x5 dilation on 3.5 m/patch grid enforces ~14-17 m peak spacing inside dense clusters
+    dil_kernel = np.ones((5, 5), dtype=np.uint8)
+    prob_dil = cv2.dilate(prob_map.astype(np.float32), dil_kernel)
+    is_local_max = (prob_map >= prob_dil - 1e-6) & cand_mask
+
     for lbl in range(1, num_lbl):
         area_px = int(stats[lbl, cv2.CC_STAT_AREA])
         area_m2 = area_px * patch_area
-        if area_m2 < min_area_m2 or area_m2 > max_blob_area_m2:
+        if area_m2 < min_area_m2:
             continue
         x0 = int(stats[lbl, cv2.CC_STAT_LEFT])
         y0 = int(stats[lbl, cv2.CC_STAT_TOP])
         bw = int(stats[lbl, cv2.CC_STAT_WIDTH])
         bh = int(stats[lbl, cv2.CC_STAT_HEIGHT])
         sub_lbl = (labels[y0 : y0 + bh, x0 : x0 + bw] == lbl)
-        sub_prob = prob_map[y0 : y0 + bh, x0 : x0 + bw][sub_lbl]
-        p_max = float(sub_prob.max())
-        p_mean = float(sub_prob.mean())
+        sub_prob_vals = prob_map[y0 : y0 + bh, x0 : x0 + bw][sub_lbl]
+        p_max = float(sub_prob_vals.max())
+        p_mean = float(sub_prob_vals.mean())
 
-        # Find peak patch world coord
         sub_p_full = np.where(sub_lbl, prob_map[y0 : y0 + bh, x0 : x0 + bw], -1.0)
         py_loc, px_loc = np.unravel_index(int(np.argmax(sub_p_full)), sub_p_full.shape)
         peak_x, peak_y = rasterio.transform.xy(tf_patch, y0 + py_loc, x0 + px_loc, offset="center")
 
-        # Polygonize blob
         sub_tf = tf_patch * rasterio.Affine.translation(x0, y0)
         geoms = [shape(g) for g, v in shapes(sub_lbl.astype(np.uint8), mask=sub_lbl, transform=sub_tf) if v == 1]
         if not geoms:
             continue
         geom = make_valid(unary_union(geoms))
-        records.append({
-            "blob_id": len(records) + 1,
+        is_dense = 1 if area_m2 > dense_cluster_thresh_m2 else 0
+        blob_id = len(blobs) + 1
+        blobs.append({
+            "blob_id": blob_id,
             "dino_area_m2": round(float(geom.area), 2),
             "dino_prob_max": round(p_max, 4),
             "dino_prob_mean": round(p_mean, 4),
+            "is_dense_cluster": is_dense,
             "peak_x": float(peak_x),
             "peak_y": float(peak_y),
             "geometry": geom,
         })
 
-    gdf = gpd.GeoDataFrame(records, crs=crs) if records else gpd.GeoDataFrame(
-        columns=["blob_id", "dino_area_m2", "dino_prob_max", "dino_prob_mean", "peak_x", "peak_y", "geometry"],
-        crs=crs,
-    )
-    print(f"\n[Phase 4a] Extracted {len(gdf)} DINO candidate blobs (thresh={prob_threshold}, area={min_area_m2}..{max_blob_area_m2} m2)")
-    return gdf
+        if is_dense == 0:
+            seeds.append({
+                "blob_id": blob_id,
+                "dino_area_m2": round(float(geom.area), 2),
+                "dino_prob_max": round(p_max, 4),
+                "dino_prob_mean": round(p_mean, 4),
+                "from_dense_cluster": 0,
+                "peak_x": float(peak_x),
+                "peak_y": float(peak_y),
+                "geometry": geom,
+            })
+        else:
+            # Subdivide dense cluster into local-maxima prompts so SAM 2.1 catches individual structures
+            sub_peaks = is_local_max[y0 : y0 + bh, x0 : x0 + bw] & sub_lbl
+            pys, pxs = np.nonzero(sub_peaks)
+            if len(pys) == 0:
+                pys, pxs = np.array([py_loc]), np.array([px_loc])
+            # Cap at top 80 peaks per cluster by probability to keep runtime crisp
+            peak_probs = prob_map[y0 + pys, x0 + pxs]
+            order = np.argsort(-peak_probs)[:80]
+            half_box = max(patch_m * 2.2, 8.0)
+            for oi in order:
+                wx, wy = rasterio.transform.xy(tf_patch, int(y0 + pys[oi]), int(x0 + pxs[oi]), offset="center")
+                p_box = box(wx - half_box, wy - half_box, wx + half_box, wy + half_box)
+                seeds.append({
+                    "blob_id": blob_id,
+                    "dino_area_m2": round(float(geom.area), 2),
+                    "dino_prob_max": round(float(peak_probs[oi]), 4),
+                    "dino_prob_mean": round(p_mean, 4),
+                    "from_dense_cluster": 1,
+                    "peak_x": float(wx),
+                    "peak_y": float(wy),
+                    "geometry": p_box,
+                })
+
+    blob_cols = ["blob_id", "dino_area_m2", "dino_prob_max", "dino_prob_mean", "is_dense_cluster", "peak_x", "peak_y", "geometry"]
+    seed_cols = ["blob_id", "dino_area_m2", "dino_prob_max", "dino_prob_mean", "from_dense_cluster", "peak_x", "peak_y", "geometry"]
+    blobs_gdf = gpd.GeoDataFrame(blobs, crs=crs) if blobs else gpd.GeoDataFrame(columns=blob_cols, crs=crs)
+    seeds_gdf = gpd.GeoDataFrame(seeds, crs=crs) if seeds else gpd.GeoDataFrame(columns=seed_cols, crs=crs)
+    n_dense = int((blobs_gdf["is_dense_cluster"] == 1).sum()) if len(blobs_gdf) else 0
+    print(f"\n[Phase 4a] Blobs={len(blobs_gdf)} (dense_clusters={n_dense} > {dense_cluster_thresh_m2:.0f} m2) | SAM2 seeds={len(seeds_gdf)} (thresh={prob_threshold})")
+    return blobs_gdf, seeds_gdf
 
 
 def refine_with_sam2(
@@ -324,13 +374,17 @@ def refine_with_sam2(
     max_crop_m: float,
     min_area_m2: float,
     max_area_m2: float,
+    min_sam2_iou: float,
+    min_solidity: float,
+    min_rectangularity: float,
     device: str,
 ) -> gpd.GeoDataFrame:
+    empty_cols = [
+        "det_id", "blob_id", "area_m2", "dino_prob_max", "dino_prob_mean",
+        "sam2_iou", "solidity", "rectangularity", "geometry",
+    ]
     if len(blobs_gdf) == 0:
-        return gpd.GeoDataFrame(
-            columns=["det_id", "blob_id", "area_m2", "dino_prob_max", "dino_prob_mean", "sam2_iou", "geometry"],
-            crs=blobs_gdf.crs,
-        )
+        return gpd.GeoDataFrame(columns=empty_cols, crs=blobs_gdf.crs)
 
     t0 = time.time()
     print(f"\n[Phase 4b] Loading SAM 2.1 model: {sam2_model_id} ...")
@@ -419,11 +473,16 @@ def refine_with_sam2(
                 cand_masks = masks_list[0][0].numpy()
                 iou_scores = outputs.iou_scores[0, 0].float().cpu().numpy()
 
-                # Pick highest-IoU mask whose polygon area is realistic for a building
+                # Pick highest-IoU mask satisfying area, IoU, and building-shape filters
                 order = np.argsort(-iou_scores)
                 chosen_geom = None
                 chosen_iou = 0.0
+                chosen_sol = 0.0
+                chosen_rect = 0.0
                 for mi in order:
+                    iou_val = float(iou_scores[mi])
+                    if iou_val < min_sam2_iou:
+                        continue
                     m = (cand_masks[mi] > 0).astype(np.uint8)
                     if m.sum() == 0:
                         continue
@@ -432,10 +491,19 @@ def refine_with_sam2(
                         continue
                     poly = make_valid(unary_union(geoms)).simplify(0.25, preserve_topology=True)
                     poly = make_valid(poly)
-                    if min_area_m2 <= poly.area <= max_area_m2:
-                        chosen_geom = poly
-                        chosen_iou = float(iou_scores[mi])
-                        break
+                    if not (min_area_m2 <= poly.area <= max_area_m2):
+                        continue
+                    hull_area = max(poly.convex_hull.area, 1e-6)
+                    mrr_area = max(poly.minimum_rotated_rectangle.area, 1e-6)
+                    sol = float(poly.area / hull_area)
+                    rect = float(poly.area / mrr_area)
+                    if sol < min_solidity or rect < min_rectangularity:
+                        continue
+                    chosen_geom = poly
+                    chosen_iou = iou_val
+                    chosen_sol = sol
+                    chosen_rect = rect
+                    break
 
                 if chosen_geom is None:
                     continue
@@ -443,10 +511,13 @@ def refine_with_sam2(
                 detections.append({
                     "det_id": len(detections) + 1,
                     "blob_id": int(row["blob_id"]),
+                    "from_dense_cluster": int(row.get("from_dense_cluster", 0)),
                     "area_m2": round(float(chosen_geom.area), 2),
                     "dino_prob_max": float(row["dino_prob_max"]),
                     "dino_prob_mean": float(row["dino_prob_mean"]),
                     "sam2_iou": round(chosen_iou, 4),
+                    "solidity": round(chosen_sol, 3),
+                    "rectangularity": round(chosen_rect, 3),
                     "geometry": chosen_geom,
                 })
 
@@ -459,10 +530,7 @@ def refine_with_sam2(
 
     print(f"  SAM 2.1 refinement finished in {time.time() - t0:.1f}s | kept={len(detections)}")
     if not detections:
-        return gpd.GeoDataFrame(
-            columns=["det_id", "blob_id", "area_m2", "dino_prob_max", "dino_prob_mean", "sam2_iou", "geometry"],
-            crs=blobs_gdf.crs,
-        )
+        return gpd.GeoDataFrame(columns=empty_cols, crs=blobs_gdf.crs)
     return gpd.GeoDataFrame(detections, crs=blobs_gdf.crs)
 
 
@@ -498,6 +566,13 @@ def main() -> int:
     parser.add_argument("--dino-model", default=None)
     parser.add_argument("--sam2-model", default=None)
     parser.add_argument("--prob-threshold", type=float, default=None)
+    parser.add_argument("--min-sam2-iou", type=float, default=None)
+    parser.add_argument("--min-solidity", type=float, default=None)
+    parser.add_argument("--min-rectangularity", type=float, default=None)
+    parser.add_argument("--min-area", type=float, default=None)
+    parser.add_argument("--max-area", type=float, default=None)
+    parser.add_argument("--run-tag", default=None, help="Layer suffix so multiple thresholds coexist in one GeoPackage.")
+    parser.add_argument("--reuse-prob-tif", action="store_true", help="Reuse existing RoofProb GeoTIFF to skip Phases 2-3.")
     parser.add_argument("--skip-sam2", action="store_true")
     args = parser.parse_args()
 
@@ -523,33 +598,50 @@ def main() -> int:
     neg_dilate_m = float(s2.get("neg_dilate_m", 10.0))
     pu_neg_thresh = float(s2.get("pu_neg_thresh", 0.30))
     cat_excl_buf = float(s2.get("catastro_exclude_buffer_m", 2.5))
-    prob_threshold = args.prob_threshold if args.prob_threshold is not None else float(s2.get("prob_threshold", 0.65))
-    min_area_m2 = float(s2.get("min_area_m2", 12.0))
-    max_area_m2 = float(s2.get("max_area_m2", 1500.0))
+    prob_threshold = args.prob_threshold if args.prob_threshold is not None else float(s2.get("prob_threshold", 0.90))
+    min_area_m2 = args.min_area if args.min_area is not None else float(s2.get("min_area_m2", 20.0))
+    max_area_m2 = args.max_area if args.max_area is not None else float(s2.get("max_area_m2", 800.0))
+    min_sam2_iou = args.min_sam2_iou if args.min_sam2_iou is not None else float(s2.get("min_sam2_iou", 0.72))
+    min_solidity = args.min_solidity if args.min_solidity is not None else float(s2.get("min_solidity", 0.68))
+    min_rectangularity = args.min_rectangularity if args.min_rectangularity is not None else float(s2.get("min_rectangularity", 0.52))
+    run_tag = args.run_tag or f"p{int(round(prob_threshold*100))}_iou{int(round(min_sam2_iou*100))}_sol{int(round(min_solidity*100))}"
+    blob_layer = f"dino_blobs_{run_tag}"
+    sam2_layer = f"sam2_{run_tag}"
     max_cat_ov_pct = float(s2.get("max_catastro_overlap_pct", 30.0))
     sam2_pad_m = float(s2.get("sam2_pad_m", 6.0))
     sam2_max_crop_m = float(s2.get("sam2_max_crop_m", 96.0))
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    print(f"=== Stage 2 CV Pipeline | device={device} | AOI={args.aoi} ===")
+    print(f"=== Stage 2 CV Pipeline | device={device} | AOI={args.aoi} | tag={run_tag} ===")
     print(f"  COG: {cog_path}")
     print(f"  DINO: {dino_model_id}")
     print(f"  SAM 2.1: {sam2_model_id} (skip={args.skip_sam2})")
+    print(f"  Filters: prob>={prob_threshold} | area={min_area_m2}..{max_area_m2} m2 | iou>={min_sam2_iou} | sol>={min_solidity} | rect>={min_rectangularity}")
+    print(f"  Layers: {blob_layer}, {sam2_layer}")
 
-    # Peek patch_size from AutoConfig via lightweight read
-    from transformers import AutoConfig
-    dino_cfg = AutoConfig.from_pretrained(dino_model_id)
-    patch_size = int(getattr(dino_cfg, "patch_size", 14))
-
-    # [Phase 1] Load COG downsampled for DINO + vector layers
+    reuse_prob = bool(args.reuse_prob_tif and os.path.exists(out_prob_tif))
     print("\n[Phase 1] Loading COG, CLA.shp, and Catastro INSPIRE ...")
     with rasterio.open(cog_path) as src:
         cog_bounds = src.bounds
         cog_crs = str(src.crs)
-        img_w, img_h, wp, hp, _, tf_patch, patch_m = compute_patch_grid(cog_bounds, dino_gsd_m, patch_size)
-        rgb = src.read([1, 2, 3], out_shape=(3, img_h, img_w), resampling=Resampling.bilinear)
-        img_rgb = np.transpose(rgb, (1, 2, 0))
-    print(f"  Downsampled image: {img_w}x{img_h} px (~{dino_gsd_m} m/px) -> patch grid {wp}x{hp} ({patch_m:.2f} m/patch)")
+
+    if reuse_prob:
+        with rasterio.open(out_prob_tif) as psrc:
+            prob_map = psrc.read(1).astype(np.float32)
+            tf_patch = psrc.transform
+            hp, wp = prob_map.shape
+            patch_m = abs(float(tf_patch.a))
+        img_rgb = None
+        print(f"  Reusing existing RoofProb TIF: {out_prob_tif} ({wp}x{hp}, {patch_m:.2f} m/patch)")
+    else:
+        from transformers import AutoConfig
+        dino_cfg = AutoConfig.from_pretrained(dino_model_id)
+        patch_size = int(getattr(dino_cfg, "patch_size", 14))
+        with rasterio.open(cog_path) as src:
+            img_w, img_h, wp, hp, _, tf_patch, patch_m = compute_patch_grid(cog_bounds, dino_gsd_m, patch_size)
+            rgb = src.read([1, 2, 3], out_shape=(3, img_h, img_w), resampling=Resampling.bilinear)
+            img_rgb = np.transpose(rgb, (1, 2, 0))
+        print(f"  Downsampled image: {img_w}x{img_h} px (~{dino_gsd_m} m/px) -> patch grid {wp}x{hp} ({patch_m:.2f} m/patch)")
 
     aoi_box = box(cog_bounds.left, cog_bounds.bottom, cog_bounds.right, cog_bounds.top)
     cla_gdf = gpd.read_file(cla_shp).to_crs(cog_crs)
@@ -606,23 +698,25 @@ def main() -> int:
         dtype=np.uint8,
     ).astype(bool)
 
-    # [Phase 2] DINO dense patch embeddings
-    feats, _, _ = extract_dino_embeddings(
-        img_rgb=img_rgb,
-        model_id=dino_model_id,
-        win_px_req=dino_win_px,
-        stride_px_req=dino_stride_px,
-        batch_size=dino_batch_size,
-        device=device,
-    )
+    # [Phase 2 & 3] DINO dense patch embeddings + PU linear probe (skipped if reusing TIF)
+    if reuse_prob:
+        metrics = None
+        print("\n[Phase 2-3] Skipped (--reuse-prob-tif)")
+    else:
+        feats, _, _ = extract_dino_embeddings(
+            img_rgb=img_rgb,
+            model_id=dino_model_id,
+            win_px_req=dino_win_px,
+            stride_px_req=dino_stride_px,
+            batch_size=dino_batch_size,
+            device=device,
+        )
+        prob_map, metrics = train_pu_probe(feats, pos_mask, neg_pool_mask, pu_neg_thresh=pu_neg_thresh)
+        save_prob_tif(prob_map, out_prob_tif, tf_patch, cog_crs)
+        print(f"  Saved probability heatmap: {out_prob_tif}")
 
-    # [Phase 3] 2-round PU linear probe
-    prob_map, metrics = train_pu_probe(feats, pos_mask, neg_pool_mask, pu_neg_thresh=pu_neg_thresh)
-    save_prob_tif(prob_map, out_prob_tif, tf_patch, cog_crs)
-    print(f"  Saved probability heatmap: {out_prob_tif}")
-
-    # [Phase 4a] Extract unmapped candidate blobs
-    blobs_gdf = extract_candidate_blobs(
+    # [Phase 4a] Extract unmapped candidate blobs + dense-cluster seeds (non-destructive GPKG layers)
+    blobs_gdf, seeds_gdf = extract_candidate_blobs(
         prob_map=prob_map,
         sr_mask=sr_mask,
         cat_excl_mask=cat_excl_mask,
@@ -630,14 +724,12 @@ def main() -> int:
         patch_m=patch_m,
         prob_threshold=prob_threshold,
         min_area_m2=min_area_m2,
-        max_blob_area_m2=5000.0,
+        dense_cluster_thresh_m2=1500.0,
         crs=cog_crs,
     )
 
-    if os.path.exists(out_gpkg):
-        os.remove(out_gpkg)
     if len(blobs_gdf) > 0:
-        blobs_gdf.to_file(out_gpkg, layer="dino_candidate_blobs", driver="GPKG")
+        blobs_gdf.to_file(out_gpkg, layer=blob_layer, driver="GPKG")
 
     if args.skip_sam2:
         print(f"\nDone (--skip-sam2) in {time.time() - t_start:.1f}s")
@@ -646,12 +738,15 @@ def main() -> int:
     # [Phase 4b] SAM 2.1 refinement
     det_gdf = refine_with_sam2(
         cog_path=cog_path,
-        blobs_gdf=blobs_gdf,
+        blobs_gdf=seeds_gdf,
         sam2_model_id=sam2_model_id,
         pad_m=sam2_pad_m,
         max_crop_m=sam2_max_crop_m,
         min_area_m2=min_area_m2,
         max_area_m2=max_area_m2,
+        min_sam2_iou=min_sam2_iou,
+        min_solidity=min_solidity,
+        min_rectangularity=min_rectangularity,
         device=device,
     )
 
@@ -694,21 +789,26 @@ def main() -> int:
 
         det_gdf["det_id"] = np.arange(1, len(det_gdf) + 1)
         det_gdf["dino_model"] = dino_model_id
-        det_gdf.to_file(out_gpkg, layer="unmapped_buildings_sam2", driver="GPKG")
+        det_gdf["run_tag"] = run_tag
+        det_gdf.to_file(out_gpkg, layer=sam2_layer, driver="GPKG")
 
     # Summary stats
-    print("\n=== STAGE 2 SUMMARY ===")
+    print(f"\n=== STAGE 2 SUMMARY ({run_tag}) ===")
     print(f"Total runtime: {time.time() - t_start:.1f}s")
-    print(f"DINO 5-fold CV: ROC-AUC={metrics['auc']:.4f} | P={metrics['precision']:.4f} | R={metrics['recall']:.4f}")
-    print(f"DINO candidate blobs: {len(blobs_gdf)}")
-    print(f"SAM 2.1 unmapped detections: {len(det_gdf)}")
+    if metrics is not None:
+        print(f"DINO 5-fold CV: ROC-AUC={metrics['auc']:.4f} | P={metrics['precision']:.4f} | R={metrics['recall']:.4f}")
+    else:
+        print("DINO 5-fold CV: reused existing RoofProb GeoTIFF")
+    n_dense = int((blobs_gdf["is_dense_cluster"] == 1).sum()) if len(blobs_gdf) else 0
+    print(f"DINO candidate blobs: {len(blobs_gdf)} (dense_clusters={n_dense}) | SAM2 seeds={len(seeds_gdf)}")
+    print(f"SAM 2.1 unmapped detections ({sam2_layer}): {len(det_gdf)}")
     if len(det_gdf) > 0:
         print(f"Total detected area: {det_gdf['area_m2'].sum():.1f} m2")
         print("By ETIQUETA:", det_gdf["ETIQUETA"].fillna("NULL").value_counts().to_dict())
         centroids = det_gdf.geometry.centroid
-        srpt_cluster = ((centroids.x >= 336420) & (centroids.x <= 336720) & (centroids.y >= 3101300) & (centroids.y <= 3101620)).sum()
+        srpt_cluster = ((centroids.x >= 336350) & (centroids.x <= 336720) & (centroids.y >= 3101300) & (centroids.y <= 3101620)).sum()
         oval_c = ((centroids.x >= 335900) & (centroids.x <= 336350) & (centroids.y >= 3100250) & (centroids.y <= 3100720)).sum()
-        print(f"Inside NW SRPT-adjacent informal cluster (336420..336720, 3101300..3101620): {int(srpt_cluster)}")
+        print(f"Inside NW camping park (336350..336720, 3101300..3101620): {int(srpt_cluster)}")
         print(f"Inside Oval C (335900..336350, 3100250..3100720): {int(oval_c)}")
     print(f"Output GeoPackage: {out_gpkg}")
     print(f"Output RoofProb TIF: {out_prob_tif}")

@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis version="3.44.16-Solothurn" saveUser="tglla" saveDateTime="2026-12-20T03:44:47" projectname="" saveUserFull="Tomas Gonzalez">
+<qgis version="3.44.16-Solothurn" saveUser="tglla" saveDateTime="2026-12-20T04:11:18" projectname="" saveUserFull="Tomas Gonzalez">
   <homePath path=""/>
   <title></title>
   <transaction mode="Disabled"/>
@@ -35,35 +35,66 @@
     <customproperties>
       <Option/>
     </customproperties>
-    <layer-tree-layer checked="Qt::Checked" id="capa_116a184a_3195_4a0d_8dc8_4d45016cf094" legend_exp="" patch_size="-1,-1" name="ESTRELLA DEL SUR (LA)_37288177" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/CwToMI.gml|layername=capa" legend_split_behavior="0">
+    <layer-tree-group checked="Qt::Checked" groupLayer="" name="Stage 2 - Threshold Comparison" expanded="1">
+      <customproperties>
+        <Option/>
+      </customproperties>
+      <layer-tree-layer checked="Qt::Checked" id="Stage2_Strict_p90_c78d8067_125e_42cc_8d45_85942330a9da" legend_exp="" patch_size="-1,-1" name="Stage2_Strict_p90" providerKey="ogr" expanded="1" source="./Stage2_Unmapped_Detections.gpkg|layername=sam2_strict_p90" legend_split_behavior="0">
+        <customproperties>
+          <Option type="Map">
+            <Option type="bool" name="showFeatureCount" value="true"/>
+          </Option>
+        </customproperties>
+      </layer-tree-layer>
+      <layer-tree-layer checked="Qt::Unchecked" id="Stage2_Balanced_p80_c3565ceb_7c95_4fd6_bc0a_935074019bf2" legend_exp="" patch_size="-1,-1" name="Stage2_Balanced_p80" providerKey="ogr" expanded="1" source="./Stage2_Unmapped_Detections.gpkg|layername=sam2_balanced_p80" legend_split_behavior="0">
+        <customproperties>
+          <Option type="Map">
+            <Option type="bool" name="showFeatureCount" value="true"/>
+          </Option>
+        </customproperties>
+      </layer-tree-layer>
+      <layer-tree-layer checked="Qt::Unchecked" id="Stage2_Loose_p65_72b306de_aa82_4a60_8333_fc80f1fad20f" legend_exp="" patch_size="-1,-1" name="Stage2_Loose_p65" providerKey="ogr" expanded="1" source="./Stage2_Unmapped_Detections.gpkg|layername=sam2_loose_p65" legend_split_behavior="0">
+        <customproperties>
+          <Option type="Map">
+            <Option type="bool" name="showFeatureCount" value="true"/>
+          </Option>
+        </customproperties>
+      </layer-tree-layer>
+      <layer-tree-layer checked="Qt::Checked" id="Stage2_Dense_Clusters_p90_71a953b4_698d_4c08_9c72_67978b47ef73" legend_exp="" patch_size="-1,-1" name="Stage2_Dense_Clusters_p90" providerKey="ogr" expanded="1" source="./Stage2_Unmapped_Detections.gpkg|layername=dino_blobs_strict_p90|subset=&quot;is_dense_cluster&quot; = 1" legend_split_behavior="0">
+        <customproperties>
+          <Option type="Map">
+            <Option type="bool" name="showFeatureCount" value="true"/>
+          </Option>
+        </customproperties>
+      </layer-tree-layer>
+      <layer-tree-layer checked="Qt::Unchecked" id="Stage2_DINO_RoofProb_Heatmap_14a559a2_42e0_4b39_8180_5dcea6c419e5" legend_exp="" patch_size="-1,-1" name="Stage2_DINO_RoofProb_Heatmap" providerKey="gdal" expanded="1" source="./Stage2_DINO_RoofProb_4083.tif" legend_split_behavior="0">
+        <customproperties>
+          <Option/>
+        </customproperties>
+      </layer-tree-layer>
+    </layer-tree-group>
+    <layer-tree-layer checked="Qt::Unchecked" id="capa_116a184a_3195_4a0d_8dc8_4d45016cf094" legend_exp="" patch_size="-1,-1" name="ESTRELLA DEL SUR (LA)_37288177" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/CwToMI.gml|layername=capa" legend_split_behavior="0">
       <customproperties>
         <Option type="Map">
           <Option type="bool" name="showFeatureCount" value="true"/>
         </Option>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" id="capa_3f0334f0_09a5_4506_b85c_e5ba4ce257b4" legend_exp="" patch_size="-1,-1" name="Carretera General TF-66 La Estrella del Sur_243682083" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/ReHNNS.gml|layername=capa" legend_split_behavior="0">
+    <layer-tree-layer checked="Qt::Unchecked" id="capa_3f0334f0_09a5_4506_b85c_e5ba4ce257b4" legend_exp="" patch_size="-1,-1" name="Carretera General TF-66 La Estrella del Sur_243682083" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/ReHNNS.gml|layername=capa" legend_split_behavior="0">
       <customproperties>
         <Option type="Map">
           <Option type="bool" name="showFeatureCount" value="true"/>
         </Option>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" id="capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27" legend_exp="" patch_size="-1,-1" name="Estrella Del Sur, La_243746432" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/GFxcBJ.gml|layername=capa" legend_split_behavior="0">
+    <layer-tree-layer checked="Qt::Unchecked" id="capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27" legend_exp="" patch_size="-1,-1" name="Estrella Del Sur, La_243746432" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/GFxcBJ.gml|layername=capa" legend_split_behavior="0">
       <customproperties>
         <Option type="Map">
           <Option type="bool" name="showFeatureCount" value="true"/>
         </Option>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" id="capa_31acca86_649f_4a70_ad8b_da2da50e2d01" legend_exp="" patch_size="-1,-1" name="ESTRELLA DEL SUR (LA)_37288177" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/JxQAfn.gml|layername=capa" legend_split_behavior="0">
-      <customproperties>
-        <Option type="Map">
-          <Option type="bool" name="showFeatureCount" value="true"/>
-        </Option>
-      </customproperties>
-    </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" id="Stage2_AI_Unmapped_Buildings_e3259a36_8cd0_483c_9e9c_a918dfbdc68d" legend_exp="" patch_size="-1,-1" name="Stage2_AI_Unmapped_Buildings" providerKey="ogr" expanded="1" source="./Stage2_Unmapped_Detections.gpkg|layername=unmapped_buildings_sam2" legend_split_behavior="0">
+    <layer-tree-layer checked="Qt::Unchecked" id="capa_31acca86_649f_4a70_ad8b_da2da50e2d01" legend_exp="" patch_size="-1,-1" name="ESTRELLA DEL SUR (LA)_37288177" providerKey="ogr" expanded="1" source="../../../../Users/tglla/AppData/Local/Temp/JxQAfn.gml|layername=capa" legend_split_behavior="0">
       <customproperties>
         <Option type="Map">
           <Option type="bool" name="showFeatureCount" value="true"/>
@@ -126,7 +157,7 @@
         </Option>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" id="CLA_87da23f8_9ff1_4574_ba51_8e08311e7277" legend_exp="" patch_size="-1,-1" name="CLA" providerKey="ogr" expanded="1" source="H:\My Drive\Programming &amp; GIS\GIS &amp; Mapping\data\Arona\940609_pgo_ad_itpu-160906-221104-sipu_v02\02SIST\CLA.shp" legend_split_behavior="0">
+    <layer-tree-layer checked="Qt::Checked" id="CLA_87da23f8_9ff1_4574_ba51_8e08311e7277" legend_exp="" patch_size="-1,-1" name="CLA" providerKey="ogr" expanded="0" source="H:\My Drive\Programming &amp; GIS\GIS &amp; Mapping\data\Arona\940609_pgo_ad_itpu-160906-221104-sipu_v02\02SIST\CLA.shp" legend_split_behavior="0">
       <customproperties>
         <Option type="Map">
           <Option type="bool" name="showFeatureCount" value="true"/>
@@ -138,7 +169,7 @@
         <Option/>
       </customproperties>
     </layer-tree-layer>
-    <layer-tree-layer checked="Qt::Checked" id="OrtoExpress_Urbana_10_12_5_cm_pixel_0114ea6b_43e3_452c_b536_4869eee5e37e" legend_exp="" patch_size="-1,-1" name="OrtoExpress Urbana 10-12.5 cm/pixel" providerKey="wms" expanded="0" source="contextualWMSLegend=0&amp;crs=EPSG:32628&amp;dpiMode=7&amp;featureCount=10&amp;format=image/jpeg&amp;layers=OU&amp;styles&amp;tilePixelRatio=0&amp;url=https://idecan1.grafcan.es/ServicioWMS/OrtoUrb" legend_split_behavior="0">
+    <layer-tree-layer checked="Qt::Unchecked" id="OrtoExpress_Urbana_10_12_5_cm_pixel_0114ea6b_43e3_452c_b536_4869eee5e37e" legend_exp="" patch_size="-1,-1" name="OrtoExpress Urbana 10-12.5 cm/pixel" providerKey="wms" expanded="0" source="contextualWMSLegend=0&amp;crs=EPSG:32628&amp;dpiMode=7&amp;featureCount=10&amp;format=image/jpeg&amp;layers=OU&amp;styles&amp;tilePixelRatio=0&amp;url=https://idecan1.grafcan.es/ServicioWMS/OrtoUrb" legend_split_behavior="0">
       <customproperties>
         <Option/>
       </customproperties>
@@ -172,30 +203,37 @@
       <item>Catastro_Parcels_ElFraile_28c995c1_3cca_4757_89cb_c4bfdf5ccc54</item>
       <item>Stage0_SR_Buildings_Flagged_daa67b16_8993_4309_b94e_0f82587e09b8</item>
       <item>ElFraile_Orto_125mm_Local_COG_9d47dfb7_923a_472d_8aeb_23c39785a3a3</item>
-      <item>Stage2_AI_Unmapped_Buildings_e3259a36_8cd0_483c_9e9c_a918dfbdc68d</item>
       <item>capa_31acca86_649f_4a70_ad8b_da2da50e2d01</item>
       <item>capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27</item>
       <item>capa_3f0334f0_09a5_4506_b85c_e5ba4ce257b4</item>
       <item>capa_116a184a_3195_4a0d_8dc8_4d45016cf094</item>
+      <item>Stage2_Strict_p90_c78d8067_125e_42cc_8d45_85942330a9da</item>
+      <item>Stage2_Balanced_p80_c3565ceb_7c95_4fd6_bc0a_935074019bf2</item>
+      <item>Stage2_Loose_p65_72b306de_aa82_4a60_8333_fc80f1fad20f</item>
+      <item>Stage2_Dense_Clusters_p90_71a953b4_698d_4c08_9c72_67978b47ef73</item>
+      <item>Stage2_DINO_RoofProb_Heatmap_14a559a2_42e0_4b39_8180_5dcea6c419e5</item>
     </custom-order>
   </layer-tree-group>
   <snapping-settings enabled="0" scaleDependencyMode="0" tolerance="12" mode="2" type="1" minScale="0" maxScale="0" self-snapping="0" unit="1" intersection-snapping="0">
     <individual-layer-settings>
       <layer-setting enabled="0" tolerance="12" id="capa_b7d85822_f7e5_404d_87c1_51fa5e71bc49" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="gobcan_unidades_estadisticas_nucleos_fef131b4_932a_44dd_86f2_8948a2061737" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="CLA_87da23f8_9ff1_4574_ba51_8e08311e7277" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="capa_b623c128_499f_4fcf_8a58_7dde25e57962" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="Stage2_Loose_p65_72b306de_aa82_4a60_8333_fc80f1fad20f" type="1" minScale="0" maxScale="0" units="1"/>
       <layer-setting enabled="0" tolerance="12" id="capa_d872c31e_8d36_49c3_aed1_f7d9302d0a49" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="Stage2_AI_Unmapped_Buildings_e3259a36_8cd0_483c_9e9c_a918dfbdc68d" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="Catastro_Parcels_ElFraile_28c995c1_3cca_4757_89cb_c4bfdf5ccc54" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="capa_4da881e2_6d2a_4bc3_a8d4_781951e02638" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="capa_41bdeca1_eff3_438d_bf2b_b75844c1094e" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="capa_116a184a_3195_4a0d_8dc8_4d45016cf094" type="1" minScale="0" maxScale="0" units="1"/>
       <layer-setting enabled="0" tolerance="12" id="Stage0_SR_Buildings_Flagged_daa67b16_8993_4309_b94e_0f82587e09b8" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="capa_945163cb_f44e_4b36_90cd_9c2693a579bb" type="1" minScale="0" maxScale="0" units="1"/>
-      <layer-setting enabled="0" tolerance="12" id="capa_31acca86_649f_4a70_ad8b_da2da50e2d01" type="1" minScale="0" maxScale="0" units="1"/>
       <layer-setting enabled="0" tolerance="12" id="capa_3f0334f0_09a5_4506_b85c_e5ba4ce257b4" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="gobcan_unidades_estadisticas_nucleos_fef131b4_932a_44dd_86f2_8948a2061737" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="Stage2_Strict_p90_c78d8067_125e_42cc_8d45_85942330a9da" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="Stage2_Balanced_p80_c3565ceb_7c95_4fd6_bc0a_935074019bf2" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="capa_b623c128_499f_4fcf_8a58_7dde25e57962" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="Catastro_Parcels_ElFraile_28c995c1_3cca_4757_89cb_c4bfdf5ccc54" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="capa_41bdeca1_eff3_438d_bf2b_b75844c1094e" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="capa_945163cb_f44e_4b36_90cd_9c2693a579bb" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="CLA_87da23f8_9ff1_4574_ba51_8e08311e7277" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="capa_4da881e2_6d2a_4bc3_a8d4_781951e02638" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="Stage2_Dense_Clusters_p90_71a953b4_698d_4c08_9c72_67978b47ef73" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="capa_116a184a_3195_4a0d_8dc8_4d45016cf094" type="1" minScale="0" maxScale="0" units="1"/>
+      <layer-setting enabled="0" tolerance="12" id="capa_31acca86_649f_4a70_ad8b_da2da50e2d01" type="1" minScale="0" maxScale="0" units="1"/>
     </individual-layer-settings>
   </snapping-settings>
   <relations/>
@@ -203,10 +241,10 @@
   <mapcanvas annotationsVisible="1" name="theMapCanvas">
     <units>meters</units>
     <extent>
-      <xmin>337599.8308352634194307</xmin>
-      <ymin>3107934.90531368833035231</ymin>
-      <xmax>337803.43433526408625767</xmax>
-      <ymax>3108133.5043136840686202</ymax>
+      <xmin>335820</xmin>
+      <ymin>3100230</ymin>
+      <xmax>338470</xmax>
+      <ymax>3101780</ymax>
     </extent>
     <rotation>0</rotation>
     <destinationsrs>
@@ -227,29 +265,51 @@
   </mapcanvas>
   <projectModels/>
   <legend updateDrawingOrder="true">
-    <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="ESTRELLA DEL SUR (LA)_37288177" drawingOrder="-1">
+    <legendgroup checked="Qt::Checked" open="true" name="Stage 2 - Threshold Comparison">
+      <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="Stage2_Strict_p90" drawingOrder="-1">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="Stage2_Strict_p90_c78d8067_125e_42cc_8d45_85942330a9da" visible="1" isInOverview="0"/>
+        </filegroup>
+      </legendlayer>
+      <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="1" name="Stage2_Balanced_p80" drawingOrder="-1">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="Stage2_Balanced_p80_c3565ceb_7c95_4fd6_bc0a_935074019bf2" visible="0" isInOverview="0"/>
+        </filegroup>
+      </legendlayer>
+      <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="1" name="Stage2_Loose_p65" drawingOrder="-1">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="Stage2_Loose_p65_72b306de_aa82_4a60_8333_fc80f1fad20f" visible="0" isInOverview="0"/>
+        </filegroup>
+      </legendlayer>
+      <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="Stage2_Dense_Clusters_p90" drawingOrder="-1">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="Stage2_Dense_Clusters_p90_71a953b4_698d_4c08_9c72_67978b47ef73" visible="1" isInOverview="0"/>
+        </filegroup>
+      </legendlayer>
+      <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="0" name="Stage2_DINO_RoofProb_Heatmap" drawingOrder="-1">
+        <filegroup open="true" hidden="false">
+          <legendlayerfile layerid="Stage2_DINO_RoofProb_Heatmap_14a559a2_42e0_4b39_8180_5dcea6c419e5" visible="0" isInOverview="0"/>
+        </filegroup>
+      </legendlayer>
+    </legendgroup>
+    <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="1" name="ESTRELLA DEL SUR (LA)_37288177" drawingOrder="-1">
       <filegroup open="true" hidden="false">
-        <legendlayerfile layerid="capa_116a184a_3195_4a0d_8dc8_4d45016cf094" visible="1" isInOverview="0"/>
+        <legendlayerfile layerid="capa_116a184a_3195_4a0d_8dc8_4d45016cf094" visible="0" isInOverview="0"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="Carretera General TF-66 La Estrella del Sur_243682083" drawingOrder="-1">
+    <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="1" name="Carretera General TF-66 La Estrella del Sur_243682083" drawingOrder="-1">
       <filegroup open="true" hidden="false">
-        <legendlayerfile layerid="capa_3f0334f0_09a5_4506_b85c_e5ba4ce257b4" visible="1" isInOverview="0"/>
+        <legendlayerfile layerid="capa_3f0334f0_09a5_4506_b85c_e5ba4ce257b4" visible="0" isInOverview="0"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="Estrella Del Sur, La_243746432" drawingOrder="-1">
+    <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="1" name="Estrella Del Sur, La_243746432" drawingOrder="-1">
       <filegroup open="true" hidden="false">
-        <legendlayerfile layerid="capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27" visible="1" isInOverview="0"/>
+        <legendlayerfile layerid="capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27" visible="0" isInOverview="0"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="ESTRELLA DEL SUR (LA)_37288177" drawingOrder="-1">
+    <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="1" name="ESTRELLA DEL SUR (LA)_37288177" drawingOrder="-1">
       <filegroup open="true" hidden="false">
-        <legendlayerfile layerid="capa_31acca86_649f_4a70_ad8b_da2da50e2d01" visible="1" isInOverview="0"/>
-      </filegroup>
-    </legendlayer>
-    <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="Stage2_AI_Unmapped_Buildings" drawingOrder="-1">
-      <filegroup open="true" hidden="false">
-        <legendlayerfile layerid="Stage2_AI_Unmapped_Buildings_e3259a36_8cd0_483c_9e9c_a918dfbdc68d" visible="1" isInOverview="0"/>
+        <legendlayerfile layerid="capa_31acca86_649f_4a70_ad8b_da2da50e2d01" visible="0" isInOverview="0"/>
       </filegroup>
     </legendlayer>
     <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="Stage0_SR_Buildings_Flagged" drawingOrder="-1">
@@ -292,8 +352,8 @@
         <legendlayerfile layerid="capa_41bdeca1_eff3_438d_bf2b_b75844c1094e" visible="0" isInOverview="0"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" open="true" showFeatureCount="1" name="CLA" drawingOrder="-1">
-      <filegroup open="true" hidden="false">
+    <legendlayer checked="Qt::Checked" open="false" showFeatureCount="1" name="CLA" drawingOrder="-1">
+      <filegroup open="false" hidden="false">
         <legendlayerfile layerid="CLA_87da23f8_9ff1_4574_ba51_8e08311e7277" visible="1" isInOverview="0"/>
       </filegroup>
     </legendlayer>
@@ -302,9 +362,9 @@
         <legendlayerfile layerid="ElFraile_Orto_125mm_Local_COG_9d47dfb7_923a_472d_8aeb_23c39785a3a3" visible="1" isInOverview="0"/>
       </filegroup>
     </legendlayer>
-    <legendlayer checked="Qt::Checked" open="false" showFeatureCount="0" name="OrtoExpress Urbana 10-12.5 cm/pixel" drawingOrder="-1">
+    <legendlayer checked="Qt::Unchecked" open="false" showFeatureCount="0" name="OrtoExpress Urbana 10-12.5 cm/pixel" drawingOrder="-1">
       <filegroup open="false" hidden="false">
-        <legendlayerfile layerid="OrtoExpress_Urbana_10_12_5_cm_pixel_0114ea6b_43e3_452c_b536_4869eee5e37e" visible="1" isInOverview="0"/>
+        <legendlayerfile layerid="OrtoExpress_Urbana_10_12_5_cm_pixel_0114ea6b_43e3_452c_b536_4869eee5e37e" visible="0" isInOverview="0"/>
       </filegroup>
     </legendlayer>
     <legendlayer checked="Qt::Unchecked" open="true" showFeatureCount="1" name="gobcan_unidades-estadisticas_nucleos" drawingOrder="-1">
@@ -3459,19 +3519,19 @@ def my_form_open(dialog, layer, feature):
     <maplayer simplifyLocal="0" symbologyReferenceScale="-1" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" type="vector" wkbType="MultiPolygon" simplifyDrawingTol="1" readOnly="0" autoRefreshTime="0" maxScale="0" simplifyDrawingHints="1" legendPlaceholderImage="" styleCategories="AllStyleCategories" simplifyMaxScale="1" autoRefreshMode="Disabled" simplifyAlgorithm="0" labelsEnabled="0" minScale="100000000" geometry="Polygon" refreshOnNotifyEnabled="0">
       <extent>
         <xmin>335800</xmin>
-        <ymin>3100212.75</ymin>
-        <xmax>338401.875</xmax>
+        <ymin>3100224.125</ymin>
+        <xmax>338373.875</xmax>
         <ymax>3101800</ymax>
       </extent>
       <wgs84extent>
         <xmin>-16.67036471183434543</xmin>
-        <ymin>28.01702562700477372</ymin>
-        <xmax>-16.64368784117247557</xmax>
-        <ymax>28.03166725146505556</ymax>
+        <ymin>28.01712826845862736</ymin>
+        <xmax>-16.6439741054926138</xmax>
+        <ymax>28.0316638434056884</ymax>
       </wgs84extent>
-      <id>Stage2_AI_Unmapped_Buildings_e3259a36_8cd0_483c_9e9c_a918dfbdc68d</id>
-      <datasource>./Stage2_Unmapped_Detections.gpkg|layername=unmapped_buildings_sam2</datasource>
-      <layername>Stage2_AI_Unmapped_Buildings</layername>
+      <id>Stage2_Balanced_p80_c3565ceb_7c95_4fd6_bc0a_935074019bf2</id>
+      <datasource>./Stage2_Unmapped_Detections.gpkg|layername=sam2_balanced_p80</datasource>
+      <layername>Stage2_Balanced_p80</layername>
       <srs>
         <spatialrefsys nativeFormat="Wkt">
           <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
@@ -3549,7 +3609,7 @@ def my_form_open(dialog, layer, feature):
                 <Option type="QString" name="type" value="collection"/>
               </Option>
             </data_defined_properties>
-            <layer enabled="1" class="SimpleLine" id="{befe92cf-6c8a-4574-ac89-cb2d1673aec2}" pass="0" locked="0">
+            <layer enabled="1" class="SimpleLine" id="{21391646-28a4-48b7-b4f1-0f0dac11ac0d}" pass="0" locked="0">
               <Option type="Map">
                 <Option type="QString" name="align_dash_pattern" value="0"/>
                 <Option type="QString" name="capstyle" value="square"/>
@@ -3561,7 +3621,7 @@ def my_form_open(dialog, layer, feature):
                 <Option type="QString" name="dash_pattern_offset_unit" value="MM"/>
                 <Option type="QString" name="draw_inside_polygon" value="0"/>
                 <Option type="QString" name="joinstyle" value="bevel"/>
-                <Option type="QString" name="line_color" value="133,182,111,255,rgb:0.5215686,0.7137255,0.4352941,1"/>
+                <Option type="QString" name="line_color" value="114,155,111,255,rgb:0.4470588,0.6078431,0.4352941,1"/>
                 <Option type="QString" name="line_style" value="solid"/>
                 <Option type="QString" name="line_width" value="0.6"/>
                 <Option type="QString" name="line_width_unit" value="MM"/>
@@ -3598,15 +3658,15 @@ def my_form_open(dialog, layer, feature):
                 <Option type="QString" name="type" value="collection"/>
               </Option>
             </data_defined_properties>
-            <layer enabled="1" class="SimpleFill" id="{857706d2-d0c9-4ac1-828d-797dedf70c1f}" pass="0" locked="0">
+            <layer enabled="1" class="SimpleFill" id="{b9ce9200-394f-4623-ac33-ab48de4a7d56}" pass="0" locked="0">
               <Option type="Map">
                 <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
-                <Option type="QString" name="color" value="133,182,111,255,rgb:0.5215686,0.7137255,0.4352941,1"/>
+                <Option type="QString" name="color" value="114,155,111,255,rgb:0.4470588,0.6078431,0.4352941,1"/>
                 <Option type="QString" name="joinstyle" value="bevel"/>
                 <Option type="QString" name="offset" value="0,0"/>
                 <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
                 <Option type="QString" name="offset_unit" value="MM"/>
-                <Option type="QString" name="outline_color" value="95,130,79,255,rgb:0.372549,0.5098039,0.3109178,1"/>
+                <Option type="QString" name="outline_color" value="81,111,79,255,rgb:0.3193256,0.434165,0.3109178,1"/>
                 <Option type="QString" name="outline_style" value="solid"/>
                 <Option type="QString" name="outline_width" value="0.2"/>
                 <Option type="QString" name="outline_width_unit" value="MM"/>
@@ -3631,18 +3691,18 @@ def my_form_open(dialog, layer, feature):
                 <Option type="QString" name="type" value="collection"/>
               </Option>
             </data_defined_properties>
-            <layer enabled="1" class="SimpleMarker" id="{753cb5d0-e9ed-4df6-b4c5-4f934501b093}" pass="0" locked="0">
+            <layer enabled="1" class="SimpleMarker" id="{bda700bf-7bc1-4933-8746-7ff159354692}" pass="0" locked="0">
               <Option type="Map">
                 <Option type="QString" name="angle" value="0"/>
                 <Option type="QString" name="cap_style" value="square"/>
-                <Option type="QString" name="color" value="133,182,111,255,rgb:0.5215686,0.7137255,0.4352941,1"/>
+                <Option type="QString" name="color" value="114,155,111,255,rgb:0.4470588,0.6078431,0.4352941,1"/>
                 <Option type="QString" name="horizontal_anchor_point" value="1"/>
                 <Option type="QString" name="joinstyle" value="bevel"/>
                 <Option type="QString" name="name" value="diamond"/>
                 <Option type="QString" name="offset" value="0,0"/>
                 <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
                 <Option type="QString" name="offset_unit" value="MM"/>
-                <Option type="QString" name="outline_color" value="95,130,79,255,rgb:0.372549,0.5098039,0.3109178,1"/>
+                <Option type="QString" name="outline_color" value="81,111,79,255,rgb:0.3193256,0.434165,0.3109178,1"/>
                 <Option type="QString" name="outline_style" value="solid"/>
                 <Option type="QString" name="outline_width" value="0.2"/>
                 <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
@@ -3674,17 +3734,17 @@ def my_form_open(dialog, layer, feature):
                 <Option type="QString" name="type" value="collection"/>
               </Option>
             </data_defined_properties>
-            <layer enabled="1" class="SimpleFill" id="{813ec23e-ca70-4d61-92d3-9662a9796205}" pass="0" locked="0">
+            <layer enabled="1" class="SimpleFill" id="{dac61bdd-728f-4f9a-ac7d-dc4491ea6769}" pass="0" locked="0">
               <Option type="Map">
                 <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
-                <Option type="QString" name="color" value="213,0,249,130,rgb:0.8352941,0,0.9764706,0.5098039"/>
+                <Option type="QString" name="color" value="0,229,255,115,rgb:0,0.8980392,1,0.4509804"/>
                 <Option type="QString" name="joinstyle" value="bevel"/>
                 <Option type="QString" name="offset" value="0,0"/>
                 <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
                 <Option type="QString" name="offset_unit" value="MM"/>
-                <Option type="QString" name="outline_color" value="255,64,255,255,rgb:1,0.2509804,1,1"/>
+                <Option type="QString" name="outline_color" value="0,184,212,255,rgb:0,0.7215686,0.8313725,1"/>
                 <Option type="QString" name="outline_style" value="solid"/>
-                <Option type="QString" name="outline_width" value="0.55"/>
+                <Option type="QString" name="outline_width" value="0.4"/>
                 <Option type="QString" name="outline_width_unit" value="MM"/>
                 <Option type="QString" name="style" value="solid"/>
               </Option>
@@ -3748,6 +3808,13 @@ def my_form_open(dialog, layer, feature):
             </config>
           </editWidget>
         </field>
+        <field configurationFlags="NoFlag" name="from_dense_cluster">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
         <field configurationFlags="NoFlag" name="area_m2">
           <editWidget type="">
             <config>
@@ -3770,6 +3837,20 @@ def my_form_open(dialog, layer, feature):
           </editWidget>
         </field>
         <field configurationFlags="NoFlag" name="sam2_iou">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="solidity">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="rectangularity">
           <editWidget type="">
             <config>
               <Option/>
@@ -3825,31 +3906,45 @@ def my_form_open(dialog, layer, feature):
             </config>
           </editWidget>
         </field>
+        <field configurationFlags="NoFlag" name="run_tag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
       </fieldConfiguration>
       <aliases>
         <alias field="fid" name="" index="0"/>
         <alias field="det_id" name="" index="1"/>
         <alias field="blob_id" name="" index="2"/>
-        <alias field="area_m2" name="" index="3"/>
-        <alias field="dino_prob_max" name="" index="4"/>
-        <alias field="dino_prob_mean" name="" index="5"/>
-        <alias field="sam2_iou" name="" index="6"/>
-        <alias field="catastro_overlap_pct" name="" index="7"/>
-        <alias field="ETIQUETA" name="" index="8"/>
-        <alias field="ETIPLAN" name="" index="9"/>
-        <alias field="TXTPLAN" name="" index="10"/>
-        <alias field="parcel_rc" name="" index="11"/>
-        <alias field="parcel_area_m2" name="" index="12"/>
-        <alias field="dino_model" name="" index="13"/>
+        <alias field="from_dense_cluster" name="" index="3"/>
+        <alias field="area_m2" name="" index="4"/>
+        <alias field="dino_prob_max" name="" index="5"/>
+        <alias field="dino_prob_mean" name="" index="6"/>
+        <alias field="sam2_iou" name="" index="7"/>
+        <alias field="solidity" name="" index="8"/>
+        <alias field="rectangularity" name="" index="9"/>
+        <alias field="catastro_overlap_pct" name="" index="10"/>
+        <alias field="ETIQUETA" name="" index="11"/>
+        <alias field="ETIPLAN" name="" index="12"/>
+        <alias field="TXTPLAN" name="" index="13"/>
+        <alias field="parcel_rc" name="" index="14"/>
+        <alias field="parcel_area_m2" name="" index="15"/>
+        <alias field="dino_model" name="" index="16"/>
+        <alias field="run_tag" name="" index="17"/>
       </aliases>
       <defaults>
         <default applyOnUpdate="0" expression="" field="fid"/>
         <default applyOnUpdate="0" expression="" field="det_id"/>
         <default applyOnUpdate="0" expression="" field="blob_id"/>
+        <default applyOnUpdate="0" expression="" field="from_dense_cluster"/>
         <default applyOnUpdate="0" expression="" field="area_m2"/>
         <default applyOnUpdate="0" expression="" field="dino_prob_max"/>
         <default applyOnUpdate="0" expression="" field="dino_prob_mean"/>
         <default applyOnUpdate="0" expression="" field="sam2_iou"/>
+        <default applyOnUpdate="0" expression="" field="solidity"/>
+        <default applyOnUpdate="0" expression="" field="rectangularity"/>
         <default applyOnUpdate="0" expression="" field="catastro_overlap_pct"/>
         <default applyOnUpdate="0" expression="" field="ETIQUETA"/>
         <default applyOnUpdate="0" expression="" field="ETIPLAN"/>
@@ -3857,15 +3952,19 @@ def my_form_open(dialog, layer, feature):
         <default applyOnUpdate="0" expression="" field="parcel_rc"/>
         <default applyOnUpdate="0" expression="" field="parcel_area_m2"/>
         <default applyOnUpdate="0" expression="" field="dino_model"/>
+        <default applyOnUpdate="0" expression="" field="run_tag"/>
       </defaults>
       <constraints>
         <constraint constraints="3" exp_strength="0" unique_strength="1" field="fid" notnull_strength="1"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="det_id" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="blob_id" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="from_dense_cluster" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="area_m2" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_max" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_mean" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="sam2_iou" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="solidity" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="rectangularity" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="catastro_overlap_pct" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="ETIQUETA" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="ETIPLAN" notnull_strength="0"/>
@@ -3873,15 +3972,19 @@ def my_form_open(dialog, layer, feature):
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="parcel_rc" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="parcel_area_m2" notnull_strength="0"/>
         <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_model" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="run_tag" notnull_strength="0"/>
       </constraints>
       <constraintExpressions>
         <constraint desc="" field="fid" exp=""/>
         <constraint desc="" field="det_id" exp=""/>
         <constraint desc="" field="blob_id" exp=""/>
+        <constraint desc="" field="from_dense_cluster" exp=""/>
         <constraint desc="" field="area_m2" exp=""/>
         <constraint desc="" field="dino_prob_max" exp=""/>
         <constraint desc="" field="dino_prob_mean" exp=""/>
         <constraint desc="" field="sam2_iou" exp=""/>
+        <constraint desc="" field="solidity" exp=""/>
+        <constraint desc="" field="rectangularity" exp=""/>
         <constraint desc="" field="catastro_overlap_pct" exp=""/>
         <constraint desc="" field="ETIQUETA" exp=""/>
         <constraint desc="" field="ETIPLAN" exp=""/>
@@ -3889,11 +3992,1619 @@ def my_form_open(dialog, layer, feature):
         <constraint desc="" field="parcel_rc" exp=""/>
         <constraint desc="" field="parcel_area_m2" exp=""/>
         <constraint desc="" field="dino_model" exp=""/>
+        <constraint desc="" field="run_tag" exp=""/>
       </constraintExpressions>
       <expressionfields/>
-      <attributeactions>
-        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
-      </attributeactions>
+      <attributeactions/>
+      <attributetableconfig sortOrder="0" actionWidgetStyle="dropDown" sortExpression="">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValue/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression></previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+    <maplayer hasScaleBasedVisibilityFlag="0" autoRefreshTime="0" type="raster" maxScale="0" minScale="1e+08" autoRefreshMode="Disabled" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" refreshOnNotifyEnabled="0" legendPlaceholderImage="">
+      <extent>
+        <xmin>335800</xmin>
+        <ymin>3100197</ymin>
+        <xmax>338502</xmax>
+        <ymax>3101800</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>-16.67036471183434543</xmin>
+        <ymin>28.01688350806600525</ymin>
+        <xmax>-16.6426676088796448</xmax>
+        <ymax>28.03167943349537339</ymax>
+      </wgs84extent>
+      <id>Stage2_DINO_RoofProb_Heatmap_14a559a2_42e0_4b39_8180_5dcea6c419e5</id>
+      <datasource>./Stage2_DINO_RoofProb_4083.tif</datasource>
+      <layername>Stage2_DINO_RoofProb_Heatmap</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+          <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+          <srsid>27439</srsid>
+          <srid>4083</srid>
+          <authid>EPSG:4083</authid>
+          <description>REGCAN95 / UTM zone 28N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+            <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+            <srsid>27439</srsid>
+            <srid>4083</srid>
+            <authid>EPSG:4083</authid>
+            <description>REGCAN95 / UTM zone 28N</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider>gdal</provider>
+      <noData>
+        <noDataList bandNo="1" useSrcNoData="0"/>
+      </noData>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal enabled="0" fetchMode="0" mode="0" bandNumber="1">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation enabled="0" band="1" mode="RepresentsElevationSurface" zoffset="0" zscale="1" symbology="Line">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value=""/>
+            <Option name="properties"/>
+            <Option type="QString" name="type" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="line" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleLine" id="{85a09861-4e35-4a27-820a-38bc0c501092}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="align_dash_pattern" value="0"/>
+                <Option type="QString" name="capstyle" value="square"/>
+                <Option type="QString" name="customdash" value="5;2"/>
+                <Option type="QString" name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="customdash_unit" value="MM"/>
+                <Option type="QString" name="dash_pattern_offset" value="0"/>
+                <Option type="QString" name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="dash_pattern_offset_unit" value="MM"/>
+                <Option type="QString" name="draw_inside_polygon" value="0"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="line_color" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1"/>
+                <Option type="QString" name="line_style" value="solid"/>
+                <Option type="QString" name="line_width" value="0.6"/>
+                <Option type="QString" name="line_width_unit" value="MM"/>
+                <Option type="QString" name="offset" value="0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="ring_filter" value="0"/>
+                <Option type="QString" name="trim_distance_end" value="0"/>
+                <Option type="QString" name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_end_unit" value="MM"/>
+                <Option type="QString" name="trim_distance_start" value="0"/>
+                <Option type="QString" name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_start_unit" value="MM"/>
+                <Option type="QString" name="tweak_dash_pattern_on_corners" value="0"/>
+                <Option type="QString" name="use_custom_dash" value="0"/>
+                <Option type="QString" name="width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="fill" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleFill" id="{c85cc5be-999b-43b9-8860-4acb96418caf}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="color" value="231,113,72,255,rgb:0.9058824,0.4431373,0.2823529,1"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+                <Option type="QString" name="outline_style" value="no"/>
+                <Option type="QString" name="outline_width" value="0.26"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="style" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+      </elevation>
+      <customproperties>
+        <Option type="Map">
+          <Option type="QString" name="identify/format" value="Value"/>
+        </Option>
+      </customproperties>
+      <mapTip enabled="1"></mapTip>
+      <pipe-data-defined-properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value=""/>
+          <Option name="properties"/>
+          <Option type="QString" name="type" value="collection"/>
+        </Option>
+      </pipe-data-defined-properties>
+      <pipe>
+        <provider>
+          <resampling enabled="false" zoomedInResamplingMethod="nearestNeighbour" maxOversampling="2" zoomedOutResamplingMethod="nearestNeighbour"/>
+        </provider>
+        <rasterrenderer classificationMax="nan" band="1" type="singlebandpseudocolor" nodataColor="" opacity="1" classificationMin="nan" alphaBand="-1">
+          <minMaxOrigin>
+            <limits>None</limits>
+            <extent>WholeRaster</extent>
+            <statAccuracy>Estimated</statAccuracy>
+            <cumulativeCutLower>0.02</cumulativeCutLower>
+            <cumulativeCutUpper>0.98</cumulativeCutUpper>
+            <stdDevFactor>2</stdDevFactor>
+          </minMaxOrigin>
+          <rastershader>
+            <colorrampshader classificationMode="1" labelPrecision="6" colorRampType="INTERPOLATED" minimumValue="0" maximumValue="255" clip="0">
+              <item alpha="0" color="#000000" value="0" label="&lt;0.50"/>
+              <item alpha="0" color="#000000" value="0.499" label=""/>
+              <item alpha="100" color="#ffeb3b" value="0.5" label="0.50"/>
+              <item alpha="145" color="#ff7043" value="0.75" label="0.75"/>
+              <item alpha="185" color="#e53935" value="0.9" label="0.90"/>
+              <item alpha="210" color="#b71c1c" value="1" label="1.00"/>
+              <rampLegendSettings minimumLabel="" prefix="" direction="0" orientation="2" useContinuousLegend="1" maximumLabel="" suffix="">
+                <numericFormat id="basic">
+                  <Option type="Map">
+                    <Option type="invalid" name="decimal_separator"/>
+                    <Option type="int" name="decimals" value="6"/>
+                    <Option type="int" name="rounding_type" value="0"/>
+                    <Option type="bool" name="show_plus" value="false"/>
+                    <Option type="bool" name="show_thousand_separator" value="true"/>
+                    <Option type="bool" name="show_trailing_zeros" value="false"/>
+                    <Option type="invalid" name="thousand_separator"/>
+                  </Option>
+                </numericFormat>
+              </rampLegendSettings>
+            </colorrampshader>
+          </rastershader>
+        </rasterrenderer>
+        <brightnesscontrast contrast="0" brightness="0" gamma="1"/>
+        <huesaturation grayscaleMode="0" colorizeGreen="128" colorizeStrength="100" colorizeBlue="128" invertColors="0" colorizeOn="0" colorizeRed="255" saturation="0"/>
+        <rasterresampler maxOversampling="2"/>
+        <resamplingStage>resamplingFilter</resamplingStage>
+      </pipe>
+      <blendMode>0</blendMode>
+    </maplayer>
+    <maplayer simplifyLocal="0" symbologyReferenceScale="-1" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" type="vector" wkbType="MultiPolygon" simplifyDrawingTol="1" readOnly="0" autoRefreshTime="0" maxScale="0" simplifyDrawingHints="1" legendPlaceholderImage="" styleCategories="AllStyleCategories" simplifyMaxScale="1" autoRefreshMode="Disabled" simplifyAlgorithm="0" labelsEnabled="0" minScale="100000000" geometry="Polygon" refreshOnNotifyEnabled="0">
+      <id>Stage2_Dense_Clusters_p90_71a953b4_698d_4c08_9c72_67978b47ef73</id>
+      <datasource>./Stage2_Unmapped_Detections.gpkg|layername=dino_blobs_strict_p90|subset="is_dense_cluster" = 1</datasource>
+      <layername>Stage2_Dense_Clusters_p90</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+          <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+          <srsid>27439</srsid>
+          <srid>4083</srid>
+          <authid>EPSG:4083</authid>
+          <description>REGCAN95 / UTM zone 28N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+            <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+            <srsid>27439</srsid>
+            <srid>4083</srid>
+            <authid>EPSG:4083</authid>
+            <description>REGCAN95 / UTM zone 28N</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal enabled="0" startField="" startExpression="" accumulate="0" mode="0" endExpression="" durationUnit="min" limitMode="0" fixedDuration="0" endField="" durationField="">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation extrusion="0" customToleranceEnabled="1" clamping="Terrain" extrusionEnabled="0" respectLayerSymbol="1" type="IndividualFeatures" showMarkerSymbolInSurfacePlots="0" zoffset="0" zscale="1" binding="Centroid" symbology="Line">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value=""/>
+            <Option name="properties"/>
+            <Option type="QString" name="type" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="line" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleLine" id="{94a7e361-26ea-46d7-a1d2-6608f38c19b3}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="align_dash_pattern" value="0"/>
+                <Option type="QString" name="capstyle" value="square"/>
+                <Option type="QString" name="customdash" value="5;2"/>
+                <Option type="QString" name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="customdash_unit" value="MM"/>
+                <Option type="QString" name="dash_pattern_offset" value="0"/>
+                <Option type="QString" name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="dash_pattern_offset_unit" value="MM"/>
+                <Option type="QString" name="draw_inside_polygon" value="0"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="line_color" value="255,158,23,255,rgb:1,0.6196078,0.0901961,1"/>
+                <Option type="QString" name="line_style" value="solid"/>
+                <Option type="QString" name="line_width" value="0.6"/>
+                <Option type="QString" name="line_width_unit" value="MM"/>
+                <Option type="QString" name="offset" value="0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="ring_filter" value="0"/>
+                <Option type="QString" name="trim_distance_end" value="0"/>
+                <Option type="QString" name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_end_unit" value="MM"/>
+                <Option type="QString" name="trim_distance_start" value="0"/>
+                <Option type="QString" name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_start_unit" value="MM"/>
+                <Option type="QString" name="tweak_dash_pattern_on_corners" value="0"/>
+                <Option type="QString" name="use_custom_dash" value="0"/>
+                <Option type="QString" name="width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="fill" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleFill" id="{35710989-5607-4db6-9df0-d377420653f2}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="color" value="255,158,23,255,rgb:1,0.6196078,0.0901961,1"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="182,113,16,255,rgb:0.7142748,0.4425269,0.0644236,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.2"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="style" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="marker" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleMarker" id="{dd1d707a-46c7-40d3-bf30-611b4fb4e823}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="angle" value="0"/>
+                <Option type="QString" name="cap_style" value="square"/>
+                <Option type="QString" name="color" value="255,158,23,255,rgb:1,0.6196078,0.0901961,1"/>
+                <Option type="QString" name="horizontal_anchor_point" value="1"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="name" value="diamond"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="182,113,16,255,rgb:0.7142748,0.4425269,0.0644236,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.2"/>
+                <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="scale_method" value="diameter"/>
+                <Option type="QString" name="size" value="3"/>
+                <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="size_unit" value="MM"/>
+                <Option type="QString" name="vertical_anchor_point" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 enableorderby="0" forceraster="0" type="singleSymbol" referencescale="-1" symbollevels="0">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" type="fill" force_rhr="0" name="0" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleFill" id="{985530a6-940d-4e69-880b-3ad537845e0f}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="color" value="0,0,0,0,rgb:0,0,0,0"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="255,109,0,255,rgb:1,0.427451,0,1"/>
+                <Option type="QString" name="outline_style" value="dash"/>
+                <Option type="QString" name="outline_width" value="0.9"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="style" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value=""/>
+            <Option name="properties"/>
+            <Option type="QString" name="type" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option/>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend type="default-vector" showLabelLegend="0"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="NoFlag" name="fid">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="blob_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_area_m2">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_prob_max">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_prob_mean">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="is_dense_cluster">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="peak_x">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="peak_y">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="fid" name="" index="0"/>
+        <alias field="blob_id" name="" index="1"/>
+        <alias field="dino_area_m2" name="" index="2"/>
+        <alias field="dino_prob_max" name="" index="3"/>
+        <alias field="dino_prob_mean" name="" index="4"/>
+        <alias field="is_dense_cluster" name="" index="5"/>
+        <alias field="peak_x" name="" index="6"/>
+        <alias field="peak_y" name="" index="7"/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="fid"/>
+        <default applyOnUpdate="0" expression="" field="blob_id"/>
+        <default applyOnUpdate="0" expression="" field="dino_area_m2"/>
+        <default applyOnUpdate="0" expression="" field="dino_prob_max"/>
+        <default applyOnUpdate="0" expression="" field="dino_prob_mean"/>
+        <default applyOnUpdate="0" expression="" field="is_dense_cluster"/>
+        <default applyOnUpdate="0" expression="" field="peak_x"/>
+        <default applyOnUpdate="0" expression="" field="peak_y"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" field="fid" notnull_strength="1"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="blob_id" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_area_m2" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_max" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_mean" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="is_dense_cluster" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="peak_x" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="peak_y" notnull_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" field="fid" exp=""/>
+        <constraint desc="" field="blob_id" exp=""/>
+        <constraint desc="" field="dino_area_m2" exp=""/>
+        <constraint desc="" field="dino_prob_max" exp=""/>
+        <constraint desc="" field="dino_prob_mean" exp=""/>
+        <constraint desc="" field="is_dense_cluster" exp=""/>
+        <constraint desc="" field="peak_x" exp=""/>
+        <constraint desc="" field="peak_y" exp=""/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
+      <attributetableconfig sortOrder="0" actionWidgetStyle="dropDown" sortExpression="">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValue/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression></previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+    <maplayer simplifyLocal="0" symbologyReferenceScale="-1" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" type="vector" wkbType="MultiPolygon" simplifyDrawingTol="1" readOnly="0" autoRefreshTime="0" maxScale="0" simplifyDrawingHints="1" legendPlaceholderImage="" styleCategories="AllStyleCategories" simplifyMaxScale="1" autoRefreshMode="Disabled" simplifyAlgorithm="0" labelsEnabled="0" minScale="100000000" geometry="Polygon" refreshOnNotifyEnabled="0">
+      <extent>
+        <xmin>335800</xmin>
+        <ymin>3100212.75</ymin>
+        <xmax>338401.875</xmax>
+        <ymax>3101800</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>-16.67036471183434543</xmin>
+        <ymin>28.01702562700477372</ymin>
+        <xmax>-16.64368784117247557</xmax>
+        <ymax>28.03166725146505556</ymax>
+      </wgs84extent>
+      <id>Stage2_Loose_p65_72b306de_aa82_4a60_8333_fc80f1fad20f</id>
+      <datasource>./Stage2_Unmapped_Detections.gpkg|layername=sam2_loose_p65</datasource>
+      <layername>Stage2_Loose_p65</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+          <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+          <srsid>27439</srsid>
+          <srid>4083</srid>
+          <authid>EPSG:4083</authid>
+          <description>REGCAN95 / UTM zone 28N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+            <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+            <srsid>27439</srsid>
+            <srid>4083</srid>
+            <authid>EPSG:4083</authid>
+            <description>REGCAN95 / UTM zone 28N</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal enabled="0" startField="" startExpression="" accumulate="0" mode="0" endExpression="" durationUnit="min" limitMode="0" fixedDuration="0" endField="" durationField="">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation extrusion="0" customToleranceEnabled="1" clamping="Terrain" extrusionEnabled="0" respectLayerSymbol="1" type="IndividualFeatures" showMarkerSymbolInSurfacePlots="0" zoffset="0" zscale="1" binding="Centroid" symbology="Line">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value=""/>
+            <Option name="properties"/>
+            <Option type="QString" name="type" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="line" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleLine" id="{442832da-01a5-4957-a5e0-d067d611a7c3}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="align_dash_pattern" value="0"/>
+                <Option type="QString" name="capstyle" value="square"/>
+                <Option type="QString" name="customdash" value="5;2"/>
+                <Option type="QString" name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="customdash_unit" value="MM"/>
+                <Option type="QString" name="dash_pattern_offset" value="0"/>
+                <Option type="QString" name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="dash_pattern_offset_unit" value="MM"/>
+                <Option type="QString" name="draw_inside_polygon" value="0"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="line_color" value="141,90,153,255,rgb:0.5529412,0.3529412,0.6,1"/>
+                <Option type="QString" name="line_style" value="solid"/>
+                <Option type="QString" name="line_width" value="0.6"/>
+                <Option type="QString" name="line_width_unit" value="MM"/>
+                <Option type="QString" name="offset" value="0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="ring_filter" value="0"/>
+                <Option type="QString" name="trim_distance_end" value="0"/>
+                <Option type="QString" name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_end_unit" value="MM"/>
+                <Option type="QString" name="trim_distance_start" value="0"/>
+                <Option type="QString" name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_start_unit" value="MM"/>
+                <Option type="QString" name="tweak_dash_pattern_on_corners" value="0"/>
+                <Option type="QString" name="use_custom_dash" value="0"/>
+                <Option type="QString" name="width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="fill" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleFill" id="{ccd62153-58aa-40cf-ad85-1c720a9a7e46}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="color" value="141,90,153,255,rgb:0.5529412,0.3529412,0.6,1"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="101,64,109,255,rgb:0.3949493,0.2520943,0.4285649,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.2"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="style" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="marker" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleMarker" id="{b485afac-3d2f-4378-af19-357ab0e6a2ce}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="angle" value="0"/>
+                <Option type="QString" name="cap_style" value="square"/>
+                <Option type="QString" name="color" value="141,90,153,255,rgb:0.5529412,0.3529412,0.6,1"/>
+                <Option type="QString" name="horizontal_anchor_point" value="1"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="name" value="diamond"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="101,64,109,255,rgb:0.3949493,0.2520943,0.4285649,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.2"/>
+                <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="scale_method" value="diameter"/>
+                <Option type="QString" name="size" value="3"/>
+                <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="size_unit" value="MM"/>
+                <Option type="QString" name="vertical_anchor_point" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 enableorderby="0" forceraster="0" type="singleSymbol" referencescale="-1" symbollevels="0">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" type="fill" force_rhr="0" name="0" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleFill" id="{dff2fefc-a2be-410b-804d-c9f43f0f4782}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="color" value="118,255,3,95,rgb:0.4627451,1,0.0117647,0.372549"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="100,221,23,255,rgb:0.3921569,0.8666667,0.0901961,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.35"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="style" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value=""/>
+            <Option name="properties"/>
+            <Option type="QString" name="type" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option/>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend type="default-vector" showLabelLegend="0"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="NoFlag" name="fid">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="det_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="blob_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="from_dense_cluster">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="area_m2">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_prob_max">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_prob_mean">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="sam2_iou">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="solidity">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="rectangularity">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="catastro_overlap_pct">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="ETIQUETA">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="ETIPLAN">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="TXTPLAN">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="parcel_rc">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="parcel_area_m2">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_model">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="run_tag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="fid" name="" index="0"/>
+        <alias field="det_id" name="" index="1"/>
+        <alias field="blob_id" name="" index="2"/>
+        <alias field="from_dense_cluster" name="" index="3"/>
+        <alias field="area_m2" name="" index="4"/>
+        <alias field="dino_prob_max" name="" index="5"/>
+        <alias field="dino_prob_mean" name="" index="6"/>
+        <alias field="sam2_iou" name="" index="7"/>
+        <alias field="solidity" name="" index="8"/>
+        <alias field="rectangularity" name="" index="9"/>
+        <alias field="catastro_overlap_pct" name="" index="10"/>
+        <alias field="ETIQUETA" name="" index="11"/>
+        <alias field="ETIPLAN" name="" index="12"/>
+        <alias field="TXTPLAN" name="" index="13"/>
+        <alias field="parcel_rc" name="" index="14"/>
+        <alias field="parcel_area_m2" name="" index="15"/>
+        <alias field="dino_model" name="" index="16"/>
+        <alias field="run_tag" name="" index="17"/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="fid"/>
+        <default applyOnUpdate="0" expression="" field="det_id"/>
+        <default applyOnUpdate="0" expression="" field="blob_id"/>
+        <default applyOnUpdate="0" expression="" field="from_dense_cluster"/>
+        <default applyOnUpdate="0" expression="" field="area_m2"/>
+        <default applyOnUpdate="0" expression="" field="dino_prob_max"/>
+        <default applyOnUpdate="0" expression="" field="dino_prob_mean"/>
+        <default applyOnUpdate="0" expression="" field="sam2_iou"/>
+        <default applyOnUpdate="0" expression="" field="solidity"/>
+        <default applyOnUpdate="0" expression="" field="rectangularity"/>
+        <default applyOnUpdate="0" expression="" field="catastro_overlap_pct"/>
+        <default applyOnUpdate="0" expression="" field="ETIQUETA"/>
+        <default applyOnUpdate="0" expression="" field="ETIPLAN"/>
+        <default applyOnUpdate="0" expression="" field="TXTPLAN"/>
+        <default applyOnUpdate="0" expression="" field="parcel_rc"/>
+        <default applyOnUpdate="0" expression="" field="parcel_area_m2"/>
+        <default applyOnUpdate="0" expression="" field="dino_model"/>
+        <default applyOnUpdate="0" expression="" field="run_tag"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" field="fid" notnull_strength="1"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="det_id" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="blob_id" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="from_dense_cluster" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="area_m2" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_max" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_mean" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="sam2_iou" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="solidity" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="rectangularity" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="catastro_overlap_pct" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="ETIQUETA" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="ETIPLAN" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="TXTPLAN" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="parcel_rc" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="parcel_area_m2" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_model" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="run_tag" notnull_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" field="fid" exp=""/>
+        <constraint desc="" field="det_id" exp=""/>
+        <constraint desc="" field="blob_id" exp=""/>
+        <constraint desc="" field="from_dense_cluster" exp=""/>
+        <constraint desc="" field="area_m2" exp=""/>
+        <constraint desc="" field="dino_prob_max" exp=""/>
+        <constraint desc="" field="dino_prob_mean" exp=""/>
+        <constraint desc="" field="sam2_iou" exp=""/>
+        <constraint desc="" field="solidity" exp=""/>
+        <constraint desc="" field="rectangularity" exp=""/>
+        <constraint desc="" field="catastro_overlap_pct" exp=""/>
+        <constraint desc="" field="ETIQUETA" exp=""/>
+        <constraint desc="" field="ETIPLAN" exp=""/>
+        <constraint desc="" field="TXTPLAN" exp=""/>
+        <constraint desc="" field="parcel_rc" exp=""/>
+        <constraint desc="" field="parcel_area_m2" exp=""/>
+        <constraint desc="" field="dino_model" exp=""/>
+        <constraint desc="" field="run_tag" exp=""/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
+      <attributetableconfig sortOrder="0" actionWidgetStyle="dropDown" sortExpression="">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValue/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression></previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+    <maplayer simplifyLocal="0" symbologyReferenceScale="-1" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" type="vector" wkbType="MultiPolygon" simplifyDrawingTol="1" readOnly="0" autoRefreshTime="0" maxScale="0" simplifyDrawingHints="1" legendPlaceholderImage="" styleCategories="AllStyleCategories" simplifyMaxScale="1" autoRefreshMode="Disabled" simplifyAlgorithm="0" labelsEnabled="0" minScale="100000000" geometry="Polygon" refreshOnNotifyEnabled="0">
+      <extent>
+        <xmin>335824.625</xmin>
+        <ymin>3100251.5</ymin>
+        <xmax>338168.875</xmax>
+        <ymax>3101800</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>-16.67011429490647245</xmin>
+        <ymin>28.01737832788837679</ymin>
+        <xmax>-16.64606231065188169</xmax>
+        <ymax>28.0316388735781743</ymax>
+      </wgs84extent>
+      <id>Stage2_Strict_p90_c78d8067_125e_42cc_8d45_85942330a9da</id>
+      <datasource>./Stage2_Unmapped_Detections.gpkg|layername=sam2_strict_p90</datasource>
+      <layername>Stage2_Strict_p90</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+          <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+          <srsid>27439</srsid>
+          <srid>4083</srid>
+          <authid>EPSG:4083</authid>
+          <description>REGCAN95 / UTM zone 28N</description>
+          <projectionacronym>utm</projectionacronym>
+          <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>PROJCRS["REGCAN95 / UTM zone 28N",BASEGEOGCRS["REGCAN95",DATUM["Red Geodesica de Canarias 1995",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4081]],CONVERSION["UTM zone 28N",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-15,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9996,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Spain - Canary Islands - east of 18°W, onshore and offshore."],BBOX[25.25,-18,32.76,-11.75]],ID["EPSG",4083]]</wkt>
+            <proj4>+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+            <srsid>27439</srsid>
+            <srid>4083</srid>
+            <authid>EPSG:4083</authid>
+            <description>REGCAN95 / UTM zone 28N</description>
+            <projectionacronym>utm</projectionacronym>
+            <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal enabled="0" startField="" startExpression="" accumulate="0" mode="0" endExpression="" durationUnit="min" limitMode="0" fixedDuration="0" endField="" durationField="">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation extrusion="0" customToleranceEnabled="1" clamping="Terrain" extrusionEnabled="0" respectLayerSymbol="1" type="IndividualFeatures" showMarkerSymbolInSurfacePlots="0" zoffset="0" zscale="1" binding="Centroid" symbology="Line">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value=""/>
+            <Option name="properties"/>
+            <Option type="QString" name="type" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="line" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleLine" id="{88047eab-9dc4-42de-a4c6-bd82158d9152}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="align_dash_pattern" value="0"/>
+                <Option type="QString" name="capstyle" value="square"/>
+                <Option type="QString" name="customdash" value="5;2"/>
+                <Option type="QString" name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="customdash_unit" value="MM"/>
+                <Option type="QString" name="dash_pattern_offset" value="0"/>
+                <Option type="QString" name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="dash_pattern_offset_unit" value="MM"/>
+                <Option type="QString" name="draw_inside_polygon" value="0"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="line_color" value="164,113,88,255,rgb:0.6431373,0.4431373,0.345098,1"/>
+                <Option type="QString" name="line_style" value="solid"/>
+                <Option type="QString" name="line_width" value="0.6"/>
+                <Option type="QString" name="line_width_unit" value="MM"/>
+                <Option type="QString" name="offset" value="0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="ring_filter" value="0"/>
+                <Option type="QString" name="trim_distance_end" value="0"/>
+                <Option type="QString" name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_end_unit" value="MM"/>
+                <Option type="QString" name="trim_distance_start" value="0"/>
+                <Option type="QString" name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="trim_distance_start_unit" value="MM"/>
+                <Option type="QString" name="tweak_dash_pattern_on_corners" value="0"/>
+                <Option type="QString" name="use_custom_dash" value="0"/>
+                <Option type="QString" name="width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="fill" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleFill" id="{d7191ccc-4493-4911-a460-413b4a8e70dd}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="color" value="164,113,88,255,rgb:0.6431373,0.4431373,0.345098,1"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="117,81,63,255,rgb:0.4593729,0.3165332,0.2464942,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.2"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="style" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" type="marker" force_rhr="0" name="" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleMarker" id="{7170186f-0720-4140-a615-4db6221ca46a}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="angle" value="0"/>
+                <Option type="QString" name="cap_style" value="square"/>
+                <Option type="QString" name="color" value="164,113,88,255,rgb:0.6431373,0.4431373,0.345098,1"/>
+                <Option type="QString" name="horizontal_anchor_point" value="1"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="name" value="diamond"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="117,81,63,255,rgb:0.4593729,0.3165332,0.2464942,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.2"/>
+                <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="scale_method" value="diameter"/>
+                <Option type="QString" name="size" value="3"/>
+                <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="size_unit" value="MM"/>
+                <Option type="QString" name="vertical_anchor_point" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 enableorderby="0" forceraster="0" type="singleSymbol" referencescale="-1" symbollevels="0">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" type="fill" force_rhr="0" name="0" is_animated="0" frame_rate="10">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" name="name" value=""/>
+                <Option name="properties"/>
+                <Option type="QString" name="type" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer enabled="1" class="SimpleFill" id="{57abce7b-dea8-4b0c-ba57-3581a40fea09}" pass="0" locked="0">
+              <Option type="Map">
+                <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="color" value="213,0,249,135,rgb:0.8352941,0,0.9764706,0.5294118"/>
+                <Option type="QString" name="joinstyle" value="bevel"/>
+                <Option type="QString" name="offset" value="0,0"/>
+                <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+                <Option type="QString" name="offset_unit" value="MM"/>
+                <Option type="QString" name="outline_color" value="255,64,255,255,rgb:1,0.2509804,1,1"/>
+                <Option type="QString" name="outline_style" value="solid"/>
+                <Option type="QString" name="outline_width" value="0.5"/>
+                <Option type="QString" name="outline_width_unit" value="MM"/>
+                <Option type="QString" name="style" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" name="name" value=""/>
+                  <Option name="properties"/>
+                  <Option type="QString" name="type" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value=""/>
+            <Option name="properties"/>
+            <Option type="QString" name="type" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option/>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend type="default-vector" showLabelLegend="0"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="NoFlag" name="fid">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="det_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="blob_id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="from_dense_cluster">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="area_m2">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_prob_max">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_prob_mean">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="sam2_iou">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="solidity">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="rectangularity">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="catastro_overlap_pct">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="ETIQUETA">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="ETIPLAN">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="TXTPLAN">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="parcel_rc">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="parcel_area_m2">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="dino_model">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="run_tag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="fid" name="" index="0"/>
+        <alias field="det_id" name="" index="1"/>
+        <alias field="blob_id" name="" index="2"/>
+        <alias field="from_dense_cluster" name="" index="3"/>
+        <alias field="area_m2" name="" index="4"/>
+        <alias field="dino_prob_max" name="" index="5"/>
+        <alias field="dino_prob_mean" name="" index="6"/>
+        <alias field="sam2_iou" name="" index="7"/>
+        <alias field="solidity" name="" index="8"/>
+        <alias field="rectangularity" name="" index="9"/>
+        <alias field="catastro_overlap_pct" name="" index="10"/>
+        <alias field="ETIQUETA" name="" index="11"/>
+        <alias field="ETIPLAN" name="" index="12"/>
+        <alias field="TXTPLAN" name="" index="13"/>
+        <alias field="parcel_rc" name="" index="14"/>
+        <alias field="parcel_area_m2" name="" index="15"/>
+        <alias field="dino_model" name="" index="16"/>
+        <alias field="run_tag" name="" index="17"/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="fid"/>
+        <default applyOnUpdate="0" expression="" field="det_id"/>
+        <default applyOnUpdate="0" expression="" field="blob_id"/>
+        <default applyOnUpdate="0" expression="" field="from_dense_cluster"/>
+        <default applyOnUpdate="0" expression="" field="area_m2"/>
+        <default applyOnUpdate="0" expression="" field="dino_prob_max"/>
+        <default applyOnUpdate="0" expression="" field="dino_prob_mean"/>
+        <default applyOnUpdate="0" expression="" field="sam2_iou"/>
+        <default applyOnUpdate="0" expression="" field="solidity"/>
+        <default applyOnUpdate="0" expression="" field="rectangularity"/>
+        <default applyOnUpdate="0" expression="" field="catastro_overlap_pct"/>
+        <default applyOnUpdate="0" expression="" field="ETIQUETA"/>
+        <default applyOnUpdate="0" expression="" field="ETIPLAN"/>
+        <default applyOnUpdate="0" expression="" field="TXTPLAN"/>
+        <default applyOnUpdate="0" expression="" field="parcel_rc"/>
+        <default applyOnUpdate="0" expression="" field="parcel_area_m2"/>
+        <default applyOnUpdate="0" expression="" field="dino_model"/>
+        <default applyOnUpdate="0" expression="" field="run_tag"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" field="fid" notnull_strength="1"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="det_id" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="blob_id" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="from_dense_cluster" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="area_m2" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_max" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_prob_mean" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="sam2_iou" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="solidity" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="rectangularity" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="catastro_overlap_pct" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="ETIQUETA" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="ETIPLAN" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="TXTPLAN" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="parcel_rc" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="parcel_area_m2" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="dino_model" notnull_strength="0"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" field="run_tag" notnull_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" field="fid" exp=""/>
+        <constraint desc="" field="det_id" exp=""/>
+        <constraint desc="" field="blob_id" exp=""/>
+        <constraint desc="" field="from_dense_cluster" exp=""/>
+        <constraint desc="" field="area_m2" exp=""/>
+        <constraint desc="" field="dino_prob_max" exp=""/>
+        <constraint desc="" field="dino_prob_mean" exp=""/>
+        <constraint desc="" field="sam2_iou" exp=""/>
+        <constraint desc="" field="solidity" exp=""/>
+        <constraint desc="" field="rectangularity" exp=""/>
+        <constraint desc="" field="catastro_overlap_pct" exp=""/>
+        <constraint desc="" field="ETIQUETA" exp=""/>
+        <constraint desc="" field="ETIPLAN" exp=""/>
+        <constraint desc="" field="TXTPLAN" exp=""/>
+        <constraint desc="" field="parcel_rc" exp=""/>
+        <constraint desc="" field="parcel_area_m2" exp=""/>
+        <constraint desc="" field="dino_model" exp=""/>
+        <constraint desc="" field="run_tag" exp=""/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions/>
       <attributetableconfig sortOrder="0" actionWidgetStyle="dropDown" sortExpression="">
         <columns/>
       </attributetableconfig>
@@ -8515,11 +10226,15 @@ def my_form_open(dialog, layer, feature):
     <layer id="Catastro_Parcels_ElFraile_28c995c1_3cca_4757_89cb_c4bfdf5ccc54"/>
     <layer id="Stage0_SR_Buildings_Flagged_daa67b16_8993_4309_b94e_0f82587e09b8"/>
     <layer id="ElFraile_Orto_125mm_Local_COG_9d47dfb7_923a_472d_8aeb_23c39785a3a3"/>
-    <layer id="Stage2_AI_Unmapped_Buildings_e3259a36_8cd0_483c_9e9c_a918dfbdc68d"/>
     <layer id="capa_31acca86_649f_4a70_ad8b_da2da50e2d01"/>
     <layer id="capa_14beed74_ebc4_48f9_ae46_5c67d99c2f27"/>
     <layer id="capa_3f0334f0_09a5_4506_b85c_e5ba4ce257b4"/>
     <layer id="capa_116a184a_3195_4a0d_8dc8_4d45016cf094"/>
+    <layer id="Stage2_Strict_p90_c78d8067_125e_42cc_8d45_85942330a9da"/>
+    <layer id="Stage2_Balanced_p80_c3565ceb_7c95_4fd6_bc0a_935074019bf2"/>
+    <layer id="Stage2_Loose_p65_72b306de_aa82_4a60_8333_fc80f1fad20f"/>
+    <layer id="Stage2_Dense_Clusters_p90_71a953b4_698d_4c08_9c72_67978b47ef73"/>
+    <layer id="Stage2_DINO_RoofProb_Heatmap_14a559a2_42e0_4b39_8180_5dcea6c419e5"/>
   </layerorder>
   <labelEngineSettings/>
   <properties>
@@ -8736,7 +10451,7 @@ def my_form_open(dialog, layer, feature):
       </spatialrefsys>
     </CoordinateCustomCrs>
   </ProjectDisplaySettings>
-  <ProjectGpsSettings destinationLayerName="ESTRELLA DEL SUR (LA)_37288177" destinationLayerProvider="ogr" destinationLayerSource="C:/Users/tglla/AppData/Local/Temp/JxQAfn.gml|layername=capa" destinationLayer="capa_31acca86_649f_4a70_ad8b_da2da50e2d01" autoAddTrackVertices="0" destinationFollowsActiveLayer="1" autoCommitFeatures="0">
+  <ProjectGpsSettings destinationLayerName="ESTRELLA DEL SUR (LA)_37288177" destinationLayerProvider="ogr" destinationLayerSource="C:/Users/tglla/AppData/Local/Temp/CwToMI.gml|layername=capa" destinationLayer="capa_116a184a_3195_4a0d_8dc8_4d45016cf094" autoAddTrackVertices="0" destinationFollowsActiveLayer="1" autoCommitFeatures="0">
     <timeStampFields/>
   </ProjectGpsSettings>
 </qgis>
