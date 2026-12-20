@@ -55,3 +55,17 @@ stage2:
   sam2_max_crop_m: 96.0
   output_gpkg: Stage2_Unmapped_Detections.gpkg
   output_prob_tif: Stage2_DINO_RoofProb_4083.tif
+
+stage3:
+  backend: local
+  local_vlm_model: Qwen/Qwen2.5-VL-3B-Instruct
+  vlm_model: gemini-3.5-flash-lite
+  input_gpkg: Stage2_Unmapped_Detections.gpkg
+  input_layer: sam2_strict_p90
+  output_gpkg: Stage3_VLM_Verified.gpkg
+  cards_dir: vlm_cards
+  crop_px: 512
+  pad_m: 18.0
+  max_crop_m: 64.0
+  workers: 4
+  max_retries: 5
