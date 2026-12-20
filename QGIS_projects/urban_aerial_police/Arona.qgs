@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis version="3.44.16-Solothurn" saveUser="tglla" saveDateTime="2026-12-20T07:47:48" projectname="" saveUserFull="Tomas Gonzalez">
+<qgis version="3.44.16-Solothurn" saveUser="tglla" saveDateTime="2026-12-20T07:59:28" projectname="" saveUserFull="Tomas Gonzalez">
   <homePath path=""/>
   <title></title>
   <transaction mode="Disabled"/>
@@ -273,10 +273,10 @@
   <mapcanvas annotationsVisible="1" name="theMapCanvas">
     <units>meters</units>
     <extent>
-      <xmin>335757.25461386918323115</xmin>
-      <ymin>3100096.92742416216060519</ymin>
-      <xmax>338407.25461386918323115</xmax>
-      <ymax>3101646.92742416216060519</ymax>
+      <xmin>337050.21914504241431132</xmin>
+      <ymin>3100949.86526166927069426</ymin>
+      <xmax>337381.46914504241431132</xmax>
+      <ymax>3101143.61526166927069426</ymax>
     </extent>
     <rotation>0</rotation>
     <destinationsrs>
@@ -3314,7 +3314,7 @@ def my_form_open(dialog, layer, feature):
       </elevation>
       <renderer-v2 enableorderby="0" forceraster="0" type="RuleRenderer" referencescale="-1" symbollevels="0">
         <rules key="{6609c6be-fa4f-4576-9961-3fd1c61f3f40}">
-          <rule filter="&quot;currentUse&quot; != '2_agriculture' OR &quot;currentUse&quot; IS NULL" key="{e6a521b6-d6c8-46c3-8ce5-517b74a674b5}" symbol="0" checkstate="0" label="Residential / Non-Agri in Suelo Rustico (Red Flag)"/>
+          <rule filter="&quot;currentUse&quot; != '2_agriculture' OR &quot;currentUse&quot; IS NULL" key="{e6a521b6-d6c8-46c3-8ce5-517b74a674b5}" symbol="0" label="Residential / Non-Agri in Suelo Rustico (Red Flag)"/>
           <rule filter="&quot;currentUse&quot; = '2_agriculture'" key="{5708f28d-d7d6-426e-82e5-ca8348c3e586}" symbol="1" checkstate="0" label="Agricultural in Suelo Rustico"/>
         </rules>
         <symbols>
@@ -6379,7 +6379,7 @@ def my_form_open(dialog, layer, feature):
       <dataDefinedFieldProperties/>
       <widgets/>
       <previewExpression></previewExpression>
-      <mapTip enabled="1"></mapTip>
+      <mapTip enabled="1">&lt;div style="width:380px;font-family:Segoe UI,Arial,sans-serif;font-size:12px;color:#0f172a;background:#ffffff;border:1px solid #cbd5e1;">&lt;div style="background:#0f172a;color:#ffffff;padding:6px 8px;">&lt;b>ID [% "det_id" %]&lt;/b> &amp;nbsp; &lt;span style="background:[% CASE WHEN "vlm_class" = 'vivienda' THEN '#ef4444' WHEN "vlm_class" = 'almacen_o_cobertizo' THEN '#f59e0b' ELSE '#64748b' END %];color:#ffffff;padding:1px 6px;border-radius:3px;font-weight:bold;">[% "vlm_class" %]&lt;/span> &amp;nbsp; [% round("vlm_confidence" * 100) %]% &amp;nbsp;|&amp;nbsp; [% round("area_m2", 1) %] m2 &amp;nbsp;|&amp;nbsp; [% coalesce("ETIQUETA", 'SR') %]&lt;/div>&lt;div style="padding:7px 8px;line-height:1.35;">&lt;div style="margin-bottom:5px;">&lt;b>[% "reason_es" %]&lt;/b>&lt;/div>&lt;div style="margin-bottom:2px;">&lt;span style="color:#475569;">&lt;b>Roof:&lt;/b>&lt;/span> [% "roof_obs" %]&lt;/div>&lt;div style="margin-bottom:5px;">&lt;span style="color:#475569;">&lt;b>Context:&lt;/b>&lt;/span> [% "context_obs" %]&lt;/div>&lt;div style="font-size:10px;color:#475569;border-top:1px solid #e2e8f0;padding-top:4px;margin-bottom:5px;">RC: [% coalesce("parcel_rc", '-') %] &amp;nbsp;|&amp;nbsp; Pool 25m: [% CASE WHEN "near_pool_25m_m2" >= 2.5 THEN round("near_pool_25m_m2", 1) || ' m2' ELSE 'no' END %] &amp;nbsp;|&amp;nbsp; Green roof: [% round(coalesce("green_roof_pct", 0), 0) %]% &amp;nbsp;|&amp;nbsp; [% "vlm_model" %]&lt;/div>&lt;img src="file:///[% replace("card_path", '\\', '/') %]" width="364" />&lt;/div>&lt;/div></mapTip>
     </maplayer>
     <maplayer simplifyLocal="0" symbologyReferenceScale="-1" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" type="vector" wkbType="MultiPolygon" simplifyDrawingTol="1" readOnly="0" autoRefreshTime="0" maxScale="0" simplifyDrawingHints="1" legendPlaceholderImage="" styleCategories="AllStyleCategories" simplifyMaxScale="1" autoRefreshMode="Disabled" simplifyAlgorithm="0" labelsEnabled="0" minScale="100000000" geometry="Polygon" refreshOnNotifyEnabled="0">
       <extent>
@@ -7111,7 +7111,7 @@ def my_form_open(dialog, layer, feature):
       <dataDefinedFieldProperties/>
       <widgets/>
       <previewExpression></previewExpression>
-      <mapTip enabled="1"></mapTip>
+      <mapTip enabled="1">&lt;div style="width:300px;font-family:Segoe UI,Arial,sans-serif;font-size:12px;color:#0f172a;background:#ffffff;border:1px solid #cbd5e1;">&lt;div style="background:#0f172a;color:#ffffff;padding:6px 8px;">&lt;b>ID [% "det_id" %]&lt;/b> &amp;nbsp; &lt;span style="background:[% CASE WHEN "vlm_class" = 'vivienda_o_bungalow' THEN '#ef4444' WHEN "vlm_class" = 'almacen_o_nave' THEN '#f59e0b' WHEN "vlm_class" = 'piscina_o_estanque' THEN '#0ea5e9' WHEN "vlm_class" = 'invernadero' THEN '#22c55e' WHEN "vlm_class" = 'dudoso' THEN '#a855f7' ELSE '#64748b' END %];color:#ffffff;padding:1px 6px;border-radius:3px;font-weight:bold;">[% "vlm_class" %]&lt;/span> &amp;nbsp; [% round("vlm_confidence" * 100) %]% &amp;nbsp;|&amp;nbsp; [% round("area_m2", 1) %] m2&lt;/div>&lt;div style="padding:7px 8px;line-height:1.35;">&lt;div style="margin-bottom:5px;">&lt;b>[% "reason_es" %]&lt;/b>&lt;/div>&lt;div style="font-size:10px;color:#475569;border-top:1px solid #e2e8f0;padding-top:4px;margin-bottom:5px;">RC: [% coalesce("parcel_rc", '-') %] &amp;nbsp;|&amp;nbsp; [% coalesce("ETIQUETA", 'SR') %] &amp;nbsp;|&amp;nbsp; [% "vlm_model" %]&lt;/div>&lt;img src="file:///[% replace("card_path", '\\', '/') %]" width="284" />&lt;/div>&lt;/div></mapTip>
     </maplayer>
     <maplayer simplifyLocal="0" symbologyReferenceScale="-1" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" type="vector" wkbType="MultiPolygon" simplifyDrawingTol="1" readOnly="0" autoRefreshTime="0" maxScale="0" simplifyDrawingHints="1" legendPlaceholderImage="" styleCategories="AllStyleCategories" simplifyMaxScale="1" autoRefreshMode="Disabled" simplifyAlgorithm="0" labelsEnabled="0" minScale="100000000" geometry="Polygon" refreshOnNotifyEnabled="0">
       <extent>
@@ -7769,7 +7769,7 @@ def my_form_open(dialog, layer, feature):
       <dataDefinedFieldProperties/>
       <widgets/>
       <previewExpression></previewExpression>
-      <mapTip enabled="1"></mapTip>
+      <mapTip enabled="1">&lt;div style="width:380px;font-family:Segoe UI,Arial,sans-serif;font-size:12px;color:#0f172a;background:#ffffff;border:1px solid #cbd5e1;">&lt;div style="background:#0f172a;color:#ffffff;padding:6px 8px;">&lt;b>ID [% "det_id" %]&lt;/b> &amp;nbsp; &lt;span style="background:[% CASE WHEN "vlm_class" = 'vivienda' THEN '#ef4444' WHEN "vlm_class" = 'almacen_o_cobertizo' THEN '#f59e0b' ELSE '#64748b' END %];color:#ffffff;padding:1px 6px;border-radius:3px;font-weight:bold;">[% "vlm_class" %]&lt;/span> &amp;nbsp; [% round("vlm_confidence" * 100) %]% &amp;nbsp;|&amp;nbsp; [% round("area_m2", 1) %] m2 &amp;nbsp;|&amp;nbsp; [% coalesce("ETIQUETA", 'SR') %]&lt;/div>&lt;div style="padding:7px 8px;line-height:1.35;">&lt;div style="margin-bottom:5px;">&lt;b>[% "reason_es" %]&lt;/b>&lt;/div>&lt;div style="margin-bottom:2px;">&lt;span style="color:#475569;">&lt;b>Roof:&lt;/b>&lt;/span> [% "roof_obs" %]&lt;/div>&lt;div style="margin-bottom:5px;">&lt;span style="color:#475569;">&lt;b>Context:&lt;/b>&lt;/span> [% "context_obs" %]&lt;/div>&lt;div style="font-size:10px;color:#475569;border-top:1px solid #e2e8f0;padding-top:4px;margin-bottom:5px;">RC: [% coalesce("parcel_rc", '-') %] &amp;nbsp;|&amp;nbsp; [% "vlm_model" %]&lt;/div>&lt;img src="file:///[% replace("card_path", '\\', '/') %]" width="364" />&lt;/div>&lt;/div></mapTip>
     </maplayer>
     <maplayer simplifyLocal="0" symbologyReferenceScale="-1" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" type="vector" wkbType="MultiPolygon" simplifyDrawingTol="1" readOnly="0" autoRefreshTime="0" maxScale="0" simplifyDrawingHints="1" legendPlaceholderImage="" styleCategories="AllStyleCategories" simplifyMaxScale="1" autoRefreshMode="Disabled" simplifyAlgorithm="0" labelsEnabled="0" minScale="100000000" geometry="Polygon" refreshOnNotifyEnabled="0">
       <extent>
