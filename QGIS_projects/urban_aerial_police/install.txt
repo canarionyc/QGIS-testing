@@ -1,0 +1,143 @@
+Using interpreter: C:\Python312\python.exe
+Python 3.12.10
+
+[1/3] Installing PyTorch + torchvision (cu128)...
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting torch
+  Downloading torch-2.11.0%2Bcu128-cp312-cp312-win_amd64.whl.metadata (29 kB)
+Collecting torchvision
+  Downloading torchvision-0.26.0%2Bcu128-cp312-cp312-win_amd64.whl.metadata (5.6 kB)
+Requirement already satisfied: filelock in C:\Python312\Lib\site-packages (from torch) (3.32.0)
+Requirement already satisfied: typing-extensions>=4.10.0 in C:\Python312\Lib\site-packages (from torch) (4.16.0)
+Collecting setuptools<82 (from torch)
+  Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Requirement already satisfied: sympy>=1.13.3 in C:\Python312\Lib\site-packages (from torch) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in C:\Python312\Lib\site-packages (from torch) (3.6.1)
+Requirement already satisfied: jinja2 in C:\Python312\Lib\site-packages (from torch) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in C:\Python312\Lib\site-packages (from torch) (2026.9.0)
+Requirement already satisfied: numpy in C:\Python312\Lib\site-packages (from torchvision) (2.5.1)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in C:\Python312\Lib\site-packages (from torchvision) (12.2.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in C:\Python312\Lib\site-packages (from sympy>=1.13.3->torch) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in C:\Python312\Lib\site-packages (from jinja2->torch) (3.0.3)
+Downloading torch-2.11.0%2Bcu128-cp312-cp312-win_amd64.whl (2753.2 MB)
+   ---------------------------------------- 2.8/2.8 GB 43.0 MB/s  0:00:37
+Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 12.7 MB/s  0:00:00
+Downloading torchvision-0.26.0%2Bcu128-cp312-cp312-win_amd64.whl (9.6 MB)
+   ---------------------------------------- 9.6/9.6 MB 74.6 MB/s  0:00:00
+Installing collected packages: setuptools, torch, torchvision
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 82.0.0
+    Uninstalling setuptools-82.0.0:
+      Successfully uninstalled setuptools-82.0.0
+
+Successfully installed setuptools-78.1.0 torch-2.11.0+cu128 torchvision-0.26.0+cu128
+
+[2/3] Installing transformers, timm, accelerate, safetensors, rasterio...
+Collecting transformers
+  Downloading transformers-5.27.1-py3-none-any.whl.metadata (27 kB)
+Collecting timm
+  Downloading timm-1.0.32-py3-none-any.whl.metadata (44 kB)
+Collecting accelerate
+  Downloading accelerate-1.16.0-py3-none-any.whl.metadata (19 kB)
+Collecting safetensors
+  Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl.metadata (4.2 kB)
+Collecting rasterio
+  Downloading rasterio-1.5.2-cp312-cp312-win_amd64.whl.metadata (8.9 kB)
+Collecting huggingface-hub<3.0,>=2.4.0 (from transformers)
+  Downloading huggingface_hub-2.8.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: numpy>=1.17 in C:\Python312\Lib\site-packages (from transformers) (2.5.1)
+Requirement already satisfied: packaging>=20.0 in C:\Python312\Lib\site-packages (from transformers) (26.1)
+Requirement already satisfied: pyyaml>=5.1 in C:\Python312\Lib\site-packages (from transformers) (6.0.3)
+Requirement already satisfied: regex>=2025.10.22 in C:\Python312\Lib\site-packages (from transformers) (2026.7.19)
+Requirement already satisfied: tokenizers<0.24.0,>=0.23.1 in C:\Python312\Lib\site-packages (from transformers) (0.23.2)
+Requirement already satisfied: typer in C:\Python312\Lib\site-packages (from transformers) (0.27.0)
+Requirement already satisfied: tqdm>=4.60 in C:\Python312\Lib\site-packages (from transformers) (4.67.1)
+Collecting kernels<0.20,>=0.19.1 (from transformers)
+  Downloading kernels-0.19.3-cp310-abi3-win_amd64.whl.metadata (3.3 kB)
+Requirement already satisfied: click<9.0.0,>=8.4.2 in C:\Python312\Lib\site-packages (from huggingface-hub<3.0,>=2.4.0->transformers) (8.5.0)
+Requirement already satisfied: filelock>=3.10.0 in C:\Python312\Lib\site-packages (from huggingface-hub<3.0,>=2.4.0->transformers) (3.32.0)
+Requirement already satisfied: fsspec>=2023.5.0 in C:\Python312\Lib\site-packages (from huggingface-hub<3.0,>=2.4.0->transformers) (2026.9.0)
+Collecting hf-xet<2.0.0,>=1.8.0 (from huggingface-hub<3.0,>=2.4.0->transformers)
+  Downloading hf_xet-1.8.2-cp38-abi3-win_amd64.whl.metadata (4.9 kB)
+Requirement already satisfied: httpx2<3,>=2.0.0 in C:\Python312\Lib\site-packages (from huggingface-hub<3.0,>=2.4.0->transformers) (2.13.1)
+Requirement already satisfied: typing-extensions>=4.1.0 in C:\Python312\Lib\site-packages (from huggingface-hub<3.0,>=2.4.0->transformers) (4.16.0)
+Requirement already satisfied: anyio>=4.10 in C:\Python312\Lib\site-packages (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers) (4.13.0)
+Requirement already satisfied: httpcore2==2.13.1 in C:\Python312\Lib\site-packages (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers) (2.13.1)
+Requirement already satisfied: idna>=3.18 in C:\Python312\Lib\site-packages (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers) (3.20)
+Requirement already satisfied: truststore>=0.10 in C:\Python312\Lib\site-packages (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers) (0.10.4)
+Requirement already satisfied: h11>=0.16 in C:\Python312\Lib\site-packages (from httpcore2==2.13.1->httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers) (0.16.0)
+Requirement already satisfied: tomlkit>=0.13.3 in C:\Python312\Lib\site-packages (from kernels<0.20,>=0.19.1->transformers) (0.15.1)
+Collecting tokenizers<0.24.0,>=0.23.1 (from transformers)
+  Downloading tokenizers-0.23.3-cp310-abi3-win_amd64.whl.metadata (10 kB)
+Requirement already satisfied: torch in C:\Python312\Lib\site-packages (from timm) (2.11.0+cu128)
+Requirement already satisfied: torchvision in C:\Python312\Lib\site-packages (from timm) (0.26.0+cu128)
+Requirement already satisfied: psutil in C:\Python312\Lib\site-packages (from accelerate) (7.2.2)
+Collecting affine (from rasterio)
+  Downloading affine-3.0.1-py3-none-any.whl.metadata (4.5 kB)
+Requirement already satisfied: attrs in C:\Python312\Lib\site-packages (from rasterio) (25.4.0)
+Requirement already satisfied: certifi in C:\Python312\Lib\site-packages (from rasterio) (2026.1.4)
+Requirement already satisfied: pyparsing>=3.0 in C:\Python312\Lib\site-packages (from rasterio) (3.3.2)
+Requirement already satisfied: setuptools<82 in C:\Python312\Lib\site-packages (from torch->timm) (78.1.0)
+Requirement already satisfied: sympy>=1.13.3 in C:\Python312\Lib\site-packages (from torch->timm) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in C:\Python312\Lib\site-packages (from torch->timm) (3.6.1)
+Requirement already satisfied: jinja2 in C:\Python312\Lib\site-packages (from torch->timm) (3.1.6)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in C:\Python312\Lib\site-packages (from sympy>=1.13.3->torch->timm) (1.3.0)
+Requirement already satisfied: colorama in C:\Python312\Lib\site-packages (from tqdm>=4.60->transformers) (0.4.6)
+Requirement already satisfied: MarkupSafe>=2.0 in C:\Python312\Lib\site-packages (from jinja2->torch->timm) (3.0.3)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in C:\Python312\Lib\site-packages (from torchvision->timm) (12.2.0)
+Requirement already satisfied: shellingham>=1.3.0 in C:\Python312\Lib\site-packages (from typer->transformers) (1.5.4)
+Requirement already satisfied: rich>=13.8.0 in C:\Python312\Lib\site-packages (from typer->transformers) (15.0.0)
+Requirement already satisfied: annotated-doc>=0.0.2 in C:\Python312\Lib\site-packages (from typer->transformers) (0.0.4)
+Requirement already satisfied: markdown-it-py>=2.2.0 in C:\Python312\Lib\site-packages (from rich>=13.8.0->typer->transformers) (4.2.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in C:\Python312\Lib\site-packages (from rich>=13.8.0->typer->transformers) (2.20.0)
+Requirement already satisfied: mdurl~=0.1 in C:\Python312\Lib\site-packages (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers) (0.1.2)
+Downloading transformers-5.27.1-py3-none-any.whl (14.0 MB)
+   ---------------------------------------- 14.0/14.0 MB 44.1 MB/s  0:00:00
+Downloading huggingface_hub-2.8.0-py3-none-any.whl (874 kB)
+   ---------------------------------------- 874.9/874.9 kB ?  0:00:00
+Downloading hf_xet-1.8.2-cp38-abi3-win_amd64.whl (4.1 MB)
+   ---------------------------------------- 4.1/4.1 MB 62.7 MB/s  0:00:00
+Downloading kernels-0.19.3-cp310-abi3-win_amd64.whl (2.6 MB)
+   ---------------------------------------- 2.6/2.6 MB 73.2 MB/s  0:00:00
+Downloading tokenizers-0.23.3-cp310-abi3-win_amd64.whl (2.9 MB)
+   ---------------------------------------- 2.9/2.9 MB 42.1 MB/s  0:00:00
+Downloading timm-1.0.32-py3-none-any.whl (2.8 MB)
+   ---------------------------------------- 2.8/2.8 MB 82.3 MB/s  0:00:00
+Downloading accelerate-1.16.0-py3-none-any.whl (389 kB)
+Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl (355 kB)
+Downloading rasterio-1.5.2-cp312-cp312-win_amd64.whl (30.7 MB)
+   ---------------------------------------- 30.7/30.7 MB 69.7 MB/s  0:00:00
+Downloading affine-3.0.1-py3-none-any.whl (10 kB)
+Installing collected packages: safetensors, hf-xet, affine, rasterio, huggingface-hub, tokenizers, timm, kernels, accelerate, transformers
+  Attempting uninstall: hf-xet
+    Found existing installation: hf-xet 1.7.0
+    Uninstalling hf-xet-1.7.0:
+      Successfully uninstalled hf-xet-1.7.0
+  Attempting uninstall: huggingface-hub
+    Found existing installation: huggingface_hub 1.33.0
+    Uninstalling huggingface_hub-1.33.0:
+      Successfully uninstalled huggingface_hub-1.33.0
+  Attempting uninstall: tokenizers
+    Found existing installation: tokenizers 0.23.2
+    Uninstalling tokenizers-0.23.2:
+      Successfully uninstalled tokenizers-0.23.2
+
+Successfully installed accelerate-1.16.0 affine-3.0.1 hf-xet-1.8.2 huggingface-hub-2.8.0 kernels-0.19.3 rasterio-1.5.2 safetensors-0.8.0 timm-1.0.32 tokenizers-0.23.3 transformers-5.27.1
+
+[3/3] Verifying CUDA RTX 5070 and imports...
+torch: 2.11.0+cu128 | cuda_ver: 12.8
+torchvision: 0.26.0+cu128
+cuda_available: True
+device: NVIDIA GeForce RTX 5070
+cuda_matmul_ok: (512, 512) mean= 0.0386
+transformers: 5.27.1 | AutoModel & Sam2Model OK
+timm: 1.0.32
+accelerate: 1.16.0
+safetensors: 0.8.0
+rasterio: 1.5.2
+geopandas: 1.1.3
+sklearn: 1.9.1
+cv2: 5.0.0
+
+Done. All Stage 2 CV dependencies are installed globally.

@@ -29,3 +29,26 @@ aois:
     crs: EPSG:4083
     bbox: [335800, 3100200, 338500, 3101800]
     output_cog: ElFraile_Orto_125mm_4083.cog.tif
+
+stage2:
+  # Ungated by default. Swap to facebook/dinov3-vitl16-pretrain-sat493m once HF token is set.
+  dino_model_id: facebook/dinov2-with-registers-large
+  sam2_model_id: facebook/sam2.1-hiera-large
+  cla_shp: H:\My Drive\Programming & GIS\GIS & Mapping\data\Arona\940609_pgo_ad_itpu-160906-221104-sipu_v02\02SIST\CLA.shp
+  catastro_gpkg: H:\My Drive\Programming & GIS\GIS & Mapping\data\Arona\Catastro\Arona_Catastro_4083.gpkg
+  dino_gsd_m: 0.25
+  dino_win_px: 518
+  dino_stride_px: 448
+  dino_batch_size: 8
+  pos_erode_m: 1.0
+  neg_dilate_m: 10.0
+  pu_neg_thresh: 0.30
+  catastro_exclude_buffer_m: 2.5
+  prob_threshold: 0.65
+  min_area_m2: 12.0
+  max_area_m2: 1500.0
+  max_catastro_overlap_pct: 30.0
+  sam2_pad_m: 6.0
+  sam2_max_crop_m: 96.0
+  output_gpkg: Stage2_Unmapped_Detections.gpkg
+  output_prob_tif: Stage2_DINO_RoofProb_4083.tif
