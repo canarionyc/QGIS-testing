@@ -873,6 +873,7 @@ def main() -> int:
     write_cache = not (args.no_cache and bool(filter_ids))
     few_shot_panel_px = int(s3.get("few_shot_panel_px", 336))
     cfg_exemplars = [] if args.no_few_shot else list(s3.get("few_shot_exemplars") or [])
+    catastro_overlap_flag_m2 = float(s3.get("catastro_overlap_flag_m2", 50.0))
     pool_drop_min_pct = float(s3.get("pool_drop_min_pct", 12.0))
     pool_drop_min_cc_m2 = float(s3.get("pool_drop_min_cc_m2", 15.0))
     pool_context_buf_m = float(s3.get("pool_context_buf_m", 25.0))
@@ -904,6 +905,8 @@ def main() -> int:
     jobs: List[Tuple[int, float, str, float, float, str]] = []
     card_paths: Dict[int, str] = {}
     cues_by_id: Dict[int, Dict[str, float]] = {}
+    ov_m2_by_id: Dict[int, float] = {}
+    auto_flagged_overlaps = 0
     auto_dropped_pools = 0
     exemplars: List[Dict] = []
     with rasterio.open(cog_path) as src:
@@ -925,11 +928,38 @@ def main() -> int:
             det_id = int(row["det_id"])
             cp = os.path.join(cards_dir, f"det_{det_id:04d}.jpg")
             card_paths[det_id] = cp
+            ov_pct = float(row.get("catastro_overlap_pct") or 0.0)
+            ov_m2 = round(float(row["area_m2"]) * ov_pct / 100.0, 2)
+            ov_m2_by_id[det_id] = ov_m2
             cues = compute_spectral_cues(src, row.geometry, pool_context_buf_m, pool_near_min_cc_m2)
             cues_by_id[det_id] = cues
             if args.rebuild_cards or not os.path.exists(cp):
                 render_audit_card(src, row, bld_gdf, out_path=cp, font=font, **card_kwargs)
             if det_id in cached:
+                continue
+            if catastro_overlap_flag_m2 > 0 and ov_m2 > catastro_overlap_flag_m2:
+                rec = {
+                    "det_id": det_id,
+                    "roof_obs": f"overlaps existing Catastro building by {ov_m2:.1f} m2 ({ov_pct:.1f}%)",
+                    "context_obs": "auto-tagged before VLM to avoid double-counting Stage 0",
+                    "vlm_class": "ampliacion_o_solape_catastro",
+                    "is_real_building": False,
+                    "confidence": 0.98,
+                    "reason_es": f"Solape de {ov_m2:.1f} m2 ({ov_pct:.1f}%) con edificacion ya registrada en Catastro (posible ampliacion o sangrado de contorno).",
+                    "input_tokens": 0,
+                    "output_tokens": 0,
+                    "vlm_model": "catastro_overlap_filter",
+                }
+                cached[det_id] = rec
+                auto_flagged_overlaps += 1
+                if write_cache:
+                    os.makedirs(os.path.dirname(os.path.abspath(cache_path)), exist_ok=True)
+                    with open(cache_path, "a", encoding="utf-8") as cf:
+                        cf.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                print(
+                    f"  [AUTO-TAG] ID {det_id}: ampliacion_o_solape_catastro "
+                    f"(catastro_overlap_m2={ov_m2:.1f} m2, pct={ov_pct:.1f}%)"
+                )
                 continue
             if cues["pool_in_pct"] >= pool_drop_min_pct and cues["pool_in_max_cc_m2"] >= pool_drop_min_cc_m2:
                 rec = {
@@ -965,7 +995,8 @@ def main() -> int:
 
     print(
         f"  Cards to audit via {backend}: {len(jobs)} "
-        f"(auto_filtered_pools={auto_dropped_pools}, skipped_cached={len(gdf) - len(jobs) - auto_dropped_pools})"
+        f"(auto_flagged_overlaps={auto_flagged_overlaps}, auto_filtered_pools={auto_dropped_pools}, "
+        f"skipped_cached={len(gdf) - len(jobs) - auto_dropped_pools - auto_flagged_overlaps})"
     )
 
     total_in_tok = sum(int(v.get("input_tokens", 0)) for v in cached.values())
@@ -1001,6 +1032,7 @@ def main() -> int:
         total_in_tok += in_t
         total_out_tok += out_t
 
+    gdf["catastro_overlap_m2"] = gdf["det_id"].map(lambda i: ov_m2_by_id.get(int(i), 0.0))
     gdf["pool_in_pct"] = gdf["det_id"].map(lambda i: cues_by_id.get(int(i), {}).get("pool_in_pct", 0.0))
     gdf["pool_in_max_cc_m2"] = gdf["det_id"].map(lambda i: cues_by_id.get(int(i), {}).get("pool_in_max_cc_m2", 0.0))
     gdf["near_pool_25m_m2"] = gdf["det_id"].map(lambda i: cues_by_id.get(int(i), {}).get("near_pool_25m_m2", 0.0))
@@ -1020,7 +1052,10 @@ def main() -> int:
         print(f"  Smoke test mode (--ids/--limit): skipped writing {out_gpkg} to avoid lock conflicts.")
 
     print(f"\n=== STAGE 3 SUMMARY ({backend}: {out_layer}) ===")
-    print(f"Runtime: {time.time() - t0:.1f}s | failed={len(failed)} | auto_filtered_pools={auto_dropped_pools}")
+    print(
+        f"Runtime: {time.time() - t0:.1f}s | failed={len(failed)} "
+        f"| auto_flagged_overlaps={auto_flagged_overlaps} | auto_filtered_pools={auto_dropped_pools}"
+    )
     print(f"Tokens: input={total_in_tok} | output={total_out_tok} | total={total_in_tok + total_out_tok}")
     print("By vlm_class:", gdf["vlm_class"].value_counts().to_dict())
     n_real = int(gdf["is_real_building"].sum())

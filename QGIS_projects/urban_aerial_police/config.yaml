@@ -80,6 +80,7 @@ stage3:
   max_crop_m: 64.0
   workers: 4
   max_retries: 5
+  catastro_overlap_flag_m2: 50.0
   pool_drop_min_pct: 12.0
   pool_drop_min_cc_m2: 15.0
   pool_context_buf_m: 25.0
