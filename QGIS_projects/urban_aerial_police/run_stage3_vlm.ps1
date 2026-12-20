@@ -15,6 +15,12 @@ param(
     [string]$ConfigPath = "$PSScriptRoot\config.yaml",
     [string]$InputLayer = "",
     [string]$Model = "",
+    [string]$RunTag = "",
+    [string]$Ids = "",
+    [switch]$RebuildCards,
+    [switch]$LoadIn4Bit,
+    [switch]$NoCache,
+    [switch]$NoFewShot,
     [int]$Workers = 0,
     [int]$Limit = 0
 )
@@ -44,6 +50,12 @@ if ($Backend -eq "gemini") {
 $argsList = @($script, "--config", $ConfigPath, "--aoi", $Aoi, "--backend", $Backend)
 if ($InputLayer -ne "") { $argsList += @("--input-layer", $InputLayer) }
 if ($Model -ne "") { $argsList += @("--model", $Model) }
+if ($RunTag -ne "") { $argsList += @("--run-tag", $RunTag) }
+if ($Ids -ne "") { $argsList += @("--ids", $Ids) }
+if ($RebuildCards) { $argsList += @("--rebuild-cards") }
+if ($LoadIn4Bit) { $argsList += @("--load-in-4bit") }
+if ($NoCache) { $argsList += @("--no-cache") }
+if ($NoFewShot) { $argsList += @("--no-few-shot") }
 if ($Workers -gt 0) { $argsList += @("--workers", "$Workers") }
 if ($Limit -gt 0) { $argsList += @("--limit", "$Limit") }
 

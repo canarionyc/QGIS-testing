@@ -74,3 +74,9 @@ Write-Host "`nDone. All Stage 2 CV dependencies are installed globally."
 # Optional (only needed for gated Meta DINOv3 weights such as facebook/dinov3-vitl16-pretrain-sat493m):
 # 1. Accept the model license at https://huggingface.co/facebook/dinov3-vitl16-pretrain-sat493m
 # 2. Run: C:\Python312\Scripts\hf.exe auth login
+
+# Stage 3 local 4-bit quantization (allows Qwen/Qwen2.5-VL-7B-Instruct to fit in 12 GB VRAM):
+& $py -m pip install -U bitsandbytes
+if ($LASTEXITCODE -ne 0) {
+    throw "bitsandbytes install failed with exit code $LASTEXITCODE"
+}

@@ -58,14 +58,66 @@ stage2:
 
 stage3:
   backend: local
-  local_vlm_model: Qwen/Qwen2.5-VL-3B-Instruct
+  run_tag: v3_3cls_fs
+  local_vlm_model: Qwen/Qwen2.5-VL-7B-Instruct
+  local_load_in_4bit: true
+  few_shot_panel_px: 336
   vlm_model: gemini-3.5-flash-lite
   input_gpkg: Stage2_Unmapped_Detections.gpkg
   input_layer: sam2_strict_p90
   output_gpkg: Stage3_VLM_Verified.gpkg
-  cards_dir: vlm_cards
+  cards_dir: vlm_cards_ctx
+  card_mode: dual_context
+  panel_px: 448
+  close_pad_m: 8.0
+  close_min_m: 22.0
+  close_max_m: 48.0
+  context_pad_m: 36.0
+  context_min_m: 84.0
+  context_max_m: 130.0
   crop_px: 512
   pad_m: 18.0
   max_crop_m: 64.0
   workers: 4
   max_retries: 5
+  pool_drop_min_pct: 12.0
+  pool_drop_min_cc_m2: 15.0
+  pool_context_buf_m: 25.0
+  pool_near_min_cc_m2: 2.5
+  few_shot_exemplars:
+    - det_id: 27
+      vlm_class: vivienda
+      confidence: 0.92
+      roof_obs: pitched terracotta-tiled bungalow roof with covered patio
+      context_obs: parked car, ornamental trees, and dense residential cluster
+      reason_es: Cubierta a dos aguas de teja con terraza, coche aparcado y vegetacion ornamental en entorno residencial.
+    - det_id: 37
+      vlm_class: vivienda
+      confidence: 0.88
+      roof_obs: flat concrete residential roof infill
+      context_obs: paved street lined with parked cars and neighboring houses
+      reason_es: Edificacion plana entre medianeras en calle asfaltada con coches aparcados y viviendas colindantes.
+    - det_id: 92
+      vlm_class: almacen_o_cobertizo
+      confidence: 0.94
+      roof_obs: corrugated rusty-brown agricultural shed roof
+      context_obs: surrounded by banana plants and greenhouses with no garden or pool
+      reason_es: Caseta de chapa ondulada oxidada dentro de una platanera rodeada de invernaderos, sin signos residenciales.
+    - det_id: 165
+      vlm_class: almacen_o_cobertizo
+      confidence: 0.91
+      roof_obs: long narrow grey-roofed agricultural warehouse
+      context_obs: wedged between two large banana greenhouses with no pool, garden, or solar panels
+      reason_es: Nave estrecha de cubierta gris entre grandes invernaderos de platanera, sin piscina, jardin ni placas solares.
+    - det_id: 175
+      vlm_class: no_edificacion_fp
+      confidence: 0.96
+      roof_obs: blue swimming pool inside the magenta outline, not a roofed building
+      context_obs: residential garden with palms, ornamental plants, and green-roofed house nearby
+      reason_es: El contorno magenta encierra una piscina descubierta, no una edificacion techada.
+    - det_id: 63
+      vlm_class: no_edificacion_fp
+      confidence: 0.93
+      roof_obs: open empty concrete irrigation tank or slab without a roof
+      context_obs: surrounded by agricultural banana greenhouses and dirt track
+      reason_es: Deposito o solera de hormigon descubierta sin edificio techado entre invernaderos agricolas.
