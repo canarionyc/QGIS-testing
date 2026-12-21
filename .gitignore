@@ -294,4 +294,7 @@ tarea2.txt
 tarea2.md
 
 QGIS_projects/urban_aerial_police/TODO_GOOGLE_ONE_CREDITS.md
-QGIS_projects/urban_aerial_police/Arona.qgs~
+*.qgs~
+.qfieldsync/
+.obsidian/
+

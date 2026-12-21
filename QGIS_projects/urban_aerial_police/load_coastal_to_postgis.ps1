@@ -44,7 +44,7 @@ if ($LASTEXITCODE -ne 0) {
     $ErrorActionPreference = $prevEAP
     throw "Cannot connect to PostgreSQL at ${DbHost}:${DbPort} as $DbUser. Output: $dbExists"
 }
-if ($dbExists.Trim() -ne "1") {
+if (("$dbExists").Trim() -ne "1") {
     Write-Host "Creating database $DbName ..."
     & $psql -h $DbHost -p $DbPort -U $DbUser -d postgres -c "CREATE DATABASE $DbName;"
     if ($LASTEXITCODE -ne 0) { throw "Failed to create database $DbName" }
@@ -96,7 +96,7 @@ $sqlText = Get-Content -Path $sqlFile -Raw -Encoding UTF8
 $ddlOnly = ($sqlText -split "-- SAMPLE AD-HOC QUERIES")[0]
 $tmpSql = [System.IO.Path]::GetTempFileName()
 Set-Content -Path $tmpSql -Value $ddlOnly -Encoding UTF8
-& $psql -h $DbHost -p $DbPort -U $DbUser -d $DbName -f $tmpSql
+& $psql -v ON_ERROR_STOP=1 -h $DbHost -p $DbPort -U $DbUser -d $DbName -f $tmpSql
 $ddlExit = $LASTEXITCODE
 Remove-Item $tmpSql -Force -ErrorAction SilentlyContinue
 if ($ddlExit -ne 0) {

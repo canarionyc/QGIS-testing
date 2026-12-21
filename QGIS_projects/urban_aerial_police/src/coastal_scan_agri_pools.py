@@ -34,7 +34,7 @@ from shapely.validation import make_valid
 def make_urls(lat: float, lon: float, refcat: str) -> Tuple[str, str, str, str]:
     gmaps = f"https://maps.google.com/?q={lat:.6f},{lon:.6f}&t=k&z=19"
     ge3d = f"https://earth.google.com/web/@{lat:.6f},{lon:.6f},100a,220d,35y,0h,45t,0r"
-    idecan = f"https://visor.grafcan.es/visorweb/?lat={lat:.6f}&lng={lon:.6f}&zoom=19&lang=es"
+    idecan = f"https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat={lat:.6f}&lng={lon:.6f}&zoom=19&mklat={lat:.6f}&mklng={lon:.6f}"
     rc = str(refcat or "").strip()
     catastro = (
         f"https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat={urllib.parse.quote(rc)}"

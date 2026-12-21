@@ -38,7 +38,7 @@ USER_AGENT = "UrbanAerialPoliceTenerife/1.0"
 def make_urls(lat: float, lon: float, parcel_rc: str) -> Tuple[str, str, str, str]:
     gmaps = f"https://maps.google.com/?q={lat:.6f},{lon:.6f}&t=k&z=19"
     ge3d = f"https://earth.google.com/web/@{lat:.6f},{lon:.6f},100a,220d,35y,0h,45t,0r"
-    idecan = f"https://visor.grafcan.es/visorweb/?lat={lat:.6f}&lng={lon:.6f}&zoom=19&lang=es"
+    idecan = f"https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat={lat:.6f}&lng={lon:.6f}&zoom=19&mklat={lat:.6f}&mklng={lon:.6f}"
     rc = str(parcel_rc or "").strip()
     if rc and rc != "-":
         catastro = f"https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat={urllib.parse.quote(rc)}"
@@ -227,7 +227,7 @@ def write_enp_report_enriched(
         clat, clon = enp_c_map[(r["enp_name"], r["enp_cat"], r["municipio"])]
         gm = f"https://maps.google.com/?q={clat:.6f},{clon:.6f}&t=k&z=15"
         ge3d = f"https://earth.google.com/web/@{clat:.6f},{clon:.6f},250a,600d,35y,0h,45t,0r"
-        idc = f"https://visor.grafcan.es/visorweb/?lat={clat:.6f}&lng={clon:.6f}&zoom=15&lang=es"
+        idc = f"https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat={clat:.6f}&lng={clon:.6f}&zoom=15&mklat={clat:.6f}&mklng={clon:.6f}"
         lines.append(
             f"| {r['enp_name']} | {r['enp_cat']} | {r['municipio']} | {int(r['total'])} | "
             f"**{int(r['vivienda'])}** | {int(r['almacen_o_cobertizo'])} | {int(r['no_edificacion_fp'])} | "

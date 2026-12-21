@@ -134,3 +134,23 @@ A `20.3 m²` kidney-shaped swimming pool was highlighted in red as part of a res
   - **`ID 168`** (`31.7 m²`, `38006A00400431`): narrow weathered container/shed surrounded by scrap & greenhouses -> Gemini **`almacen_o_cobertizo`** (correct); v1 3B said `vivienda`, v3 7B said `no_edificacion_fp`.
   - **`ID 88`** (`20.1 m²`): corrugated garage/canopy straddling a banana-farm track -> Gemini **`almacen_o_cobertizo`** (correct).
 - **QGIS deliverable:** All 3 Stage 3 layers (`Stage3_VLM_Gemini_v3_Strict_p90`, `Stage3_VLM_Local7B_v3_Partial`, `Stage3_VLM_Local3B_v1_Strict_p90`) are styled with HTML hover **Map Tips** (embedded dual-view thumbnail + Spanish reasoning + `Roof:`/`Context:` observations) and saved in `Arona.qgs`.
+
+---
+
+## 11. Coastal Corridor ENP Audit & Disguised Agricultural Villas (`2_agriculture` + Pool) (2026-12-21)
+
+- **TODO for final document (3D snapshot reminder):** Capture and embed a **Google Earth 3D snapshot** of **`38001A00400128`** (*Reserva Natural Especial del Barranco del Infierno*, Adeje, `SRPN`) — retrieved directly from DataGrip via PostGIS view `tenerife_coast.v_fraud_agri_with_pool`. Catastro declares this **`492.2 m²`** building as **`2_agriculture`**, yet a **`126.0 m²` swimming pool** sits `9.6 m` away inside a strictly protected natural reserve.
+  - Exact Google Earth 3D link: `https://earth.google.com/web/@28.09873687,-16.72390053,154.69126053a,309.05354015d,35y,0h,45.00056634t,0r/data=CgRCAggBOgMKATBCAggA`
+- **12-municipality coastal corridor scope (`2.5 km` inland band, Radazul -> Acantilado de Los Gigantes):**
+  - `263.4 km²` total (`208.3 km²` `SR*`), `4,678` Catastro buildings in `SR*` (`44` inside ENPs), `2,535` Stage 2 `strict_p90` candidates -> `2,417` queued in `pending_vlm_queue` (`44` inside ENPs).
+- **Stage 3 ENP VLM (`gemini-3.5-flash-lite`, `44` cards, `21.6 s`, `0` failures, `407,551` tokens):**
+  - **`vivienda`:** `8` (`1,335.7 m²`) — notable hits: `GID 1798` (*Montaña de Guaza*, `357.9 m²` unmapped terracotta-tiled wing extending off a registered building) and `GID 1430` (*Montaña Roja*, `324.8 m²` building with skylights resolved via OSM as *Surfcenter Playa Sur* next to a camper lot).
+  - **`almacen_o_cobertizo`:** `17` (`2,137.0 m²`) — OSM context caught historic military ruins (`GID 701`/`924`, *Batería de Artillería de Costa* in Malpaís de Güímar) and `Faro de Rasca` (`GID 1957`).
+  - **`no_edificacion_fp`:** `19` (`2,058.5 m²`, `43.2%` FP kill rate).
+- **Stage 0b pure-CPU HSV agricultural pool audit (`116.3 s`, `0` GPU, `0` VLM tokens):**
+  - Scanned all **`1,579`** Stage 0 `2_agriculture` Catastro buildings (`25 m` land-clipped ring) -> **`420` flagged (`26.6%`)** (`174` `swimming_pool` `10-150 m²`, `233` `small_pool_or_jacuzzi` `2.5-10 m²`, `13` `large_water_basin` `>150 m²`; `741` deduplicated pool polygons).
+  - **`5` ENP hits** (all in Adeje): `38001A00400128` (`126.0 m²` pool, Barranco del Infierno), `38001A00400123` (`46.5 m²` pool, Barranco del Infierno), `38001A01100074` (`12.9 m²` pool, Barranco de Erques — classic disguised villa filed as `2_agriculture`), `38001A00400432` (`7.3 m²`, Caldera del Rey), `38001A01100021` (`3.5 m²`, Barranco de Erques).
+- **PostGIS Workbench & QGIS integration:**
+  - Published `9` spatial tables + `3` views (`v_fraud_agri_with_pool`, `v_enp_confirmed_viviendas`, `v_municipality_scoreboard`) in PostgreSQL/PostGIS `urban_aerial_police.tenerife_coast` (`EPSG:4083`, GiST indexes), queried from DataGrip.
+  - Regional QGIS project `coastal_corridor/SouthTenerife_Coast.qgs` includes feature counts, Tenerife `EENNPP` Natural Reserves layer, `GRAFCAN_Callejero_POI_Overlay`, `40` Spatial Bookmarks (`Ctrl+7`), and 1-click **Open in Google Earth 3D** Actions.
+  - Fixed live IDECanarias deep links (`https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=...&lng=...&zoom=19&mklat=...&mklng=...`) across all scripts, GeoPackages, reports, and PostGIS tables.

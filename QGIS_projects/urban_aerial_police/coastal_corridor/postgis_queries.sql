@@ -13,7 +13,7 @@ SELECT
     codmun,
     enp_name,
     enp_cat,
-    "ETIQUETA" AS zone,
+    etiqueta AS zone,
     ROUND(area_m2::numeric, 1) AS bld_m2,
     pool_count_25m,
     ROUND(max_pool_m2::numeric, 1) AS max_pool_m2,
@@ -36,7 +36,7 @@ SELECT
     municipio,
     enp_name,
     enp_cat,
-    "ETIQUETA" AS zone,
+    etiqueta AS zone,
     ROUND(area_m2::numeric, 1) AS area_m2,
     parcel_rc,
     place_context,
@@ -57,8 +57,8 @@ CREATE VIEW tenerife_coast.v_municipality_scoreboard AS
 WITH s0 AS (
     SELECT codmun,
            COUNT(*) AS s0_sr_blds,
-           COUNT(*) FILTER (WHERE "currentUse" = '1_residential') AS s0_residential,
-           COUNT(*) FILTER (WHERE "currentUse" = '2_agriculture') AS s0_agriculture,
+           COUNT(*) FILTER (WHERE currentuse = '1_residential') AS s0_residential,
+           COUNT(*) FILTER (WHERE currentuse = '2_agriculture') AS s0_agriculture,
            COUNT(*) FILTER (WHERE COALESCE(enp_name, '') <> '') AS s0_enp_blds
     FROM tenerife_coast.catastro_sr_buildings
     GROUP BY codmun
@@ -112,17 +112,17 @@ LIMIT 25;
 SELECT * FROM tenerife_coast.v_enp_confirmed_viviendas;
 
 -- C) Unmapped candidate hotspots by parcel
-SELECT municipio, parcel_rc, "ETIQUETA" AS zone, COUNT(*) AS n_candidates,
+SELECT municipio, parcel_rc, etiqueta AS zone, COUNT(*) AS n_candidates,
        ROUND(SUM(area_m2)::numeric, 0) AS total_area_m2
 FROM tenerife_coast.stage2_pending_vlm
 WHERE COALESCE(parcel_rc, '') <> ''
-GROUP BY municipio, parcel_rc, "ETIQUETA"
+GROUP BY municipio, parcel_rc, etiqueta
 ORDER BY n_candidates DESC
 LIMIT 15;
 
 -- D) Spatial join: Stage 2 pending buildings inside or within 100 m of any Natural Reserve
 SELECT c.global_det_id, c.municipio, r.nombre AS reserve_name, r.categoria,
-       ROUND(ST_Distance(c.geom, ST_Transform(r.geom, 4083))::numeric, 1) AS dist_m,
+       ROUND(ST_Distance(c.geom, r.geom)::numeric, 1) AS dist_m,
        ROUND(c.area_m2::numeric, 1) AS area_m2
 FROM tenerife_coast.stage2_pending_vlm c
 JOIN tenerife_coast.eennpp_tenerife r
