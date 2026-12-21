@@ -17,6 +17,7 @@ os.environ.setdefault("QGIS_PREFIX_PATH", "C:/OSGeo4W/apps/qgis-ltr")
 
 from PyQt5.QtGui import QColor, QFont
 from qgis.core import (
+    QgsAction,
     QgsApplication,
     QgsBookmark,
     QgsCategorizedSymbolRenderer,
@@ -46,6 +47,7 @@ OUT_QGS = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast.qgs")
 STAGE0_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_Stage0_Audit.gpkg")
 STAGE2_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_Stage2_Candidates.gpkg")
 STAGE3_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_Stage3_VLM.gpkg")
+AGRIPOOL_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_AgriPool_Audit.gpkg")
 ENP_SHP = r"H:\My Drive\Programming & GIS\GIS & Mapping\data\eennpp\eennpp.shp"
 MASTER_VRT = r"H:\My Drive\Programming & GIS\GIS & Mapping\data\ortho_cache\grafcan_cascading_cache.vrt"
 
@@ -124,6 +126,19 @@ def add_vector_to_group(project: QgsProject, group, layer: QgsVectorLayer, visib
     if show_count:
         node.setCustomProperty("showFeatureCount", True)
     return node
+
+
+def add_google_earth_3d_action(layer: QgsVectorLayer) -> None:
+    act = QgsAction(
+        QgsAction.OpenUrl,
+        "Open in Google Earth 3D",
+        "https://earth.google.com/web/@[% y(transform(centroid($geometry),'EPSG:4083','EPSG:4326')) %],[% x(transform(centroid($geometry),'EPSG:4083','EPSG:4326')) %],100a,220d,35y,0h,45t,0r",
+        "",
+        False,
+        "GE 3D",
+        {"Canvas", "Feature", "Field"},
+    )
+    layer.actions().addAction(act)
 
 
 def build_stage3_enp_layer() -> QgsVectorLayer | None:
@@ -315,9 +330,90 @@ def main() -> int:
         stage3_enp = build_stage3_enp_layer()
         has_stage3_enp = stage3_enp is not None
         if stage3_enp is not None:
+            add_google_earth_3d_action(stage3_enp)
             g_s3 = root.addGroup("Stage 3 - VLM Verified (ENP)")
             add_vector_to_group(project, g_s3, stage3_enp, visible=True, show_count=True)
             print(f"Added Stage3_VLM_ENP_Gemini_v3 ({stage3_enp.featureCount()} features, valid={stage3_enp.isValid()})")
+
+        # 1b. Stage 0b - Agricultural Pool Audit (2_agriculture + swimming pools)
+        agri_pool_layer = None
+        if os.path.exists(AGRIPOOL_GPKG):
+            ap_blds = QgsVectorLayer(
+                f"{AGRIPOOL_GPKG}|layername=agri_with_pool_25m",
+                "Agri_Fraud_Suspects_With_Pool",
+                "ogr",
+            )
+            ap_pools = QgsVectorLayer(
+                f"{AGRIPOOL_GPKG}|layername=agri_nearby_pools",
+                "Detected_Pools_Near_Agri",
+                "ogr",
+            )
+            if ap_blds.isValid() and ap_pools.isValid():
+                g_ap = root.addGroup("Stage 0b - Agricultural Pool Audit")
+                ap_blds.setRenderer(
+                    QgsCategorizedSymbolRenderer(
+                        "pool_size_class",
+                        [
+                            QgsRendererCategory(
+                                "swimming_pool",
+                                make_fill_symbol("220,38,38,90", "#b91c1c", 0.85),
+                                "2_agriculture + Swimming Pool (10-150 m2)",
+                            ),
+                            QgsRendererCategory(
+                                "small_pool_or_jacuzzi",
+                                make_fill_symbol("249,115,22,80", "#ea580c", 0.75),
+                                "2_agriculture + Small Pool/Jacuzzi (2.5-10 m2)",
+                            ),
+                            QgsRendererCategory(
+                                "large_water_basin",
+                                make_fill_symbol("59,130,246,55", "#2563eb", 0.6),
+                                "2_agriculture + Large Basin (>150 m2)",
+                            ),
+                        ],
+                    )
+                )
+                enable_map_tip(
+                    ap_blds,
+                    '<div style="width:320px;font-family:Segoe UI,Arial,sans-serif;font-size:12px;'
+                    'color:#0f172a;background:#ffffff;border:1px solid #cbd5e1;">'
+                    '<div style="background:#b91c1c;color:#ffffff;padding:5px 8px;">'
+                    '<b>[% "reference" %]</b> | 2_agriculture + Pool</div>'
+                    '<div style="padding:6px 8px;line-height:1.4;">'
+                    '[% "municipio" %] | Zone: [% coalesce("ETIQUETA", \'SR\') %]<br/>'
+                    'ENP: [% coalesce(nullif("enp_name", \'\'), \'-\') %]<br/>'
+                    'Bld: [% round("area_m2", 1) %] m2 | Max pool: <b>[% round("max_pool_m2", 1) %] m2</b><br/>'
+                    'Pools in 25m: [% "pool_count_25m" %] | Nearest: [% round("min_pool_dist_m", 1) %] m'
+                    "</div></div>",
+                )
+                add_google_earth_3d_action(ap_blds)
+                add_vector_to_group(project, g_ap, ap_blds, visible=True, show_count=True)
+                agri_pool_layer = ap_blds
+                print(f"Added Agri_Fraud_Suspects_With_Pool ({ap_blds.featureCount()} features)")
+
+                ap_pools.setRenderer(
+                    QgsCategorizedSymbolRenderer(
+                        "pool_size_class",
+                        [
+                            QgsRendererCategory(
+                                "swimming_pool",
+                                make_fill_symbol("6,182,212,95", "#0891b2", 0.7),
+                                "Swimming Pool (10-150 m2)",
+                            ),
+                            QgsRendererCategory(
+                                "small_pool_or_jacuzzi",
+                                make_fill_symbol("34,211,238,95", "#06b6d4", 0.65),
+                                "Small Pool / Jacuzzi (2.5-10 m2)",
+                            ),
+                            QgsRendererCategory(
+                                "large_water_basin",
+                                make_fill_symbol("59,130,246,75", "#1d4ed8", 0.65),
+                                "Large Water Basin (>150 m2)",
+                            ),
+                        ],
+                    )
+                )
+                add_vector_to_group(project, g_ap, ap_pools, visible=True, show_count=True)
+                print(f"Added Detected_Pools_Near_Agri ({ap_pools.featureCount()} features)")
 
         # 2. Stage 2 - Unmapped AI Candidates
         g_s2 = root.addGroup("Stage 2 - Unmapped AI Candidates")
@@ -353,6 +449,7 @@ def main() -> int:
             'Green roof: [% round(coalesce("green_roof_pct", 0), 0) %]%'
             "</div></div>",
         )
+        add_google_earth_3d_action(s2_enp)
         add_vector_to_group(project, g_s2, s2_enp, visible=not has_stage3_enp, show_count=True)
         print(f"Added Stage2_ENP_Pending_VLM ({s2_enp.featureCount()} features, visible={not has_stage3_enp})")
 
@@ -375,6 +472,7 @@ def main() -> int:
             'Green roof: [% round(coalesce("green_roof_pct", 0), 0) %]%'
             "</div></div>",
         )
+        add_google_earth_3d_action(s2_pend)
         add_vector_to_group(project, g_s2, s2_pend, visible=True, show_count=True)
         print(f"Added Stage2_Pending_VLM_Queue ({s2_pend.featureCount()} features)")
 
@@ -399,11 +497,12 @@ def main() -> int:
                     QgsRendererCategory(
                         "hsv_ghost_pool",
                         make_fill_symbol("6,182,212,45", "#06b6d4", 0.55),
-                        "hsv_ghost_pool",
+                        "Detected Swimming Pool (HSV)",
                     ),
                 ],
             )
         )
+        add_google_earth_3d_action(s2_all)
         add_vector_to_group(project, g_s2, s2_all, visible=False, show_count=True)
         print(f"Added Stage2_All_Candidates_p90 ({s2_all.featureCount()} features)")
 
@@ -543,6 +642,7 @@ def main() -> int:
             'Area: [% round("area_m2", 1) %] m2 | Zone: [% coalesce("ETIQUETA", \'SR\') %]<br/>'
             'ENP: [% coalesce(nullif("enp_name", \'\'), \'-\') %]</div>',
         )
+        add_google_earth_3d_action(s0_blds)
         add_vector_to_group(project, g_s0, s0_blds, visible=True, show_count=True)
         print(f"Added Stage0_Catastro_SR_Buildings ({s0_blds.featureCount()} features)")
 
@@ -616,6 +716,20 @@ def main() -> int:
             bm.setExtent(QgsReferencedRectangle(ext_bm, crs_4083))
             bm_mgr.addBookmark(bm)
             bm_count += 1
+
+        if agri_pool_layer is not None:
+            for feat in agri_pool_layer.getFeatures():
+                enp_name = str(feat["enp_name"] or "").strip()
+                if not enp_name:
+                    continue
+                bm = QgsBookmark()
+                bm.setGroup("ENP - Agri + Pool Suspects")
+                bm.setName(f"{feat['reference']} | {enp_name} | pool {float(feat['max_pool_m2'] or 0):.0f} m2")
+                ext_bm = QgsRectangle(feat.geometry().boundingBox())
+                ext_bm.grow(85.0)
+                bm.setExtent(QgsReferencedRectangle(ext_bm, crs_4083))
+                bm_mgr.addBookmark(bm)
+                bm_count += 1
 
         print(f"Added Spatial Bookmarks: {bm_count}")
 

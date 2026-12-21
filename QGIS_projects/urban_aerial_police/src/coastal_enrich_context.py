@@ -35,15 +35,16 @@ NOMINATIM_URL = "https://nominatim.openstreetmap.org/reverse"
 USER_AGENT = "UrbanAerialPoliceTenerife/1.0"
 
 
-def make_urls(lat: float, lon: float, parcel_rc: str) -> Tuple[str, str, str]:
+def make_urls(lat: float, lon: float, parcel_rc: str) -> Tuple[str, str, str, str]:
     gmaps = f"https://maps.google.com/?q={lat:.6f},{lon:.6f}&t=k&z=19"
+    ge3d = f"https://earth.google.com/web/@{lat:.6f},{lon:.6f},100a,220d,35y,0h,45t,0r"
     idecan = f"https://visor.grafcan.es/visorweb/?lat={lat:.6f}&lng={lon:.6f}&zoom=19&lang=es"
     rc = str(parcel_rc or "").strip()
     if rc and rc != "-":
         catastro = f"https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat={urllib.parse.quote(rc)}"
     else:
         catastro = ""
-    return gmaps, idecan, catastro
+    return gmaps, ge3d, idecan, catastro
 
 
 def query_grafcan_callejero(cx: float, cy: float) -> str:
@@ -158,8 +159,8 @@ def compose_place_context(osm_name: str, osm_type: str, osm_road: str, grafcan_p
     return " | ".join(parts)
 
 
-def format_jump_links(gmaps_url: str, idecan_url: str, catastro_url: str) -> str:
-    links = [f"[Maps]({gmaps_url})", f"[IDECan]({idecan_url})"]
+def format_jump_links(gmaps_url: str, ge3d_url: str, idecan_url: str, catastro_url: str) -> str:
+    links = [f"[Maps]({gmaps_url})", f"[GE 3D]({ge3d_url})", f"[IDECan]({idecan_url})"]
     if catastro_url:
         links.append(f"[Cat]({catastro_url})")
     return " \\| ".join(links)
@@ -225,11 +226,12 @@ def write_enp_report_enriched(
     for _, r in grp.iterrows():
         clat, clon = enp_c_map[(r["enp_name"], r["enp_cat"], r["municipio"])]
         gm = f"https://maps.google.com/?q={clat:.6f},{clon:.6f}&t=k&z=15"
+        ge3d = f"https://earth.google.com/web/@{clat:.6f},{clon:.6f},250a,600d,35y,0h,45t,0r"
         idc = f"https://visor.grafcan.es/visorweb/?lat={clat:.6f}&lng={clon:.6f}&zoom=15&lang=es"
         lines.append(
             f"| {r['enp_name']} | {r['enp_cat']} | {r['municipio']} | {int(r['total'])} | "
             f"**{int(r['vivienda'])}** | {int(r['almacen_o_cobertizo'])} | {int(r['no_edificacion_fp'])} | "
-            f"[Maps]({gm}) \\| [IDECan]({idc}) |"
+            f"[Maps]({gm}) \\| [GE 3D]({ge3d}) \\| [IDECan]({idc}) |"
         )
 
     def _append_detail_table(title: str, sub: gpd.GeoDataFrame) -> None:
@@ -251,6 +253,7 @@ def write_enp_report_enriched(
             place = str(r.get("place_context") or "-").replace("|", "/") or "-"
             jump = format_jump_links(
                 str(r.get("gmaps_url") or ""),
+                str(r.get("ge3d_url") or ""),
                 str(r.get("idecan_url") or ""),
                 str(r.get("catastro_url") or ""),
             )
@@ -301,12 +304,16 @@ def update_coastal_summary_jump_links(corridor_dir: Path) -> None:
                     line = line.rstrip() + " :--- |"
             elif line.startswith("| ") and "`" in line:
                 m = re.search(r"\|\s*`([^`]+)`\s*\|", line)
-                if m and "[Maps]" not in line:
+                if m:
                     rc = m.group(1).strip()
                     coords = rc_coords.get(rc)
                     if coords:
-                        gm, idc, cat = make_urls(coords["_lat"], coords["_lon"], rc)
-                        line = line.rstrip() + f" {format_jump_links(gm, idc, cat)} |"
+                        gm, ge3d, idc, cat = make_urls(coords["_lat"], coords["_lon"], rc)
+                        jump_str = format_jump_links(gm, ge3d, idc, cat)
+                        if "[Maps]" in line:
+                            line = re.sub(r"\[Maps\]\(.*$", f"{jump_str} |", line)
+                        else:
+                            line = line.rstrip() + f" {jump_str} |"
         out_lines.append(line)
 
     summary_md.write_text("\n".join(out_lines) + "\n", encoding="utf-8")
@@ -343,7 +350,7 @@ def main() -> int:
         cx, cy = float(centroids_utm.iloc[idx].x), float(centroids_utm.iloc[idx].y)
         lat, lon = float(centroids_wgs.iloc[idx].y), float(centroids_wgs.iloc[idx].x)
         rc = str(row.get("parcel_rc") or "").strip()
-        gmaps_url, idecan_url, catastro_url = make_urls(lat, lon, rc)
+        gmaps_url, ge3d_url, idecan_url, catastro_url = make_urls(lat, lon, rc)
 
         if key in cache and cache[key].get("ok"):
             ent = cache[key]
@@ -380,12 +387,13 @@ def main() -> int:
                 "osm_type": ent.get("osm_type", ""),
                 "place_context": ent.get("place_context", ""),
                 "gmaps_url": gmaps_url,
+                "ge3d_url": ge3d_url,
                 "idecan_url": idecan_url,
                 "catastro_url": catastro_url,
             }
         )
 
-    for col in ("lat", "lon", "grafcan_poi", "osm_name", "osm_type", "place_context", "gmaps_url", "idecan_url", "catastro_url"):
+    for col in ("lat", "lon", "grafcan_poi", "osm_name", "osm_type", "place_context", "gmaps_url", "ge3d_url", "idecan_url", "catastro_url"):
         gdf[col] = [d[col] for d in rows_data]
 
     # Write atomically via temp file to avoid corrupting the GeoPackage
@@ -394,10 +402,9 @@ def main() -> int:
         gdf.to_file(tmp_gpkg, layer="vlm_gemini_enp_p90", driver="GPKG")
         try:
             shutil.copy2(tmp_gpkg, s3_gpkg)
+            print(f"Updated GeoPackage: {s3_gpkg} (layer=vlm_gemini_enp_p90, features={len(gdf)})")
         except PermissionError as exc:
-            print(f"ERROR: {s3_gpkg} is locked (close or unload layer in QGIS first): {exc}")
-            return 3
-    print(f"Updated GeoPackage: {s3_gpkg} (layer=vlm_gemini_enp_p90, features={len(gdf)})")
+            print(f"WARN: {s3_gpkg} is locked by QGIS; skipped GPKG rewrite but continuing report updates: {exc}")
 
     # Pull token totals from Stage 3 cache JSONL if present
     in_tok, out_tok = 0, 0
