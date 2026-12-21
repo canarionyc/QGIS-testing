@@ -1,0 +1,354 @@
+{
+  "701": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "BAtería de Artilleria de Costa",
+    "osm_type": "historic/ruins",
+    "osm_road": "Avenida Marítima, El Socorro",
+    "place_context": "BAtería de Artilleria de Costa (ruins) - Avenida Marítima, El Socorro"
+  },
+  "819": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Camino del Socorro",
+    "osm_type": "highway/track",
+    "osm_road": "El Socorro",
+    "place_context": "Camino del Socorro (track) - El Socorro"
+  },
+  "847": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "place/house",
+    "osm_road": "Calle Marqués de Santa Cruz, Puertito de Güímar",
+    "place_context": "Calle Marqués de Santa Cruz, Puertito de Güímar"
+  },
+  "924": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "BAtería de Artilleria de Costa",
+    "osm_type": "historic/ruins",
+    "osm_road": "Avenida Marítima, El Socorro",
+    "place_context": "BAtería de Artilleria de Costa (ruins) - Avenida Marítima, El Socorro"
+  },
+  "983": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Camino del Socorro",
+    "osm_type": "highway/track",
+    "osm_road": "El Socorro",
+    "place_context": "Camino del Socorro (track) - El Socorro"
+  },
+  "1429": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "amenity/lounger",
+    "osm_road": "Carretera Abrigos-Medano, El Médano",
+    "place_context": "Carretera Abrigos-Medano, El Médano"
+  },
+  "1430": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Surfcenter Playa Sur",
+    "osm_type": "leisure/sports_centre",
+    "osm_road": "Paseo Nuestra Señora de las Mercedes de Roja, El Médano",
+    "place_context": "Surfcenter Playa Sur (sports_centre) - Paseo Nuestra Señora de las Mercedes de Roja, El Médano"
+  },
+  "1451": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Camping Montaña Roja",
+    "osm_type": "tourism/camp_site",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "Camping Montaña Roja (camp_site) - TF-643, El Médano"
+  },
+  "1520": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "shop/convenience",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "TF-643, El Médano"
+  },
+  "1530": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "shop/convenience",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "TF-643, El Médano"
+  },
+  "1549": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "shop/convenience",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "TF-643, El Médano"
+  },
+  "1572": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Camping Montaña Roja",
+    "osm_type": "tourism/camp_site",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "Camping Montaña Roja (camp_site) - TF-643, El Médano"
+  },
+  "1605": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Acción del Sol",
+    "osm_type": "amenity/animal_shelter",
+    "osm_road": "Acceso Instituto Tecnológico y de Energías renovables",
+    "place_context": "Acción del Sol (animal_shelter) - Acceso Instituto Tecnológico y de Energías renovables"
+  },
+  "1634": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "shop/convenience",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "TF-643, El Médano"
+  },
+  "1637": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "shop/convenience",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "TF-643, El Médano"
+  },
+  "1690": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "shop/convenience",
+    "osm_road": "TF-643, El Médano",
+    "place_context": "TF-643, El Médano"
+  },
+  "1760": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Mesas de Guaza",
+    "osm_type": "place/locality",
+    "osm_road": "Palm-Mar",
+    "place_context": "Mesas de Guaza - Palm-Mar"
+  },
+  "1774": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Centro de Golf Los Palos",
+    "osm_type": "leisure/golf_course",
+    "osm_road": "TF-66, Guaza",
+    "place_context": "Centro de Golf Los Palos (golf_course) - TF-66, Guaza"
+  },
+  "1795": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "tourism/viewpoint",
+    "osm_road": "TF-655, Cabo Blanco",
+    "place_context": "TF-655, Cabo Blanco"
+  },
+  "1798": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Mesas de Guaza",
+    "osm_type": "place/locality",
+    "osm_road": "Palm-Mar",
+    "place_context": "Mesas de Guaza - Palm-Mar"
+  },
+  "1889": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "man_made/tower",
+    "osm_road": "TF-655, Oasis del Sur",
+    "place_context": "TF-655, Oasis del Sur"
+  },
+  "1913": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "man_made/tower",
+    "osm_road": "TF-655, Cabo Blanco",
+    "place_context": "TF-655, Cabo Blanco"
+  },
+  "1915": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "tourism/viewpoint",
+    "osm_road": "Calle Marea, Oasis del Sur",
+    "place_context": "Calle Marea, Oasis del Sur"
+  },
+  "1955": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Mesas de Guaza",
+    "osm_type": "place/locality",
+    "osm_road": "Palm-Mar",
+    "place_context": "Mesas de Guaza - Palm-Mar"
+  },
+  "1957": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Faro de Rasca",
+    "osm_type": "man_made/lighthouse",
+    "osm_road": "Calle Lomo Negro, Finca La Estrella",
+    "place_context": "Faro de Rasca (lighthouse) - Calle Lomo Negro, Finca La Estrella"
+  },
+  "1969": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Reserva Natural Especial del Malpaís de la Rasca",
+    "osm_type": "information/board",
+    "osm_road": "Calle Lomo Negro, Finca La Estrella",
+    "place_context": "Reserva Natural Especial del Malpaís de la Rasca (board) - Calle Lomo Negro, Finca La Estrella"
+  },
+  "1987": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "tourism/viewpoint",
+    "osm_road": "Calle Marea, Oasis del Sur",
+    "place_context": "Calle Marea, Oasis del Sur"
+  },
+  "1989": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Reserva Natural Especial del Malpaís de la Rasca",
+    "osm_type": "information/board",
+    "osm_road": "Calle Lomo Negro, Finca La Estrella",
+    "place_context": "Reserva Natural Especial del Malpaís de la Rasca (board) - Calle Lomo Negro, Finca La Estrella"
+  },
+  "2003": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Avenida de Francia",
+    "osm_type": "highway/residential",
+    "osm_road": "San Eugenio Alto",
+    "place_context": "Avenida de Francia - San Eugenio Alto"
+  },
+  "2014": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "tourism/hotel",
+    "osm_road": "Calle las Artes, Costa Adeje",
+    "place_context": "Calle las Artes, Costa Adeje"
+  },
+  "2019": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "San Eugenio Alto",
+    "place_context": "San Eugenio Alto"
+  },
+  "2041": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Fañabé",
+    "place_context": "Fañabé"
+  },
+  "2067": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Farm shop / Mercadillo agricola",
+    "osm_type": "shop/greengrocer",
+    "osm_road": "Avenida de Francia, San Eugenio Alto",
+    "place_context": "Farm shop / Mercadillo agricola (greengrocer) - Avenida de Francia, San Eugenio Alto"
+  },
+  "2068": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Ricasa",
+    "place_context": "Ricasa"
+  },
+  "2074": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "San Eugenio Alto",
+    "place_context": "San Eugenio Alto"
+  },
+  "2085": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Fañabé",
+    "place_context": "Fañabé"
+  },
+  "2110": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Gasparianes",
+    "place_context": "Gasparianes"
+  },
+  "2112": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "Avenida de Francia",
+    "osm_type": "highway/residential",
+    "osm_road": "San Eugenio Alto",
+    "place_context": "Avenida de Francia - San Eugenio Alto"
+  },
+  "2119": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "San Eugenio Alto",
+    "place_context": "San Eugenio Alto"
+  },
+  "2121": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Gasparianes",
+    "place_context": "Gasparianes"
+  },
+  "2162": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Gasparianes",
+    "place_context": "Gasparianes"
+  },
+  "2169": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "San Eugenio Alto",
+    "place_context": "San Eugenio Alto"
+  },
+  "2172": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Gasparianes",
+    "place_context": "Gasparianes"
+  },
+  "2178": {
+    "ok": true,
+    "grafcan_poi": "",
+    "osm_name": "",
+    "osm_type": "",
+    "osm_road": "Gasparianes",
+    "place_context": "Gasparianes"
+  }
+}

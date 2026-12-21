@@ -29,23 +29,23 @@ Stage 3 visual classification is intentionally left queued (`pending_vlm_queue`)
 
 ## Top Unmapped Candidate Parcels (`pending_vlm` Queue)
 
-| Municipality | Parcel RC | Pending Candidates | Total Area (m²) | Zone |
-| :--- | :--- | ---: | ---: | :--- |
-| Granadilla de Abona | `001100100CS40D` | 46 | 5359 | `SRPI` |
-| Arico | `38005A00600410` | 37 | 7956 | `SRPT-2` |
-| Arona | `38006A00400280` | 31 | 2669 | `SRPT` |
-| Granadilla de Abona | `001107100CS40D` | 19 | 1102 | `SRPI` |
-| Granadilla de Abona | `001101400CS40D` | 15 | 1064 | `SRPI` |
-| Arico | `38005A00900008` | 13 | 2187 | `SRPM` |
-| Arico | `38005A00700239` | 12 | 819 | `SRPP-2` |
-| Adeje | `6615026CS2160N` | 11 | 751 | `SRPT-1` |
-| Granadilla de Abona | `001101300CS40D` | 10 | 351 | `SRPI` |
-| Guimar | `38020A01300183` | 10 | 973 | `SRPM` |
-| Arona | `38006A00100191` | 10 | 592 | `SRPT` |
-| Guia de Isora | `38019A00300332` | 8 | 1416 | `SRPA-3` |
-| Fasnia | `38012A00100157` | 8 | 1360 | `SRPI-1` |
-| Guimar | `38020A01400042` | 8 | 1067 | `SRPA-1` |
-| Arico | `38005A00800435` | 7 | 1102 | `SRPA-2` |
+| Municipality | Parcel RC | Pending Candidates | Total Area (m²) | Zone | Jump |
+| :--- | :--- | ---: | ---: | :--- | :--- |
+| Granadilla de Abona | `001100100CS40D` | 46 | 5359 | `SRPI` | [Maps](https://maps.google.com/?q=28.048480,-16.573188&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.048480&lng=-16.573188&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001100100CS40D) |
+| Arico | `38005A00600410` | 37 | 7956 | `SRPT-2` | [Maps](https://maps.google.com/?q=28.145775,-16.436511&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.145775&lng=-16.436511&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38005A00600410) |
+| Arona | `38006A00400280` | 31 | 2669 | `SRPT` | [Maps](https://maps.google.com/?q=28.028549,-16.662759&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.028549&lng=-16.662759&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38006A00400280) |
+| Granadilla de Abona | `001107100CS40D` | 19 | 1102 | `SRPI` | [Maps](https://maps.google.com/?q=28.047683,-16.578948&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.047683&lng=-16.578948&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001107100CS40D) |
+| Granadilla de Abona | `001101400CS40D` | 15 | 1064 | `SRPI` | [Maps](https://maps.google.com/?q=28.049415,-16.576607&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.049415&lng=-16.576607&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001101400CS40D) |
+| Arico | `38005A00900008` | 13 | 2187 | `SRPM` | [Maps](https://maps.google.com/?q=28.118984,-16.482508&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.118984&lng=-16.482508&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38005A00900008) |
+| Arico | `38005A00700239` | 12 | 819 | `SRPP-2` | [Maps](https://maps.google.com/?q=28.146569,-16.461865&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.146569&lng=-16.461865&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38005A00700239) |
+| Adeje | `6615026CS2160N` | 11 | 751 | `SRPT-1` | [Maps](https://maps.google.com/?q=28.113917,-16.772374&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.113917&lng=-16.772374&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6615026CS2160N) |
+| Granadilla de Abona | `001101300CS40D` | 10 | 351 | `SRPI` | [Maps](https://maps.google.com/?q=28.048876,-16.578936&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.048876&lng=-16.578936&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001101300CS40D) |
+| Guimar | `38020A01300183` | 10 | 973 | `SRPM` | [Maps](https://maps.google.com/?q=28.299044,-16.390934&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.299044&lng=-16.390934&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38020A01300183) |
+| Arona | `38006A00100191` | 10 | 592 | `SRPT` | [Maps](https://maps.google.com/?q=28.060647,-16.695268&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.060647&lng=-16.695268&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38006A00100191) |
+| Guia de Isora | `38019A00300332` | 8 | 1416 | `SRPA-3` | [Maps](https://maps.google.com/?q=28.197655,-16.818933&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.197655&lng=-16.818933&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38019A00300332) |
+| Fasnia | `38012A00100157` | 8 | 1360 | `SRPI-1` | [Maps](https://maps.google.com/?q=28.216913,-16.426153&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.216913&lng=-16.426153&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38012A00100157) |
+| Guimar | `38020A01400042` | 8 | 1067 | `SRPA-1` | [Maps](https://maps.google.com/?q=28.307572,-16.382034&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.307572&lng=-16.382034&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38020A01400042) |
+| Arico | `38005A00800435` | 7 | 1102 | `SRPA-2` | [Maps](https://maps.google.com/?q=28.134762,-16.480724&t=k&z=19) \| [IDECan](https://visor.grafcan.es/visorweb/?lat=28.134762&lng=-16.480724&zoom=19&lang=es) \| [Cat](https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38005A00800435) |
 
 ## Master Outputs Ready for QGIS & Tomorrow's Stage 3
 - `coastal_corridor/SouthTenerife_Coast_Stage0_Audit.gpkg` (`coastal_zones_2500m`, `cla_coastal_sr`, `sr_buildings_flagged`, `informal_parcelations`)
