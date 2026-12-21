@@ -1,0 +1,13 @@
+{
+  "codmun": "38004",
+  "slug": "arafo",
+  "municipio": "Arafo",
+  "tiles_total": 87,
+  "tiles_valid": 87,
+  "cached": 24,
+  "primary": 63,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38004_arafo_ortho_4083.vrt",
+  "elapsed_s": 14.8
+}

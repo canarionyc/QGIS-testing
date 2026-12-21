@@ -1,0 +1,13 @@
+{
+  "codmun": "38006",
+  "slug": "arona",
+  "municipio": "Arona",
+  "tiles_total": 673,
+  "tiles_valid": 673,
+  "cached": 109,
+  "primary": 564,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38006_arona_ortho_4083.vrt",
+  "elapsed_s": 144.7
+}

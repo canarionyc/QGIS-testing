@@ -1,0 +1,21 @@
+{
+  "codmun": "38011",
+  "slug": "candelaria",
+  "municipio": "Candelaria",
+  "sr_windows": 1472,
+  "probe_metrics": {
+    "n_pos": 8442,
+    "n_neg_clean": 24767,
+    "cv_auc": 0.9996,
+    "cv_prec": 0.9907,
+    "cv_rec": 0.9917
+  },
+  "dino_blobs_p90": 2703,
+  "candidates_total": 435,
+  "pending_vlm": 402,
+  "overlaps_gt50": 13,
+  "hsv_pools": 20,
+  "enp_candidates": 0,
+  "near_pool_25m": 157,
+  "elapsed_s": 1052.2
+}

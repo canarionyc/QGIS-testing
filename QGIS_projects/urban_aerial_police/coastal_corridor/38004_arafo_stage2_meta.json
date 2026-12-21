@@ -1,0 +1,21 @@
+{
+  "codmun": "38004",
+  "slug": "arafo",
+  "municipio": "Arafo",
+  "sr_windows": 236,
+  "probe_metrics": {
+    "n_pos": 17222,
+    "n_neg_clean": 50761,
+    "cv_auc": 0.9996,
+    "cv_prec": 0.9932,
+    "cv_rec": 0.9894
+  },
+  "dino_blobs_p90": 291,
+  "candidates_total": 43,
+  "pending_vlm": 42,
+  "overlaps_gt50": 0,
+  "hsv_pools": 1,
+  "enp_candidates": 0,
+  "near_pool_25m": 28,
+  "elapsed_s": 153.7
+}

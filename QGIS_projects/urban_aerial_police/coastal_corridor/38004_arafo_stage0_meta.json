@@ -1,0 +1,16 @@
+{
+  "codmun": "38004",
+  "slug": "arafo",
+  "municipio": "Arafo",
+  "coastal_km2": 3.57,
+  "sr_coastal_km2": 2.31,
+  "catastro_coastal_buildings": 399,
+  "sr_buildings": 190,
+  "sr_residential": 63,
+  "enp_buildings": 0,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38004_arafo\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38004_arafo\\catastro\\arafo_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38004_arafo_stage0.gpkg",
+  "elapsed_s": 4.1
+}

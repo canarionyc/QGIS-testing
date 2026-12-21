@@ -1,0 +1,21 @@
+{
+  "codmun": "38017",
+  "slug": "granadilla_de_abona",
+  "municipio": "Granadilla de Abona",
+  "sr_windows": 2921,
+  "probe_metrics": {
+    "n_pos": 14820,
+    "n_neg_clean": 43434,
+    "cv_auc": 0.9999,
+    "cv_prec": 0.9904,
+    "cv_rec": 0.9943
+  },
+  "dino_blobs_p90": 2705,
+  "candidates_total": 289,
+  "pending_vlm": 281,
+  "overlaps_gt50": 6,
+  "hsv_pools": 2,
+  "enp_candidates": 11,
+  "near_pool_25m": 61,
+  "elapsed_s": 1566.6
+}

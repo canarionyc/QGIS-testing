@@ -1,0 +1,16 @@
+{
+  "codmun": "38040",
+  "slug": "santiago_del_teide",
+  "municipio": "Santiago del Teide",
+  "coastal_km2": 14.72,
+  "sr_coastal_km2": 13.18,
+  "catastro_coastal_buildings": 1399,
+  "sr_buildings": 226,
+  "sr_residential": 168,
+  "enp_buildings": 0,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38040_santiago_del_teide\\sipu\\primary_extracted\\02SIST\\cla.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38040_santiago_del_teide\\catastro\\santiago_del_teide_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38040_santiago_del_teide_stage0.gpkg",
+  "elapsed_s": 8.6
+}

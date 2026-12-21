@@ -1,0 +1,21 @@
+{
+  "codmun": "38001",
+  "slug": "adeje",
+  "municipio": "Adeje",
+  "sr_windows": 1977,
+  "probe_metrics": {
+    "n_pos": 12380,
+    "n_neg_clean": 36598,
+    "cv_auc": 0.9998,
+    "cv_prec": 0.9968,
+    "cv_rec": 0.991
+  },
+  "dino_blobs_p90": 1164,
+  "candidates_total": 184,
+  "pending_vlm": 178,
+  "overlaps_gt50": 4,
+  "hsv_pools": 2,
+  "enp_candidates": 16,
+  "near_pool_25m": 57,
+  "elapsed_s": 940.3
+}

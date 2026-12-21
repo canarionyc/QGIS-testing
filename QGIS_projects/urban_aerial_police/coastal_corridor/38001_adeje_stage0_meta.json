@@ -1,0 +1,16 @@
+{
+  "codmun": "38001",
+  "slug": "adeje",
+  "municipio": "Adeje",
+  "coastal_km2": 32.37,
+  "sr_coastal_km2": 18.87,
+  "catastro_coastal_buildings": 2810,
+  "sr_buildings": 308,
+  "sr_residential": 76,
+  "enp_buildings": 37,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38001_adeje\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38001_adeje\\catastro\\adeje_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38001_adeje_stage0.gpkg",
+  "elapsed_s": 12.1
+}

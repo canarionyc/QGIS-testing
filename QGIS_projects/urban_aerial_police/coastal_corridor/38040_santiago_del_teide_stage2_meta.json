@@ -1,0 +1,21 @@
+{
+  "codmun": "38040",
+  "slug": "santiago_del_teide",
+  "municipio": "Santiago del Teide",
+  "sr_windows": 1168,
+  "probe_metrics": {
+    "n_pos": 11563,
+    "n_neg_clean": 34060,
+    "cv_auc": 0.9998,
+    "cv_prec": 0.9933,
+    "cv_rec": 0.9945
+  },
+  "dino_blobs_p90": 742,
+  "candidates_total": 136,
+  "pending_vlm": 125,
+  "overlaps_gt50": 3,
+  "hsv_pools": 8,
+  "enp_candidates": 0,
+  "near_pool_25m": 54,
+  "elapsed_s": 525.0
+}

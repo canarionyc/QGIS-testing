@@ -1,0 +1,16 @@
+{
+  "codmun": "38011",
+  "slug": "candelaria",
+  "municipio": "Candelaria",
+  "coastal_km2": 19.82,
+  "sr_coastal_km2": 13.38,
+  "catastro_coastal_buildings": 4602,
+  "sr_buildings": 872,
+  "sr_residential": 537,
+  "enp_buildings": 0,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38011_candelaria\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38011_candelaria\\catastro\\candelaria_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38011_candelaria_stage0.gpkg",
+  "elapsed_s": 12.2
+}

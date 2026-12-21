@@ -1,0 +1,16 @@
+{
+  "codmun": "38005",
+  "slug": "arico",
+  "municipio": "Arico",
+  "coastal_km2": 33.96,
+  "sr_coastal_km2": 31.79,
+  "catastro_coastal_buildings": 2895,
+  "sr_buildings": 197,
+  "sr_residential": 116,
+  "enp_buildings": 1,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38005_arico\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38005_arico\\catastro\\arico_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38005_arico_stage0.gpkg",
+  "elapsed_s": 9.9
+}

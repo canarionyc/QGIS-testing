@@ -1,0 +1,16 @@
+{
+  "codmun": "38020",
+  "slug": "guimar",
+  "municipio": "Guimar",
+  "coastal_km2": 28.93,
+  "sr_coastal_km2": 29.11,
+  "catastro_coastal_buildings": 2080,
+  "sr_buildings": 907,
+  "sr_residential": 638,
+  "enp_buildings": 0,
+  "informal_parcelations": 1,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38020_guimar\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38020_guimar\\catastro\\guimar_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38020_guimar_stage0.gpkg",
+  "elapsed_s": 12.6
+}

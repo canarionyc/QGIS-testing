@@ -1,0 +1,13 @@
+{
+  "codmun": "38012",
+  "slug": "fasnia",
+  "municipio": "Fasnia",
+  "tiles_total": 228,
+  "tiles_valid": 228,
+  "cached": 23,
+  "primary": 205,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38012_fasnia_ortho_4083.vrt",
+  "elapsed_s": 46.1
+}

@@ -1,0 +1,13 @@
+{
+  "codmun": "38035",
+  "slug": "san_miguel_de_abona",
+  "municipio": "San Miguel de Abona",
+  "tiles_total": 219,
+  "tiles_valid": 219,
+  "cached": 23,
+  "primary": 196,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38035_san_miguel_de_abona_ortho_4083.vrt",
+  "elapsed_s": 54.4
+}

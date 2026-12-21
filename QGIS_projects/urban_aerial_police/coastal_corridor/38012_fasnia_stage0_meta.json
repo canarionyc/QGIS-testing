@@ -1,0 +1,16 @@
+{
+  "codmun": "38012",
+  "slug": "fasnia",
+  "municipio": "Fasnia",
+  "coastal_km2": 10.99,
+  "sr_coastal_km2": 11.3,
+  "catastro_coastal_buildings": 393,
+  "sr_buildings": 101,
+  "sr_residential": 12,
+  "enp_buildings": 0,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38012_fasnia\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38012_fasnia\\catastro\\fasnia_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38012_fasnia_stage0.gpkg",
+  "elapsed_s": 5.2
+}

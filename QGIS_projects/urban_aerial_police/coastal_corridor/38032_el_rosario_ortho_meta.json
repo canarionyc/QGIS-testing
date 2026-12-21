@@ -1,0 +1,13 @@
+{
+  "codmun": "38032",
+  "slug": "el_rosario",
+  "municipio": "El Rosario",
+  "tiles_total": 192,
+  "tiles_valid": 192,
+  "cached": 0,
+  "primary": 192,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38032_el_rosario_ortho_4083.vrt",
+  "elapsed_s": 44.4
+}

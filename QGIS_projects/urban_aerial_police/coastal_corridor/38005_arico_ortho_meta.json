@@ -1,0 +1,13 @@
+{
+  "codmun": "38005",
+  "slug": "arico",
+  "municipio": "Arico",
+  "tiles_total": 650,
+  "tiles_valid": 650,
+  "cached": 30,
+  "primary": 620,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38005_arico_ortho_4083.vrt",
+  "elapsed_s": 155.4
+}

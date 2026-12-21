@@ -1,0 +1,13 @@
+{
+  "codmun": "38011",
+  "slug": "candelaria",
+  "municipio": "Candelaria",
+  "tiles_total": 385,
+  "tiles_valid": 385,
+  "cached": 22,
+  "primary": 363,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38011_candelaria_ortho_4083.vrt",
+  "elapsed_s": 82.7
+}

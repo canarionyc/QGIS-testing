@@ -1,0 +1,16 @@
+{
+  "codmun": "38019",
+  "slug": "guia_de_isora",
+  "municipio": "Guia de Isora",
+  "coastal_km2": 25.49,
+  "sr_coastal_km2": 22.36,
+  "catastro_coastal_buildings": 2401,
+  "sr_buildings": 735,
+  "sr_residential": 244,
+  "enp_buildings": 0,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38019_guia_de_isora\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38019_guia_de_isora\\catastro\\guia_de_isora_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38019_guia_de_isora_stage0.gpkg",
+  "elapsed_s": 13.8
+}

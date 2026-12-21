@@ -1,0 +1,21 @@
+{
+  "codmun": "38012",
+  "slug": "fasnia",
+  "municipio": "Fasnia",
+  "sr_windows": 988,
+  "probe_metrics": {
+    "n_pos": 1670,
+    "n_neg_clean": 24739,
+    "cv_auc": 0.9998,
+    "cv_prec": 0.9928,
+    "cv_rec": 0.9862
+  },
+  "dino_blobs_p90": 376,
+  "candidates_total": 97,
+  "pending_vlm": 95,
+  "overlaps_gt50": 2,
+  "hsv_pools": 0,
+  "enp_candidates": 0,
+  "near_pool_25m": 23,
+  "elapsed_s": 385.5
+}

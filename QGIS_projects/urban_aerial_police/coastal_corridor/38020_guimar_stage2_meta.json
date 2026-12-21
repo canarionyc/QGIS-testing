@@ -1,0 +1,21 @@
+{
+  "codmun": "38020",
+  "slug": "guimar",
+  "municipio": "Guimar",
+  "sr_windows": 2461,
+  "probe_metrics": {
+    "n_pos": 8795,
+    "n_neg_clean": 25653,
+    "cv_auc": 0.9989,
+    "cv_prec": 0.987,
+    "cv_rec": 0.9898
+  },
+  "dino_blobs_p90": 2652,
+  "candidates_total": 494,
+  "pending_vlm": 471,
+  "overlaps_gt50": 9,
+  "hsv_pools": 14,
+  "enp_candidates": 5,
+  "near_pool_25m": 175,
+  "elapsed_s": 1388.4
+}

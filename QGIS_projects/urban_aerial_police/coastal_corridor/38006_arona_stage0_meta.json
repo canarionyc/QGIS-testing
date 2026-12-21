@@ -1,0 +1,16 @@
+{
+  "codmun": "38006",
+  "slug": "arona",
+  "municipio": "Arona",
+  "coastal_km2": 35.32,
+  "sr_coastal_km2": 22.99,
+  "catastro_coastal_buildings": 3734,
+  "sr_buildings": 621,
+  "sr_residential": 511,
+  "enp_buildings": 4,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\Arona\\940609_pgo_ad_itpu-160906-221104-sipu_v02\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\Arona\\Catastro\\Arona_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38006_arona_stage0.gpkg",
+  "elapsed_s": 2.7
+}

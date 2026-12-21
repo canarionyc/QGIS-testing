@@ -1,0 +1,13 @@
+{
+  "codmun": "38001",
+  "slug": "adeje",
+  "municipio": "Adeje",
+  "tiles_total": 622,
+  "tiles_valid": 622,
+  "cached": 25,
+  "primary": 597,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38001_adeje_ortho_4083.vrt",
+  "elapsed_s": 144.3
+}

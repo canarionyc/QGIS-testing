@@ -1,0 +1,21 @@
+{
+  "codmun": "38005",
+  "slug": "arico",
+  "municipio": "Arico",
+  "sr_windows": 2784,
+  "probe_metrics": {
+    "n_pos": 8070,
+    "n_neg_clean": 24495,
+    "cv_auc": 0.9999,
+    "cv_prec": 0.9894,
+    "cv_rec": 0.9919
+  },
+  "dino_blobs_p90": 1275,
+  "candidates_total": 242,
+  "pending_vlm": 237,
+  "overlaps_gt50": 3,
+  "hsv_pools": 2,
+  "enp_candidates": 0,
+  "near_pool_25m": 37,
+  "elapsed_s": 1170.3
+}

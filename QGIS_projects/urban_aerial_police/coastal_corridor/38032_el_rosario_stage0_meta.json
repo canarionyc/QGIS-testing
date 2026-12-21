@@ -1,0 +1,16 @@
+{
+  "codmun": "38032",
+  "slug": "el_rosario",
+  "municipio": "El Rosario",
+  "coastal_km2": 9.21,
+  "sr_coastal_km2": 5.09,
+  "catastro_coastal_buildings": 1484,
+  "sr_buildings": 358,
+  "sr_residential": 284,
+  "enp_buildings": 0,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38032_el_rosario\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38032_el_rosario\\catastro\\el_rosario_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38032_el_rosario_stage0.gpkg",
+  "elapsed_s": 1.9
+}

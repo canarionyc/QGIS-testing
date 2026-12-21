@@ -1,0 +1,21 @@
+{
+  "codmun": "38035",
+  "slug": "san_miguel_de_abona",
+  "municipio": "San Miguel de Abona",
+  "sr_windows": 698,
+  "probe_metrics": {
+    "n_pos": 10283,
+    "n_neg_clean": 30394,
+    "cv_auc": 0.9999,
+    "cv_prec": 0.9946,
+    "cv_rec": 0.9945
+  },
+  "dino_blobs_p90": 199,
+  "candidates_total": 17,
+  "pending_vlm": 17,
+  "overlaps_gt50": 0,
+  "hsv_pools": 0,
+  "enp_candidates": 0,
+  "near_pool_25m": 5,
+  "elapsed_s": 264.2
+}

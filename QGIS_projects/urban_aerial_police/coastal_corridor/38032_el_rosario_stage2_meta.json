@@ -1,0 +1,17 @@
+{
+  "codmun": "38032",
+  "slug": "el_rosario",
+  "municipio": "El Rosario",
+  "sr_windows": 631,
+  "probe_metrics": {
+    "reused_prob_tif": true
+  },
+  "dino_blobs_p90": 684,
+  "candidates_total": 116,
+  "pending_vlm": 114,
+  "overlaps_gt50": 2,
+  "hsv_pools": 0,
+  "enp_candidates": 0,
+  "near_pool_25m": 30,
+  "elapsed_s": 116.9
+}

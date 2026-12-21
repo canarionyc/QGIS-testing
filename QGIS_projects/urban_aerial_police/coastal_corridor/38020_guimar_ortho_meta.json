@@ -1,0 +1,13 @@
+{
+  "codmun": "38020",
+  "slug": "guimar",
+  "municipio": "Guimar",
+  "tiles_total": 547,
+  "tiles_valid": 547,
+  "cached": 19,
+  "primary": 528,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38020_guimar_ortho_4083.vrt",
+  "elapsed_s": 112.3
+}

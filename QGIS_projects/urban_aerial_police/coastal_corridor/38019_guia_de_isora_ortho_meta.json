@@ -1,0 +1,13 @@
+{
+  "codmun": "38019",
+  "slug": "guia_de_isora",
+  "municipio": "Guia de Isora",
+  "tiles_total": 497,
+  "tiles_valid": 497,
+  "cached": 24,
+  "primary": 473,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38019_guia_de_isora_ortho_4083.vrt",
+  "elapsed_s": 111.8
+}

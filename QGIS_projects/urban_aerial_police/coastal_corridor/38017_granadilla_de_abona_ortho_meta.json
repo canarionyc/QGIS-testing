@@ -1,0 +1,13 @@
+{
+  "codmun": "38017",
+  "slug": "granadilla_de_abona",
+  "municipio": "Granadilla de Abona",
+  "tiles_total": 725,
+  "tiles_valid": 725,
+  "cached": 23,
+  "primary": 702,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38017_granadilla_de_abona_ortho_4083.vrt",
+  "elapsed_s": 166.5
+}

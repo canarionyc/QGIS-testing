@@ -1,0 +1,16 @@
+{
+  "codmun": "38017",
+  "slug": "granadilla_de_abona",
+  "municipio": "Granadilla de Abona",
+  "coastal_km2": 38.31,
+  "sr_coastal_km2": 31.06,
+  "catastro_coastal_buildings": 1268,
+  "sr_buildings": 145,
+  "sr_residential": 12,
+  "enp_buildings": 2,
+  "informal_parcelations": 0,
+  "cla_source": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38017_granadilla_de_abona\\sipu\\primary_extracted\\02SIST\\CLA.shp",
+  "catastro_gpkg": "H:\\My Drive\\Programming & GIS\\GIS & Mapping\\data\\tenerife_coast\\38017_granadilla_de_abona\\catastro\\granadilla_de_abona_Catastro_4083.gpkg",
+  "stage0_gpkg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38017_granadilla_de_abona_stage0.gpkg",
+  "elapsed_s": 12.5
+}

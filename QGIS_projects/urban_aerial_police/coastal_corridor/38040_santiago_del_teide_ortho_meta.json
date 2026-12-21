@@ -1,0 +1,13 @@
+{
+  "codmun": "38040",
+  "slug": "santiago_del_teide",
+  "municipio": "Santiago del Teide",
+  "tiles_total": 297,
+  "tiles_valid": 297,
+  "cached": 297,
+  "primary": 0,
+  "fallback": 0,
+  "failed": 0,
+  "ortho_vrt_4083": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\38040_santiago_del_teide_ortho_4083.vrt",
+  "elapsed_s": 13.9
+}

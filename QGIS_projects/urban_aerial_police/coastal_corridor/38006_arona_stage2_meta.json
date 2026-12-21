@@ -1,0 +1,21 @@
+{
+  "codmun": "38006",
+  "slug": "arona",
+  "municipio": "Arona",
+  "sr_windows": 2115,
+  "probe_metrics": {
+    "n_pos": 12187,
+    "n_neg_clean": 35980,
+    "cv_auc": 0.9996,
+    "cv_prec": 0.9943,
+    "cv_rec": 0.9902
+  },
+  "dino_blobs_p90": 1550,
+  "candidates_total": 265,
+  "pending_vlm": 243,
+  "overlaps_gt50": 16,
+  "hsv_pools": 6,
+  "enp_candidates": 12,
+  "near_pool_25m": 95,
+  "elapsed_s": 1058.8
+}

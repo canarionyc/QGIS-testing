@@ -1,0 +1,21 @@
+{
+  "codmun": "38019",
+  "slug": "guia_de_isora",
+  "municipio": "Guia de Isora",
+  "sr_windows": 2023,
+  "probe_metrics": {
+    "n_pos": 17769,
+    "n_neg_clean": 52388,
+    "cv_auc": 0.9998,
+    "cv_prec": 0.9961,
+    "cv_rec": 0.9927
+  },
+  "dino_blobs_p90": 1580,
+  "candidates_total": 217,
+  "pending_vlm": 212,
+  "overlaps_gt50": 3,
+  "hsv_pools": 2,
+  "enp_candidates": 0,
+  "near_pool_25m": 63,
+  "elapsed_s": 973.7
+}
