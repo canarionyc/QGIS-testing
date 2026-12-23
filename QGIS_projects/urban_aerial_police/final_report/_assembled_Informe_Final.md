@@ -11,9 +11,9 @@
 </div>
 
 <div class="cover-strip">
-  <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_vv_reportajes/img/38006A00200020_calle_sv.jpg" alt="Casa Martin">
-  <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_44_reportajes/img/38001A00400128_vista_3d.jpg" alt="Hacienda Lomo Cardón 3D">
-  <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_vv_reportajes/img/38001A01100082_anuncio_ext.jpg" alt="Tenplata">
+  <img src="../coastal_corridor/enp_vv_reportajes/img/38006A00200020_calle_sv.jpg" alt="Casa Martin">
+  <img src="../coastal_corridor/enp_44_reportajes/img/38001A00400128_vista_3d.jpg" alt="Hacienda Lomo Cardón 3D">
+  <img src="../coastal_corridor/enp_vv_reportajes/img/38001A01100082_anuncio_ext.jpg" alt="Tenplata">
 </div>
 
 ## Índice General
@@ -29,9 +29,7 @@
 8. **Anexo IV — Marco Normativo, Bibliografía y Stack Tecnológico.**
 9. **Conclusiones Personales** *(página final reservada para el autor)*.
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 # Hallazgos Destacados — Casos de Máximo Riesgo Verificados
 
 Antes de entrar en el detalle metodológico, esta galería resume los **cinco casos más representativos** descubiertos en el corredor costero Sur y Oeste de Tenerife. Todos han sido verificados visualmente (ortofoto `12,5 cm`, vista 3D y pie de calle) y cotejados contra el Registro Oficial de CEE de Canarias (**0 certificados inscritos** en los cinco casos).
@@ -39,7 +37,7 @@ Antes de entrar en el detalle metodológico, esta galería resume los **cinco ca
 <div class="card-grid">
   <div class="case-card">
     <div class="card-head risk-high">1 · Casa Martin — Montaña de Guaza (Riesgo 90)</div>
-    <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_vv_reportajes/img/38006A00200020_calle_sv.jpg" alt="Casa Martin Street View mayo 2026">
+    <img src="../../coastal_corridor/enp_vv_reportajes/img/38006A00200020_calle_sv.jpg" alt="Casa Martin Street View mayo 2026">
     <div class="card-body">
       <strong>Flujo Inverso · Ref. <code>38006A00200020</code> (Arona, <code>SRPA-1</code>, 1995)</strong><br/>
       Conjunto de <code>675 m²</code> a <code>37,8 m</code> del Monumento Natural. Anunciado en Booking.com con <strong>0 registros VV</strong> y <strong>0 CEE oficiales</strong>. Vista de mayo 2026 muestra bloque de hormigón visto sin revestir, pintura desconchada y escombros.
@@ -48,7 +46,7 @@ Antes de entrar en el detalle metodológico, esta galería resume los **cinco ca
   </div>
   <div class="case-card">
     <div class="card-head risk-high">2 · Hacienda Lomo Cardón — Barranco del Infierno (Riesgo 90)</div>
-    <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_44_reportajes/img/38001A00400128_vista_3d.jpg" alt="Hacienda Lomo Cardón 3D">
+    <img src="../../coastal_corridor/enp_44_reportajes/img/38001A00400128_vista_3d.jpg" alt="Hacienda Lomo Cardón 3D">
     <div class="card-body">
       <strong>Convergencia AMBOS Flujos · Ref. <code>38001A00400128</code> (Adeje, <code>SRPN</code>, 1988)</strong><br/>
       Declarada en Catastro como <code>2_agriculture</code> pero oculta <strong><code>636 m²</code> de vivienda</strong> (incluyendo semisótano de <code>184 m²</code>) + piscina de <strong><code>126 m²</code></strong>. Anuncio activo en Vrbo a <code>55 m</code>, <strong>0 VV</strong> y <strong>0 CEE</strong>.
@@ -60,7 +58,7 @@ Antes de entrar en el detalle metodológico, esta galería resume los **cinco ca
 <div class="card-grid">
   <div class="case-card">
     <div class="card-head risk-med">3 · Tenplata / Templata — Barranco de Erques (Riesgo 80)</div>
-    <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_vv_reportajes/img/38001A01100082_cotejo_fachada.jpg" alt="Cotejo visual Tenplata Parcela 82">
+    <img src="../../coastal_corridor/enp_vv_reportajes/img/38001A01100082_cotejo_fachada.jpg" alt="Cotejo visual Tenplata Parcela 82">
     <div class="card-body">
       <strong>Flujo Inverso · Ref. verificada <code>38001A01100082</code> (Adeje, <code>SRPN</code>, 2002)</strong><br/>
       Cotejo fotográfico directo demuestra que la casa alquilada es de <strong>2002 (pos-Ley 12/1994)</strong> en suelo agrario (<code>108 m²</code> vivienda + porche metálico sin catastrar) con <strong>0 CEE</strong>, mientras la inscripción VV y el CEE <code>G</code> figuran en la parcela vecina (<code>00096</code>, 1989).
@@ -70,8 +68,8 @@ Antes de entrar en el detalle metodológico, esta galería resume los **cinco ca
   <div class="case-card">
     <div class="card-head risk-teal">4 · Ampliación Guaza (358 m²) &amp; 5 · Cueva Jardines de Ifonche</div>
     <div class="mini-pair">
-      <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_44_reportajes/img/38006A00200016_vista_3d.jpg" alt="Ampliación Montaña de Guaza 3D">
-      <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_vv_audit/media/barranco_del_infierno/barranco_del_infierno_01_jardines_de_ifonche_place_0.jpg" alt="Jardines de Ifonche habitación cueva">
+      <img src="../../coastal_corridor/enp_44_reportajes/img/38006A00200016_vista_3d.jpg" alt="Ampliación Montaña de Guaza 3D">
+      <img src="../../coastal_corridor/enp_vv_audit/media/barranco_del_infierno/barranco_del_infierno_01_jardines_de_ifonche_place_0.jpg" alt="Jardines de Ifonche habitación cueva">
     </div>
     <div class="card-body">
       <strong>Izq. (Flujo Directo, <code>38006A00200016</code>):</strong> Ala de teja de <strong><code>358 m²</code> sin catastrar</strong> adosada a vivienda de 1990 en Montaña de Guaza (<strong>0 CEE</strong>).
@@ -81,9 +79,7 @@ Antes de entrar en el detalle metodológico, esta galería resume los **cinco ca
   </div>
 </div>
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 # Capítulo 1 — Introducción: Expansión Urbana y Presión sobre el Suelo Rústico y los EENNPP
 
 ## 1.1 El desbordamiento territorial en Tenerife (2017–2025)
@@ -99,9 +95,12 @@ Para cuantificar esta dinámica a escala insular antes de descender al detalle p
 | Nueva expansión rural → urbana de alta confianza (2017–2025) | **+245,0 ha (+2,45 km², +0,9 %)** |
 | Concentración en focos del Corredor Sur (A + B + C + Costa del Silencio) | **97,3 ha (~40 % del crecimiento insular)** |
 
-![Expansión rural a urbana en Tenerife 2017–2025](C:/dev/QGIS-testing/gee_tenerife/tenerife_urban_expansion_2017_2025.png)
-*Figura 1.1: Expansión edificada de alta confianza en Tenerife entre 2017 y 2025 (+245 ha) mediante embeddings satelitales 64-D a 10 m en Google Earth Engine.*
-
+```{=latex}
+\begin{center}
+\includegraphics[height=14.2cm,keepaspectratio]{C:/dev/QGIS-testing/gee_tenerife/tenerife_urban_expansion_2017_2025.png}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 1.1: Expansión edificada de alta confianza en Tenerife entre 2017 y 2025 (+245 ha) mediante embeddings satelitales 64-D a 10 m en Google Earth Engine.}
+\end{center}
+```
 Los principales focos de transformación rural → urbana detectados por satélite se concentran precisamente en el **Sur de Tenerife**, donde coinciden el crecimiento demográfico, los ejes viarios y la franja turística:
 
 | Rango | Foco territorial (Coordenadas centroide) | Expansión 2017–2025 |
@@ -113,9 +112,7 @@ Los principales focos de transformación rural → urbana detectados por satéli
 | **5** | **Las Galletas / Costa del Silencio — El Fraile** (`28,0174, -16,6868`) | **+16,8 ha** |
 | **6** | **Noroeste / Icod — Garachico** (`28,3124, -16,8321`) | **+13,1 ha** |
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 
 ## 1.2 Del fenómeno macro al problema de disciplina urbanística
 
@@ -125,48 +122,79 @@ El crecimiento difuso sobre el suelo rústico adopta tres formas difíciles de v
 2. **Viviendas encubiertas bajo uso agrario (`2_agriculture`):** fincas declaradas como almacenes que ocultan chalets y piscinas.
 3. **Explotación turística sin control en suelos protegidos:** viviendas alquiladas online en `EENNPP` sin registro VV ni CEE.
 
-![Mapa diagnóstico en El Fraile: Catastro sobre Suelo Rústico y Ortofoto](C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/PoC_Arona_ElFraile_Catastro_SR.png)
-*Figura 1.2: Piloto diagnóstico en El Fraile (Arona) mostrando edificaciones consolidadas sobre `SRPA-1` (A), invasión de banda viaria `SRPI` (B) y núcleos sin cartografiar en Catastro (C).*
-
+```{=latex}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/PoC_Arona_ElFraile_Catastro_SR.png}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 1.2: Piloto diagnóstico en El Fraile (Arona) mostrando edificaciones consolidadas sobre \texttt{SRPA-1} (A), invasión de banda viaria \texttt{SRPI} (B) y núcleos sin cartografiar en Catastro (C).}
+\end{center}
+```
 ## 1.3 Ámbito del proyecto
 
 El estudio cubre **12 municipios costeros** (El Rosario a Santiago del Teide; `263,4 km²`, `208,3 km²` de Suelo Rústico) y el **100 % de los 18 Espacios Naturales Protegidos** del corredor. Todo el material y los dosieres individuales se publican en [structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura](https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura).
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 # Capítulo 2 — Metodología de Doble Flujo (Directo e Inverso)
 
 La experiencia del piloto de **El Fraile (Arona)** demostró que el barrido aéreo clásico no detecta viviendas ya catastradas sin piscina, mientras que el rastreo turístico no detecta villas privadas no alquiladas. Por ello, el sistema fusiona **dos flujos complementarios** sobre `EPSG:4083` (`REGCAN95 / UTM 28N`), integrados en **PostGIS** y **QGIS**.
 
-![Diagrama de flujo del doble pipeline Directo e Inverso](C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_workflow_dual.svg)
-*Figura 2.1: Arquitectura completa de doble flujo (generada con Graphviz) integrando detección aérea (DINOv2 + SAM 2.1 + HSV + VLM), auditoría turística inversa (VV + no-VV + Google Maps Places), cruce oficial CEE (402.363 registros) y control de calidad visual.*
-
+```{=latex}
+\begin{center}
+\includegraphics[width=0.95\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_workflow_dual.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 2.1: Arquitectura completa de doble flujo (generada con Graphviz) integrando detección aérea (DINOv2 + SAM 2.1 + HSV + VLM), auditoría turística inversa (VV + no-VV + Google Maps Places), cruce oficial CEE (402.363 registros) y control de calidad visual.}
+\end{center}
+```
 ## 2.1 Claves operativas de cada rama
 
 - **Rama Directa (Fases 0, 0b, 2 y 3):** Cruza planeamiento municipal (`CLA.shp`, PGO Arona 1994 tras la sentencia TSJC de 2014) con Catastro INSPIRE, escanea piscinas azules en espacio **HSV** alrededor de fincas agrarias (`25 m`), segmenta obra sin catastrar con **DINOv2 + SAM 2.1** sobre ortofoto GRAFCAN (`12,5 cm/px`) y audita las `44` detecciones ENP con **Gemini VLM** (tarjetas duales `896×448 px`, umbral habitabilidad `25 m²`, *Decreto 117/2006*).
 - **Rama Inversa (Turismo → Territorio y CEE):** Cubre el **100 %** de cada uno de los `18` EENNPP costeros más franja de `50 m` en `SR*` mediante `96` círculos deduplicados (`200 m`), fusiona `30.416` VV + `662` alojamientos no-VV + *Google Maps Places API (New)*, consulta Catastro OVC (`Consulta_DNPRC` + división horizontal `lrcdnp`), verifica el **Registro Oficial de CEE de Canarias** (`rcee_canarias.csv`) y exige **control visual directo** (Street View y ortofoto) para eliminar falsos positivos.
 
+<!-- pagebreak -->
+# Capítulo 2b — Piloto Diagnóstico en El Fraile (Arona): Hallazgos, Trampas Legales y Validación IA
 
-<div class="page-break"></div>
+Antes de escalar la auditoría a los 12 municipios costeros, el piloto de **El Fraile (Arona)** permitió descubrir anomalías territoriales, jurídicas y catastrales clave que estructuran el sistema completo.
 
+## 2b.1 Trampas jurídicas y paradojas catastrales verificadas
+
+- **Reviviscencia del PGO de Arona de 1994:** La sentencia del **TSJC de 25 de abril de 2014** anuló íntegramente el PGO de 2011, devolviendo vigencia al **PGO de 1994**. En la capa homogeneizada SIPU 2.1, `SRPA-1` traduce el antiguo `SNU 16a` (*Interés Agrícola*). En las bandas de protección de infraestructuras (`SRPI`, `187` edificios con solape en Arona), la cartografía real sobre ortofoto prevalece sobre esquinas CAD esquemáticas de 1994 (óvalo B).
+- **Paradoja Catastro frente a Registro de la Propiedad:** Aunque las viviendas sin licencia en Suelo Rústico no pueden inscribirse en el Registro de la Propiedad, el Catastro fiscal sí las cartografía y tributa: en Arona afloran **`3.065` edificios en `SR*`**, de los cuales **`2.452` (`80,0 %`)** constan ya como residenciales (`296` en el entorno inmediato de El Fraile). No obstante, el Catastro es una foto fija fiscal que también contiene etiquetas obsoletas (p. ej., `38006A00400277`, rotulada como residencial pese a presentar aspecto de nave y acopios).
+- **Parcelaciones informales en fincas indivisas (Estrella del Sur):** Fincas rústicas de gran tamaño sin segregación legal (`38006A00400359` de `8.830 m²`, `00384` de `4.846 m²`, `00356` de `12.625 m²`, `00358` de `16.146 m²`) albergan calles privadas pavimentadas, chalets y piscinas, detectables de forma determinista por anomalía de cardinalidad (`área > 3.000 m²` y `>= 2` viviendas).
+- **Piscinas («albercas») codificadas como edificios (`002200800CS30B`):** En *C/ Trujillo 2* (1997), una piscina con forma orgánica/riñón de `20,3 m²` figura fusionada dentro del edificio residencial en Catastro INSPIRE (`DEPORTIVO 19 m²`, `numberOfFloorsAboveGround = 0`). En Canarias persiste la picaresca histórica de declarar piscinas recreativas como *albercas* agrícolas (e incluso trampolines como «torres de observación de calidad del agua»).
+
+## 2b.2 Parque informal de caravanas/bungalows y validación VLM (`191` tarjetas)
+
+El mayor foco sin catastrar de El Fraile —el **parque informal de caravanas y bungalows en `38006A00400280`** (`16.464 m²`, al noroeste)— había sido descartado inicialmente por un filtro de manchas `> 5.000 m²`. Al segmentarlo mediante máximos locales `5×5`, se recuperaron **`32` viviendas no catastradas (`4.150,1 m²`)**.
+
+| Métrica de validación en El Fraile (`191` detecciones `strict_p90`) | `vivienda` | `almacen_o_cobertizo` | `no_edificacion_fp` |
+| :--- | ---: | ---: | ---: |
+| Polígonos clasificados por Gemini v3 (`74,3 s`, 0 fallos) | **67** (`13.519 m²`) | **61** (`6.844 m²`) | **63** (`33,0 %` FP filtrados) |
+| Presencia de piscina/jacuzzi `>= 2,5 m²` en `25 m` (**separación `4,5×`**) | **40 (`59,7 %`)** | **8 (`13,1 %`)** | `17` *(incl. 5 piscinas HSV)* |
+
+En la comparativa sobre `N = 70` tarjetas duales (`896×448 px`, 6-shot), **`Gemini 3.5 Flash-Lite`** fue ~`15×` más rápido que **`Qwen2.5-VL-7B`** local en RTX 5070 (`74,3 s` frente a `~16 s/tarjeta`) y alcanzó **`10/10`** en el conjunto visual de control (`60,0 %` acuerdo 3 clases / `81,4 %` binario con el modelo local).
+
+<div class="fraile-trio"></div>
+
+<!-- pagebreak -->
 # Capítulo 3 — Resultados Consolidados del Corredor Costero
 
 ## 3.1 Depuración visual y separación por Registro Oficial de CEE
 
 El barrido integral de los `18` EENNPP del corredor (`96` círculos) confirmó que **`11` espacios naturales están completamente libres** de alojamientos turísticos. Sobre las `63` entidades halladas en los `7` ENP restantes, el control visual descartó **56 falsos positivos (`88,9 %`)** —`33` bloques urbanos en bordes `SUC/SUSNO` (Palm-Mar, Los Cristianos, Los Gigantes) y `23` pines mal geolocalizados (*Caldera del Rey*, ladera virgen de *Guaza*)—, aislando **7 casos reales ENP/SR** sin ruido. Al cruzar todos los casos confirmados (Directo + Inverso) contra los `166.869` CEE de Tenerife, **el 100 % (`8/8`) de los casos con alertas carecen de CEE**, frente al **100 % (`3/3`)** de las parcelas conformes, que sí lo poseen (`D`, `E`, `G`).
 
-![Depuración visual 18 EENNPP y separación CEE](C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_enp_funnel_cee.svg)
-*Figura 3.1: Izquierda — depuración visual de 63 entidades brutas en 18 EENNPP hasta 7 casos reales verificados. Derecha — separación perfecta (8/8 sin CEE frente a 3/3 con CEE vigente) en el Registro Autonómico.*
-
+```{=latex}
+\begin{center}
+\includegraphics[width=0.95\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_enp_funnel_cee.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 3.1: Izquierda — depuración visual de 63 entidades brutas en 18 EENNPP hasta 7 casos reales verificados. Derecha — separación perfecta (8/8 sin CEE frente a 3/3 con CEE vigente) en el Registro Autonómico.}
+\end{center}
+```
 ## 3.2 Distribución municipal en Suelo Rústico (`12` municipios)
 
-![Marcador municipal de obra no catastrada y piscinas en suelo agrario](C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_municipality_sr_bars.svg)
-*Figura 3.2: Distribución por municipio de los 2.417 candidatos Fase 2 sin catastrar (izquierda) y los 420 edificios declarados como agrarios con piscina en 25 m (derecha) en el corredor costero Sur y Oeste.*
-
-
-<div class="page-break"></div>
-
+```{=latex}
+\begin{center}
+\includegraphics[width=0.95\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_municipality_sr_bars.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 3.2: Distribución por municipio de los 2.417 candidatos Fase 2 sin catastrar (izquierda) y los 420 edificios declarados como agrarios con piscina en 25 m (derecha) en el corredor costero Sur y Oeste.}
+\end{center}
+```
+<!-- pagebreak -->
 
 ## 3.3 Tabla Maestra Unificada de los 10 Casos Verificados en EENNPP
 
@@ -188,24 +216,25 @@ Todos los dosieres individuales están publicados en el portal web del proyecto 
 <div class="card-grid">
   <div class="case-card">
     <div class="card-head risk-med">Barranco del Infierno — Villa Diana (38001A00400123)</div>
-    <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_44_reportajes/img/38001A00400123_streetview.jpg" alt="Villa Diana Street View">
+    <img src="../../coastal_corridor/enp_44_reportajes/img/38001A00400123_streetview.jpg" alt="Villa Diana Street View">
     <div class="card-body">Muro opaco y barrera de acceso (Street View mayo 2026) ocultando vivienda de <code>344 m²</code> y piscina de <code>46,5 m²</code> bajo etiqueta agraria.</div>
   </div>
   <div class="case-card">
     <div class="card-head risk-teal">Barranco de Erques — Finca con piscina (38001A01100074)</div>
-    <img src="C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_44_reportajes/img/38001A01100074_vista_3d.jpg" alt="38001A01100074 3D">
+    <img src="../../coastal_corridor/enp_44_reportajes/img/38001A01100074_vista_3d.jpg" alt="38001A01100074 3D">
     <div class="card-body">Tres volúmenes residenciales y piscina (1993) enclavados entre invernaderos de platanera dentro del Paisaje Protegido (<code>0</code> CEE oficiales).</div>
   </div>
 </div>
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 # Capítulo 4 — Conclusiones Operativas y Recomendaciones
 
-![Línea temporal normativa y técnica 1994–2026](C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_legal_timeline.svg)
-*Figura 4.1: Hitos normativos de Canarias (1994–2021) utilizados como criterios de auditoría temporal y documental en 2026.*
-
+```{=latex}
+\begin{center}
+\includegraphics[width=0.95\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_legal_timeline.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 4.1: Hitos normativos de Canarias (1994–2021) utilizados como criterios de auditoría temporal y documental en 2026.}
+\end{center}
+```
 ## 4.1 Conclusiones técnicas principales
 
 1. **Presión territorial demostrada a doble escala:** La expansión edificada detectada por satélite en Tenerife (`+245 ha` entre 2017 y 2025) se concentra en el Sur y se traduce sobre el terreno en tres fenómenos medibles: `420` fincas agrarias con piscina, `2.535` construcciones sin catastrar en Suelo Rústico costero y explotaciones turísticas activas en el borde o interior de Espacios Naturales Protegidos.
@@ -219,9 +248,11 @@ Todos los dosieres individuales están publicados en el portal web del proyecto 
 - **Regularización catastral y control de uso turístico en fincas pre-1994:** Cotejar licencias originales y posible explotación turística en **Hacienda Lomo Cardón** (`38001A00400128`, `636 m²` vivienda + `126 m²` piscina bajo etiqueta agraria y anuncio Vrbo) y **Villa Diana** (`38001A00400123`), así como verificar mediante fotografía aérea histórica la fecha del ala de `358 m²` de **Montaña de Guaza** (`38006A00200016`).
 - **Mejora de datos públicos:** Comunicar a la Dirección General de Ordenación Turística las desviaciones sistemáticas de geocodificación detectadas en el Registro VV (p. ej., los 9 expedientes de *Bungalows Tamaragua* situados sobre la ladera protegida de Montaña de Guaza) y exigir la referencia catastral completa de 20 caracteres en toda declaración responsable turística, enlazada automáticamente al Registro de CEE.
 
+## 4.3 Cautela especial sobre el Suelo Rústico de Asentamiento Rural (`SRAR`) y Protección Agraria (`SRPA`)
 
-<div class="page-break"></div>
+Mención aparte merece la categoría de **Suelo Rústico de Asentamiento Rural (`SRAR` / `SRAS`, Art. 35–36 de la *Ley 4/2017*)** —así como las viviendas vinculadas a explotaciones en **Protección Agraria (`SRPA`)**—. Su finalidad legal es estrictamente social y productiva: permitir que pequeñas comunidades rurales residan en suelo rústico por necesidad de proximidad a las labores agrícolas tradicionales. Sin embargo, nuestro cruce espacial de establecimientos turísticos no-VV (Anexo I) demuestra que **`36` de los `45` alojamientos reglados en Suelo Rústico (`80,0 %`)** se concentran precisamente en **`SRAR` (`25`, 23 Casas Rurales)** y **`SRPA` (`11`, 8 Casas Rurales y 3 Hoteles Rurales)**. Sin un control estricto de la vinculación agraria y de la capacidad de carga, esta excepción legal puede desvirtuarse como puerta trasera para la terciarización turística mediante *Casas Rurales* y *Viviendas Vacacionales*.
 
+<!-- pagebreak -->
 
 <div class="annex-compact" markdown="1">
 # Anexo I — Clasificación de Alojamientos Turísticos y Estadísticas por Clase de Suelo (`SRXX`)
@@ -248,9 +279,12 @@ La normativa turística de Canarias (*Ley 7/1995*, *Decreto 142/2010* y *Decreto
 
 ## A1.3 Alojamientos no-VV (*Extrahoteleros sin VV* + *Hoteleros*) por Clase de Suelo (`SRXX`)
 
-![Alojamientos reglados no-VV en Suelo Rústico por categoría SRXX](C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_novv_srxx_chart.svg)
-*Figura A1.1: Distribución de los 45 establecimientos hoteleros y extrahoteleros (sin VV) ubicados sobre Suelo Rústico en Tenerife, desglosados por subcategoría `SRXX` y tipología.*
-
+```{=latex}
+\begin{center}
+\includegraphics[width=0.84\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_novv_srxx_chart.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura A1.1: Distribución de los 45 establecimientos hoteleros y extrahoteleros (sin VV) ubicados sobre Suelo Rústico en Tenerife, desglosados por subcategoría \texttt{SRXX} y tipología.}
+\end{center}
+```
 El cruce espacial de los **`662`** establecimientos no-VV geocodificados de Tenerife frente a las `15` capas municipales SIPU `CLA.shp` (`3.668` polígonos), `eennpp.shp` y `190.394` parcelas catastrales arroja el siguiente desglose:
 
 | Tipología | `SRAR` | `SRPA` | `SRPC` | `SRPI` | `SRPN` | `SRPP` | `SRPT` | `SU` | `SUNP/SUS` | Sin SIPU local* | Total |
@@ -266,13 +300,11 @@ El cruce espacial de los **`662`** establecimientos no-VV geocodificados de Tene
 
 *\*Nota: Los `234` establecimientos sin SIPU local se sitúan en municipios del Norte de Tenerife fuera de los 12 municipios del corredor costero analizado (`45` establecimientos en total se localizan en `SR*` y `21` dentro de `EENNPP`, destacando `11` en el Parque Rural de Teno y `1` Casa Rural —Altos Cruz de Tea— en Montaña Colorada, `SRPN`).*
 
-**Lectura clave:** El **100 %** de los hoteles convencionales y apartamentos turísticos del corredor costero se asientan en suelo urbano o urbanizable (`SU`/`SUNP`); la presencia reglada en Suelo Rústico (`45` casos) corresponde casi exclusivamente a **Casas Rurales (`37`)** y **Hoteles Rurales (`5`)**, concentrados en `SRAR` (asentamiento rural, `25`) y `SRPA` (protección agraria, `11`).
+**Lectura clave y cautela en `SRAR` / `SRPA`:** El **100 %** de los hoteles convencionales y apartamentos turísticos del corredor costero se asientan en suelo urbano o urbanizable (`SU`/`SUNP`); la presencia reglada en Suelo Rústico (`45` casos) corresponde casi exclusivamente a **Casas Rurales (`37`)** y **Hoteles Rurales (`5`)**, con un **`80,0 %` (`36/45`)** concentrado en **`SRAR`** (*Asentamiento Rural*, `25`) y **`SRPA`** (*Protección Agraria*, `11`). Dado que el asentamiento rural existe para facilitar la residencia de pequeñas comunidades ligadas al trabajo agrícola, estas categorías deben vigilarse con especial cautela frente a su posible abuso como vía de implantación de *Casas Rurales* y *Viviendas Vacacionales*.
 
 </div>
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 
 <div class="annex-compact" markdown="1">
 # Anexo II — Lógica del Índice de Riesgo Territorial (`0–100`)
@@ -303,9 +335,12 @@ Para evitar que errores de geocodificación o solapes de borde contaminen la lis
 
 ## A2.3 Ejemplos de cálculo verificados
 
-![Desglose del índice de riesgo en 5 casos tipo](C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_risk_breakdown.svg)
-*Figura A2.1: Composición aditiva de la puntuación de riesgo (0–100) en los cinco casos representativos y efecto de las reglas de depuración por control visual.*
-
+```{=latex}
+\begin{center}
+\includegraphics[width=0.86\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_risk_breakdown.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura A2.1: Composición aditiva de la puntuación de riesgo (0–100) en los cinco casos representativos y efecto de las reglas de depuración por control visual.}
+\end{center}
+```
 | Caso verificado | Desglose de puntos | Puntuación final |
 | :--- | :--- | ---: |
 | **Casa Martin** (`38006A00200020`, Guaza) | Perímetro `SRPA-1` (`+10`) + `SHADOW_VV` (`+25`) + `AGRI_DISGUISE` (`+20`) + `POST_1994` (`+20`, 1995) + `CONFIRMED_UNFINISHED` (`+15`) | **90** |
@@ -316,9 +351,7 @@ Para evitar que errores de geocodificación o solapes de borde contaminen la lis
 
 </div>
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 # Anexo III — Glosario de Siglas y Términos Técnicos
 
 <div class="glossary-compact" markdown="1">
@@ -361,9 +394,7 @@ Glosario alfabético en lenguaje claro de las siglas, formatos, organismos, cate
 
 </div>
 
-
-<div class="page-break"></div>
-
+<!-- pagebreak -->
 
 <div class="annex-compact" markdown="1">
 # Anexo IV — Marco Normativo, Bibliografía y Stack Tecnológico
@@ -409,7 +440,7 @@ Glosario alfabético en lenguaje claro de las siglas, formatos, organismos, cate
 | **Base de datos espacial** | PostgreSQL `18` + PostGIS `3.6` (`urban_aerial_police.tenerife_coast`, índices `GIST`, 12 tablas y 4 vistas SQL) |
 | **Python y geoprocesamiento** | Python `3.12`, GeoPandas, Shapely, Rasterio, NumPy, SciPy, Pandas, Pillow, PyVista (modelos 3D topográficos) |
 | **IA y teledetección** | Google Earth Engine, PyTorch, DINOv2, SAM 2.1, Gemini API, OpenCV/HSV (escáner de piscinas) |
-| **Maquetación y entrega** | Markdown modular con preprocesador `{{include: ...}}` (`final_report/build_final_report.py`), HTML/CSS A4 y renderizado headless con Microsoft Edge |
+| **Maquetación y entrega** | Markdown modular con preprocesador `{{include: ...}}` (`final_report/build_final_report.py`), **Pandoc 3.7 + XeLaTeX** (`Latin Modern Roman` + `microtype` + gráficos vectoriales) y portal web GitHub Pages |
 
 </div>
 <div class="personal-page">

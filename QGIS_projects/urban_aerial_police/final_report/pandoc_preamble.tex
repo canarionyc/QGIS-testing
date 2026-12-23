@@ -1,0 +1,104 @@
+% Pandoc + XeLaTeX publication preamble (authentic LaTeX typography & HarfBuzz kerning)
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX, Scale=MatchLowercase}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Calibri}
+\setmonofont[Scale=0.84]{Consolas}
+
+\usepackage{microtype}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{hyperref}
+
+% Brand palette
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{tealaccent}{HTML}{0F766E}
+\definecolor{slatebody}{HTML}{1F2937}
+\definecolor{slatemuted}{HTML}{475569}
+\definecolor{softbg}{HTML}{F8FAFC}
+\definecolor{bordergray}{HTML}{CBD5E1}
+\definecolor{riskhigh}{HTML}{B91C1C}
+\definecolor{riskmed}{HTML}{B45309}
+\definecolor{linkblue}{HTML}{1D4ED8}
+\definecolor{personalpink}{HTML}{FCE7F3}
+\definecolor{personalolive}{HTML}{4B5D2A}
+\definecolor{personalolivedark}{HTML}{3B4A1F}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  urlcolor=linkblue,
+  citecolor=tealaccent,
+  pdftitle={Policía Aérea del Suelo — Informe Final},
+  pdfauthor={Trabajo de Fin de Asignatura · Tenerife}
+}
+
+% Clean typography & spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\renewcommand{\baselinestretch}{1.12}
+\color{slatebody}
+
+% Section styling
+\titleformat{\section}{\Large\sffamily\bfseries\color{navy}}{}{0pt}{}[\vspace{2pt}{\color{navy}\titlerule[1.2pt]}]
+\titlespacing*{\section}{0pt}{4pt}{7pt}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{navy}}{}{0pt}{}[\vspace{1pt}{\color{bordergray}\titlerule[0.5pt]}]
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\titleformat{\subsubsection}{\normalsize\sffamily\bfseries\color{tealaccent}}{}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{7pt}{3pt}
+
+% Running headers & footers (suppressed on cover and personal page)
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{slatemuted}Policía Aérea del Suelo · Corredor Costero Sur y Oeste de Tenerife}
+\fancyhead[R]{\footnotesize\sffamily\color{slatemuted}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{bordergray}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+% Compact table defaults & single-level TOC so Cover + TOC fit cleanly on Page 1
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{5pt}
+
+% Keep figures right where placed & nicely scaled
+\makeatletter
+\def\fps@figure{H}
+\makeatother
+
+% Reusable tcolorbox styles
+\newtcolorbox{casecard}[2]{
+  enhanced,
+  colback=white,
+  colframe=bordergray,
+  colbacktitle=#1,
+  coltitle=white,
+  fonttitle=\sffamily\bfseries\footnotesize,
+  title={#2},
+  boxrule=0.6pt,
+  arc=2.5pt,
+  left=5pt, right=5pt, top=4pt, bottom=5pt,
+  toptitle=3pt, bottomtitle=3pt
+}
+
+\newtcolorbox{webcallout}{
+  enhanced,
+  colback=softbg,
+  colframe=linkblue,
+  leftrule=3.5pt,
+  rightrule=0.5pt, toprule=0.5pt, bottomrule=0.5pt,
+  arc=2pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  fontupper=\sffamily\small
+}

@@ -96,11 +96,13 @@ digraph DualPipeline {
 """
     dot_path = FIG_DIR / "fig_workflow_dual.dot"
     svg_path = FIG_DIR / "fig_workflow_dual.svg"
+    pdf_path = FIG_DIR / "fig_workflow_dual.pdf"
     dot_path.write_text(dot_src.strip() + "\n", encoding="utf-8")
-    res = subprocess.run(["dot", "-Tsvg", str(dot_path), "-o", str(svg_path)], capture_output=True, text=True)
-    if res.returncode != 0:
-        raise RuntimeError(f"Graphviz dot failed: {res.stderr}")
-    print(f"OK {svg_path.name} ({svg_path.stat().st_size:,} bytes)")
+    for fmt, outp in (("svg", svg_path), ("pdf", pdf_path)):
+        res = subprocess.run(["dot", f"-T{fmt}", str(dot_path), "-o", str(outp)], capture_output=True, text=True)
+        if res.returncode != 0:
+            raise RuntimeError(f"Graphviz dot -T{fmt} failed: {res.stderr}")
+    print(f"OK {svg_path.name} + {pdf_path.name}")
 
 
 def build_enp_funnel_and_cee() -> None:
@@ -147,8 +149,9 @@ def build_enp_funnel_and_cee() -> None:
     fig.tight_layout(pad=1.2)
     out = FIG_DIR / "fig_enp_funnel_cee.svg"
     fig.savefig(out, format="svg")
+    fig.savefig(out.with_suffix(".pdf"), format="pdf")
     plt.close(fig)
-    print(f"OK {out.name} ({out.stat().st_size:,} bytes)")
+    print(f"OK {out.name} + .pdf")
 
 
 def build_municipality_scoreboard() -> None:
@@ -198,8 +201,9 @@ def build_municipality_scoreboard() -> None:
     fig.tight_layout(pad=1.0)
     out = FIG_DIR / "fig_municipality_sr_bars.svg"
     fig.savefig(out, format="svg")
+    fig.savefig(out.with_suffix(".pdf"), format="pdf")
     plt.close(fig)
-    print(f"OK {out.name} ({out.stat().st_size:,} bytes)")
+    print(f"OK {out.name} + .pdf")
 
 
 def build_novv_srxx_chart() -> None:
@@ -233,8 +237,9 @@ def build_novv_srxx_chart() -> None:
     fig.tight_layout(pad=1.0)
     out = FIG_DIR / "fig_novv_srxx_chart.svg"
     fig.savefig(out, format="svg")
+    fig.savefig(out.with_suffix(".pdf"), format="pdf")
     plt.close(fig)
-    print(f"OK {out.name} ({out.stat().st_size:,} bytes)")
+    print(f"OK {out.name} + .pdf")
 
 
 def build_risk_breakdown_chart() -> None:
@@ -286,8 +291,9 @@ def build_risk_breakdown_chart() -> None:
     fig.tight_layout(pad=1.0)
     out = FIG_DIR / "fig_risk_breakdown.svg"
     fig.savefig(out, format="svg")
+    fig.savefig(out.with_suffix(".pdf"), format="pdf")
     plt.close(fig)
-    print(f"OK {out.name} ({out.stat().st_size:,} bytes)")
+    print(f"OK {out.name} + .pdf")
 
 
 def build_legal_timeline() -> None:
@@ -324,8 +330,9 @@ def build_legal_timeline() -> None:
     fig.tight_layout(pad=0.6)
     out = FIG_DIR / "fig_legal_timeline.svg"
     fig.savefig(out, format="svg")
+    fig.savefig(out.with_suffix(".pdf"), format="pdf")
     plt.close(fig)
-    print(f"OK {out.name} ({out.stat().st_size:,} bytes)")
+    print(f"OK {out.name} + .pdf")
 
 
 def main() -> int:

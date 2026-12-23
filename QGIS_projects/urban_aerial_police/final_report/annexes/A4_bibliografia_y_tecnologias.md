@@ -41,4 +41,4 @@
 | **Base de datos espacial** | PostgreSQL `18` + PostGIS `3.6` (`urban_aerial_police.tenerife_coast`, índices `GIST`, 12 tablas y 4 vistas SQL) |
 | **Python y geoprocesamiento** | Python `3.12`, GeoPandas, Shapely, Rasterio, NumPy, SciPy, Pandas, Pillow, PyVista (modelos 3D topográficos) |
 | **IA y teledetección** | Google Earth Engine, PyTorch, DINOv2, SAM 2.1, Gemini API, OpenCV/HSV (escáner de piscinas) |
-| **Maquetación y entrega** | Markdown modular con preprocesador `{{include: ...}}` (`final_report/build_final_report.py`), HTML/CSS A4 y renderizado headless con Microsoft Edge |
+| **Maquetación y entrega** | Markdown modular con preprocesador `{{include: ...}}` (`final_report/build_final_report.py`), **Pandoc 3.7 + XeLaTeX** (`Latin Modern Roman` + `microtype` + gráficos vectoriales) y portal web GitHub Pages |

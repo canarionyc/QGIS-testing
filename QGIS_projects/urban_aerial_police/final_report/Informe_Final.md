@@ -43,6 +43,10 @@
 
 <!-- pagebreak -->
 
+{{include: chapters/02b_piloto_el_fraile.md}}
+
+<!-- pagebreak -->
+
 {{include: chapters/03_resultados_corredor_costero.md}}
 
 <!-- pagebreak -->
