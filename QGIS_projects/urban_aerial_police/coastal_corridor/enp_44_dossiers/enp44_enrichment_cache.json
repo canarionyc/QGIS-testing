@@ -1,0 +1,4355 @@
+{
+  "38001A00400128": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CM LOMO DE LOS CARDONES 1 Polígono 4 Parcela 128 000600100CS30G - TARTAGO. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "800",
+      "construction_year": "1988",
+      "parcel_area_m2": "5347",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "452",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "APARCAMIENTO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "40",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "-1",
+          "door": "01",
+          "area_m2": "184",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "DEPORTIVO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "124",
+          "typology": "DEPORTES AIRE LIBRE"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "HR",
+          "desc": "HORTICOLAS-TIERRA ARABLE",
+          "area_m2": "4669"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "63"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Vrbo Property",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38679, Santa Cruz de Tenerife, Spain",
+          "dist_m": 100.4,
+          "uri": "https://maps.google.com/?cid=14503706685698172856&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100074": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA  Polígono 11 Parcela 74 PUNTA RISCO. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "247",
+      "construction_year": "2000",
+      "parcel_area_m2": "3179",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "105",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "46",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "DEPORTIVO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "31",
+          "typology": "DEPORTES AIRE LIBRE"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "65",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "1840"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "1092"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400123": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CM LOMO DE LOS CARDONES 2 Polígono 4 Parcela 123 001100100CS30G - FA¥ABE. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "609",
+      "construction_year": "1998",
+      "parcel_area_m2": "37478",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "56",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "20",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "51",
+          "typology": " DEPOSITOS"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "344",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "SOPORT. 50%",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "50",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "DEPORTIVO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "67",
+          "typology": "DEPORTES AIRE LIBRE"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "01",
+          "door": "01",
+          "area_m2": "10",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "01",
+          "door": "02",
+          "area_m2": "11",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "35905"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "934"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Veterinary Hospital El Madroñal",
+          "primary_type": "veterinary_care",
+          "types": [
+            "veterinary_care",
+            "pet_care",
+            "supplier",
+            "point_of_interest",
+            "store",
+            "food",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Sauce, 3, 38679 Fañabé, Santa Cruz de Tenerife, Spain",
+          "dist_m": 84.3,
+          "uri": "https://maps.google.com/?cid=7237379745251519044&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Ciao Piojitos",
+          "primary_type": "wellness_center",
+          "types": [
+            "wellness_center",
+            "medical_clinic",
+            "point_of_interest",
+            "health",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Calle El Sauce, 3 , Edificio El Naranjal Local 1 (El Madroñal), 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 104.2,
+          "uri": "https://maps.google.com/?cid=12437155926009227628&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Boulangerie Costa Adeje - Brunch & Gourmet Sandwiches",
+          "primary_type": "coffee_shop",
+          "types": [
+            "brunch_restaurant",
+            "breakfast_restaurant",
+            "coffee_shop",
+            "cafe",
+            "restaurant",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Residencial El Naranjal, local 2, 38660, C. el Sauce, 3, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 106.3,
+          "uri": "https://maps.google.com/?cid=12092059870038551341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Perfect Nails",
+          "primary_type": "nail_salon",
+          "types": [
+            "nail_salon",
+            "beauty_salon",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Ed. Los Castaños, C. el Sauce, 5, Loc 2, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 106.4,
+          "uri": "https://maps.google.com/?cid=16273630295928776167&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Calisthenics Park",
+          "primary_type": "park",
+          "types": [
+            "park",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Kurt Konrad Mayer, 33, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 123.6,
+          "uri": "https://maps.google.com/?cid=18041958532191157999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Navo’s park",
+          "primary_type": "athletic_field",
+          "types": [
+            "athletic_field",
+            "sports_activity_location",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Kurt Konrad Mayer, 33, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 150.5,
+          "uri": "https://maps.google.com/?cid=16610525233161554551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Kurt Konrad Y Cia S A",
+          "primary_type": "service",
+          "types": [
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38679 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 159.1,
+          "uri": "https://maps.google.com/?cid=1342018343255832618&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "El Madroñal Park",
+          "primary_type": "park",
+          "types": [
+            "park",
+            "tourist_attraction",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Kurt Konrad Mayer, 33, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 170.0,
+          "uri": "https://maps.google.com/?cid=672895645778446341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Parque Infantil El Madroñal",
+          "primary_type": "playground",
+          "types": [
+            "playground",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38679 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 185.2,
+          "uri": "https://maps.google.com/?cid=12485202905538711107&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "The New Villa Diana by Nolan Group",
+          "primary_type": "real_estate_agency",
+          "types": [
+            "real_estate_agency",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Almendro, c28, 38679 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 195.9,
+          "uri": "https://maps.google.com/?cid=15656623902569777943&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100050": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 50 PUNTA RISCO. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "442",
+      "construction_year": "1998",
+      "parcel_area_m2": "18374",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "237",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "125",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "9",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "34",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "37",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "3636"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTIZAL",
+          "area_m2": "850"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "1019"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "1203"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "249"
+        },
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "3331"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTIZAL",
+          "area_m2": "3583"
+        },
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "3824"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A01100026": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA 15(A) Polígono 11 Parcela 26 002000500CS21E RICASA. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "580",
+      "construction_year": "1950",
+      "parcel_area_m2": "20710",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "284",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "01",
+          "door": "01",
+          "area_m2": "100",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "01",
+          "door": "02",
+          "area_m2": "5",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "41",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "100",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "33",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "17",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "5351"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "1391"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "4938"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "1357"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "1162"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "88"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "122"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "810"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "497"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "4520"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "002000400CS21E": {
+    "ovc": {
+      "http_status": 200,
+      "address": "",
+      "use": "",
+      "built_total_m2": "",
+      "construction_year": "",
+      "parcel_area_m2": "",
+      "parcel_type": "",
+      "lcons": [],
+      "lspr": []
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Alexandra Michaela Coaching",
+          "primary_type": "service",
+          "types": [
+            "health",
+            "service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Bo. Ricasa, 69, 38678 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 111.7,
+          "uri": "https://maps.google.com/?cid=14679203565610893272&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Los jardines de abamas suites e resort",
+          "primary_type": "hotel",
+          "types": [
+            "hotel",
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Punta del Risco, 38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 168.0,
+          "uri": "https://maps.google.com/?cid=15344655198556259220&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 177.6,
+          "uri": "https://maps.google.com/?cid=10449854130306975834&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "transit_station",
+          "types": [
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 184.5,
+          "uri": "https://maps.google.com/?cid=14504390401661859807&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 189.6,
+          "uri": "https://maps.google.com/?cid=482777305746877827&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100440": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA 12(A) Polígono 11 Parcela 440 002000200CS21E0001BM ESENCIAL. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "245",
+      "construction_year": "1960",
+      "parcel_area_m2": "6695",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "74",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "171",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "CR",
+          "desc": "LABOR -TIERRA ARABLE",
+          "area_m2": "3267"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "3183"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00100109": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA  Polígono 1 Parcela 109 ERQUES. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "1569",
+      "construction_year": "2000",
+      "parcel_area_m2": "131803",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "1406",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "39",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "SOPORT. 50%",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "21",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "SOPORT. 50%",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "6",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "97",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "108547"
+        },
+        {
+          "code": "HR",
+          "desc": "HORTICOLAS-TIERRA ARABLE",
+          "area_m2": "21616"
+        },
+        {
+          "code": "HC",
+          "desc": "HIDROGRAFIA CONSTRUIDA (EMBALSE,CANAL..)",
+          "area_m2": "44"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Punta del Risco",
+          "primary_type": "transit_station",
+          "types": [
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 169.9,
+          "uri": "https://maps.google.com/?cid=14504390401661859807&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 175.3,
+          "uri": "https://maps.google.com/?cid=10449854130306975834&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 177.8,
+          "uri": "https://maps.google.com/?cid=482777305746877827&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Los jardines de abamas suites e resort",
+          "primary_type": "hotel",
+          "types": [
+            "hotel",
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Punta del Risco, 38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 183.4,
+          "uri": "https://maps.google.com/?cid=15344655198556259220&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100018": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA 19 Polígono 11 Parcela 18 002000100CS21E0001AM RICASA. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "288",
+      "construction_year": "1987",
+      "parcel_area_m2": "39512",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "111",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "01",
+          "door": "01",
+          "area_m2": "111",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "10",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "20",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "36",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "CR",
+          "desc": "LABOR -TIERRA ARABLE",
+          "area_m2": "36722"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "1609"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "111"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "893"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Barranco de Erques",
+          "primary_type": "national_park",
+          "types": [
+            "national_park",
+            "park",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Santa Cruz de Tenerife, Spain",
+          "dist_m": 187.7,
+          "uri": "https://maps.google.com/?cid=487995947945602196&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100077": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 77 PUNTA RISCO. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "148",
+      "construction_year": "1990",
+      "parcel_area_m2": "39348",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "148",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "39151"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "49"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 182.7,
+          "uri": "https://maps.google.com/?cid=6096681561455775281&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 182.7,
+          "uri": "https://maps.google.com/?cid=10890631803744844316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 183.0,
+          "uri": "https://maps.google.com/?cid=12475197328515374125&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100076": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 76 PUNTA RISCO. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "248",
+      "construction_year": "1990",
+      "parcel_area_m2": "7426",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "95",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "33",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "SOPORT. 50%",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "6",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "114",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "5076"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "2102"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A01100599": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 599 PUNTA RISCO. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "139",
+      "construction_year": "2006",
+      "parcel_area_m2": "9600",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "69",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "10",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "APARCAMIENTO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "60",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "6221"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "405"
+        },
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "2835"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. Pasos Largos, 10, 38677 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 61.9,
+          "uri": "https://maps.google.com/?cid=3709217294697166945&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 64.7,
+          "uri": "https://maps.google.com/?cid=6096681561455775281&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 64.7,
+          "uri": "https://maps.google.com/?cid=10890631803744844316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 64.9,
+          "uri": "https://maps.google.com/?cid=12475197328515374125&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100082": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA  Polígono 11 Parcela 82 PUNTA RISCO. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "141",
+      "construction_year": "2002",
+      "parcel_area_m2": "10269",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "108",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "SOPORT. 50%",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "4",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "23",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "DEPOSITOS",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "6",
+          "typology": " DEPOSITOS"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "4145"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "1452"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "4528"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 14.9,
+          "uri": "https://maps.google.com/?cid=12475197328515374125&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 15.0,
+          "uri": "https://maps.google.com/?cid=6096681561455775281&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 15.0,
+          "uri": "https://maps.google.com/?cid=10890631803744844316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. Pasos Largos, 10, 38677 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 90.3,
+          "uri": "https://maps.google.com/?cid=3709217294697166945&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100096": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA 1(A) Polígono 11 Parcela 96 001100100CS21F - PUNTA RISCO. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "158",
+      "construction_year": "1989",
+      "parcel_area_m2": "7459",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "101",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "31",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "01",
+          "door": "03",
+          "area_m2": "26",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "7327"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. Pasos Largos, 10, 38677 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 38.4,
+          "uri": "https://maps.google.com/?cid=3709217294697166945&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 108.8,
+          "uri": "https://maps.google.com/?cid=12475197328515374125&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 108.8,
+          "uri": "https://maps.google.com/?cid=6096681561455775281&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 108.8,
+          "uri": "https://maps.google.com/?cid=10890631803744844316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca Lina",
+          "primary_type": "corporate_office",
+          "types": [
+            "corporate_office",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Unnamed Road, 38677, 38677, Santa Cruz de Tenerife, Spain",
+          "dist_m": 129.9,
+          "uri": "https://maps.google.com/?cid=15450373287631899911&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100051": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA  Polígono 11 Parcela 51 LA TABLADA. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "280",
+      "construction_year": "2000",
+      "parcel_area_m2": "24653",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "172",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "42",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "SOPORT. 50%",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "10",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "56",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "V-",
+          "desc": "VIÑEDO VINIFICACION",
+          "area_m2": "5487"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "26"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "18851"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A01100436": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA 4(A) Polígono 11 Parcela 436 001900100CS21E0001ZM LA TABLADA. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "114",
+      "construction_year": "1960",
+      "parcel_area_m2": "12524",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "114",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "12410"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Los jardines de abamas suites e resort",
+          "primary_type": "hotel",
+          "types": [
+            "hotel",
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Punta del Risco, 38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 71.0,
+          "uri": "https://maps.google.com/?cid=15344655198556259220&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 82.9,
+          "uri": "https://maps.google.com/?cid=10449854130306975834&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "transit_station",
+          "types": [
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 90.9,
+          "uri": "https://maps.google.com/?cid=14504390401661859807&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Punta del Risco",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 108.3,
+          "uri": "https://maps.google.com/?cid=482777305746877827&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Alexandra Michaela Coaching",
+          "primary_type": "service",
+          "types": [
+            "health",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Bo. Ricasa, 69, 38678 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 169.4,
+          "uri": "https://maps.google.com/?cid=14679203565610893272&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100014": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 14 RICASA. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "586",
+      "construction_year": "2000",
+      "parcel_area_m2": "10202",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "",
+          "door": "",
+          "area_m2": "434",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "01",
+          "door": "01",
+          "area_m2": "66",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "",
+          "area_m2": "66",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "",
+          "area_m2": "20",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "9681"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Alexandra Michaela Coaching",
+          "primary_type": "service",
+          "types": [
+            "health",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Bo. Ricasa, 69, 38678 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 134.9,
+          "uri": "https://maps.google.com/?cid=14679203565610893272&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Los jardines de abamas suites e resort",
+          "primary_type": "hotel",
+          "types": [
+            "hotel",
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Punta del Risco, 38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 198.1,
+          "uri": "https://maps.google.com/?cid=15344655198556259220&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100040": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 40 ESENCIAL. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "112",
+      "construction_year": "1987",
+      "parcel_area_m2": "6146",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "27",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "85",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "5509"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "21"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "504"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Villa Sol Finca Orchilla",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 173.4,
+          "uri": "https://maps.google.com/?cid=11375597451491873420&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Estudio Luna Finca Orchilla - Standard Studio",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 173.4,
+          "uri": "https://maps.google.com/?cid=9978197230626280306&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Villa Sol Finca Orchilla - Two-Bedroom Apartment",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 173.4,
+          "uri": "https://maps.google.com/?cid=10793863261320149411&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca Orchilla",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Lugar Ricasa, 85, 38677 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 188.5,
+          "uri": "https://maps.google.com/?cid=13739312628787347862&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100081": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 81 PUNTA RISCO. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "85",
+      "construction_year": "1998",
+      "parcel_area_m2": "6975",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "85",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "6890"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 74.1,
+          "uri": "https://maps.google.com/?cid=6096681561455775281&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata - Holiday Home",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 74.1,
+          "uri": "https://maps.google.com/?cid=10890631803744844316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38678, Santa Cruz de Tenerife, Spain",
+          "dist_m": 74.4,
+          "uri": "https://maps.google.com/?cid=12475197328515374125&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenplata",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. Pasos Largos, 10, 38677 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 123.7,
+          "uri": "https://maps.google.com/?cid=3709217294697166945&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100043": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA  Polígono 11 Parcela 43 LA TABLADA. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "120",
+      "construction_year": "1998",
+      "parcel_area_m2": "23739",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "APARCAMIENTO",
+          "floor": "SM",
+          "door": "01",
+          "area_m2": "54",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "60",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "01",
+          "door": "01",
+          "area_m2": "6",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "23477"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "202"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A01100021": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 11 Parcela 21 RICASA. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "59",
+      "construction_year": "1980",
+      "parcel_area_m2": "3986",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "59",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "PASTIZAL",
+          "area_m2": "3927"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Barranco de Erques",
+          "primary_type": "national_park",
+          "types": [
+            "national_park",
+            "park",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Santa Cruz de Tenerife, Spain",
+          "dist_m": 139.3,
+          "uri": "https://maps.google.com/?cid=487995947945602196&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A01100053": {
+    "ovc": {
+      "http_status": 200,
+      "address": "DS RICASA 6(A) Polígono 11 Parcela 53 001500100CS21E - LA TABLADA. 38678 ADEJE (RICASA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "43",
+      "construction_year": "1960",
+      "parcel_area_m2": "5471",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "43",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "3502"
+        },
+        {
+          "code": "HR",
+          "desc": "HUERTA TRADICIONAL",
+          "area_m2": "240"
+        },
+        {
+          "code": "HR",
+          "desc": "HUERTA TRADICIONAL",
+          "area_m2": "1638"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "48"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400122": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 4 Parcela 122 HORCHILLA. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "1390",
+      "construction_year": "2000",
+      "parcel_area_m2": "6690",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "",
+          "door": "",
+          "area_m2": "1222",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "20",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "01",
+          "door": "01",
+          "area_m2": "68",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "02",
+          "door": "01",
+          "area_m2": "48",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "APARCAMIENTO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "32",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "PASTIZAL",
+          "area_m2": "5368"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Urbanizacion",
+          "primary_type": "apartment_complex",
+          "types": [
+            "apartment_complex",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Cardón, 3c, 38679 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 74.8,
+          "uri": "https://maps.google.com/?cid=5554008404353191063&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Perfect Nails",
+          "primary_type": "nail_salon",
+          "types": [
+            "nail_salon",
+            "beauty_salon",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Ed. Los Castaños, C. el Sauce, 5, Loc 2, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 116.6,
+          "uri": "https://maps.google.com/?cid=16273630295928776167&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Parque Infantil El Madroñal",
+          "primary_type": "playground",
+          "types": [
+            "playground",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38679 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 175.9,
+          "uri": "https://maps.google.com/?cid=12485202905538711107&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Veterinary Hospital El Madroñal",
+          "primary_type": "veterinary_care",
+          "types": [
+            "veterinary_care",
+            "pet_care",
+            "food",
+            "store",
+            "supplier",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Sauce, 3, 38679 Fañabé, Santa Cruz de Tenerife, Spain",
+          "dist_m": 179.1,
+          "uri": "https://maps.google.com/?cid=7237379745251519044&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Navo’s park",
+          "primary_type": "athletic_field",
+          "types": [
+            "athletic_field",
+            "sports_activity_location",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Kurt Konrad Mayer, 33, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 180.6,
+          "uri": "https://maps.google.com/?cid=16610525233161554551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Calisthenics Park",
+          "primary_type": "park",
+          "types": [
+            "park",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Kurt Konrad Mayer, 33, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 189.3,
+          "uri": "https://maps.google.com/?cid=18041958532191157999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Daria's Bakery & Bistro | Brunch",
+          "primary_type": "restaurant",
+          "types": [
+            "restaurant",
+            "pastry_shop",
+            "oyster_bar_restaurant",
+            "wine_bar",
+            "dessert_shop",
+            "confectionery",
+            "bakery",
+            "bar",
+            "food_store",
+            "food",
+            "store",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Sauce, 6, 38670 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 192.0,
+          "uri": "https://maps.google.com/?cid=3988404884315880984&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "The One Flower",
+          "primary_type": "florist",
+          "types": [
+            "florist",
+            "wholesaler",
+            "store",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Cardón, 2, Edificio Karma Local 17, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 192.4,
+          "uri": "https://maps.google.com/?cid=4469767904317995440&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Pizzeria Originale",
+          "primary_type": "pizza_restaurant",
+          "types": [
+            "pizza_restaurant",
+            "restaurant",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Sauce, 6, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 195.7,
+          "uri": "https://maps.google.com/?cid=6083494516741961637&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Brisas del Mar",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. el Acebuche, 3, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 196.1,
+          "uri": "https://maps.google.com/?cid=3234341637881800807&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400129": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 4 Parcela 129 TARTAGO. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "63",
+      "construction_year": "1998",
+      "parcel_area_m2": "13701",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "63",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "CR",
+          "desc": "LABOR -TIERRA ARABLE",
+          "area_m2": "13638"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Vrbo Property",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38679, Santa Cruz de Tenerife, Spain",
+          "dist_m": 170.9,
+          "uri": "https://maps.google.com/?cid=14503706685698172856&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Sports Field",
+          "primary_type": "athletic_field",
+          "types": [
+            "athletic_field",
+            "sports_activity_location",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38679, Santa Cruz de Tenerife, Spain",
+          "dist_m": 194.6,
+          "uri": "https://maps.google.com/?cid=16479756930349672564&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400432": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "1698",
+      "construction_year": "1994",
+      "parcel_area_m2": "76533",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "417",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "413",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "23",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "16",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "89",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "06",
+          "area_m2": "430",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "07",
+          "area_m2": "36",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "08",
+          "area_m2": "62",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "09",
+          "area_m2": "46",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "10",
+          "area_m2": "37",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "11",
+          "area_m2": "31",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "12",
+          "area_m2": "88",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "INDUSTRIAL",
+          "floor": "00",
+          "door": "13",
+          "area_m2": "10",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "60342"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "967"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "975"
+        },
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "5330"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "134"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "213"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "29"
+        },
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "6748"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Hidroponia Tenerife",
+          "primary_type": "",
+          "types": [
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "san eugenio alto, Av. Francia, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 5.6,
+          "uri": "https://maps.google.com/?cid=11741937100865478532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca verduras",
+          "primary_type": "convenience_store",
+          "types": [
+            "convenience_store",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, s/n, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 25.9,
+          "uri": "https://maps.google.com/?cid=8518082181052489422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "S.A.T.Lo de Carta",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "wholesaler",
+            "supplier",
+            "manufacturer",
+            "point_of_interest",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Calle Francia , San Eugenio Alto, Finca La Caldera, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 45.9,
+          "uri": "https://maps.google.com/?cid=16527644663487639339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca La Caldera",
+          "primary_type": "wholesaler",
+          "types": [
+            "juice_shop",
+            "wholesaler",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "avenida francia , san eugenio ,, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 62.9,
+          "uri": "https://maps.google.com/?cid=12525338591240363428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Рынок финка",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 70.9,
+          "uri": "https://maps.google.com/?cid=1901263706323518535&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Farmářský trh",
+          "primary_type": "market",
+          "types": [
+            "market",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 84.4,
+          "uri": "https://maps.google.com/?cid=778196431003447205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Playa de las Americas heated private pool Costa Adeje south west coast of Tenerife",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 97.0,
+          "uri": "https://maps.google.com/?cid=4720020248943566686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Granja Avícola El Corral del Teide, s.l.",
+          "primary_type": "ranch",
+          "types": [
+            "ranch",
+            "farm",
+            "manufacturer",
+            "point_of_interest",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Caldera del Rey, C. Francia, S/N, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 145.4,
+          "uri": "https://maps.google.com/?cid=5818649568286229586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Villa Olbia Charming Dreamview with Jacuzzi",
+          "primary_type": "service",
+          "types": [
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 16-22, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 157.0,
+          "uri": "https://maps.google.com/?cid=3405816392726655122&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Adeje Vista Bella Park",
+          "primary_type": "park",
+          "types": [
+            "park",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 188.5,
+          "uri": "https://maps.google.com/?cid=5880326282997132700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400004": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 4 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "656",
+      "construction_year": "1987",
+      "parcel_area_m2": "116611",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "404",
+          "typology": "INDUSTRIA FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "58",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "32",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "8",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "15",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "06",
+          "area_m2": "22",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "07",
+          "area_m2": "23",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "08",
+          "area_m2": "13",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "09",
+          "area_m2": "10",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "10",
+          "area_m2": "18",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "13",
+          "area_m2": "15",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "11",
+          "area_m2": "27",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "12",
+          "area_m2": "11",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "IH",
+          "desc": "INVERNADEROS HORTALIZAS",
+          "area_m2": "42387"
+        },
+        {
+          "code": "IH",
+          "desc": "INVERNADEROS HORTALIZAS",
+          "area_m2": "25220"
+        },
+        {
+          "code": "CR",
+          "desc": "LABOR O LABRADÍO REGADÍO",
+          "area_m2": "1638"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "1710"
+        },
+        {
+          "code": "C-",
+          "desc": "LABOR O LABRADÍO SECANO",
+          "area_m2": "6707"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "2252"
+        },
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "35788"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Granja Avícola El Corral del Teide, s.l.",
+          "primary_type": "ranch",
+          "types": [
+            "ranch",
+            "farm",
+            "manufacturer",
+            "service",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Caldera del Rey, C. Francia, S/N, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 27.8,
+          "uri": "https://maps.google.com/?cid=5818649568286229586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Playa de las Americas heated private pool Costa Adeje south west coast of Tenerife",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 57.7,
+          "uri": "https://maps.google.com/?cid=4720020248943566686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Wonderful studio with sea view and community pool",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 94.7,
+          "uri": "https://maps.google.com/?cid=165600949577449458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Stunning studio apartment with ocean views and a shared pool",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 95.1,
+          "uri": "https://maps.google.com/?cid=13028721996775483300&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca verduras",
+          "primary_type": "convenience_store",
+          "types": [
+            "convenience_store",
+            "food_store",
+            "store",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, s/n, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 126.0,
+          "uri": "https://maps.google.com/?cid=8518082181052489422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Adeje Vista Bella Park",
+          "primary_type": "park",
+          "types": [
+            "park",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 147.2,
+          "uri": "https://maps.google.com/?cid=5880326282997132700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Hidroponia Tenerife",
+          "primary_type": "",
+          "types": [
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "san eugenio alto, Av. Francia, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 149.9,
+          "uri": "https://maps.google.com/?cid=11741937100865478532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "S.A.T.Lo de Carta",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "supplier",
+            "wholesaler",
+            "manufacturer",
+            "service",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Calle Francia , San Eugenio Alto, Finca La Caldera, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 154.1,
+          "uri": "https://maps.google.com/?cid=16527644663487639339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Van De Vrande S L",
+          "primary_type": "restaurant",
+          "types": [
+            "restaurant",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "C. Vista Bella, 4, 38650 Los Cristianos, Santa Cruz de Tenerife, Spain",
+          "dist_m": 195.2,
+          "uri": "https://maps.google.com/?cid=14804994216272323956&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca La Caldera",
+          "primary_type": "wholesaler",
+          "types": [
+            "juice_shop",
+            "wholesaler",
+            "food_store",
+            "store",
+            "service",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "avenida francia , san eugenio ,, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 195.8,
+          "uri": "https://maps.google.com/?cid=12525338591240363428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400461": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 461 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "856",
+      "construction_year": "2011",
+      "parcel_area_m2": "31998",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "192",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "217",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "55",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "197",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "195",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "23375"
+        },
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "6898"
+        },
+        {
+          "code": "HR",
+          "desc": "HUERTA REGADÍO",
+          "area_m2": "869"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Рынок финка",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 74.5,
+          "uri": "https://maps.google.com/?cid=1901263706323518535&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Farmářský trh",
+          "primary_type": "market",
+          "types": [
+            "market",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 79.6,
+          "uri": "https://maps.google.com/?cid=778196431003447205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca La Caldera",
+          "primary_type": "wholesaler",
+          "types": [
+            "juice_shop",
+            "wholesaler",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "avenida francia , san eugenio ,, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 87.5,
+          "uri": "https://maps.google.com/?cid=12525338591240363428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Apartamento Julia",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 95.2,
+          "uri": "https://maps.google.com/?cid=14758449297149973518&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Hidroponia Tenerife",
+          "primary_type": "",
+          "types": [
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "san eugenio alto, Av. Francia, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 105.3,
+          "uri": "https://maps.google.com/?cid=11741937100865478532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "S.A.T.Lo de Carta",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "wholesaler",
+            "supplier",
+            "manufacturer",
+            "point_of_interest",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Calle Francia , San Eugenio Alto, Finca La Caldera, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 113.6,
+          "uri": "https://maps.google.com/?cid=16527644663487639339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca verduras",
+          "primary_type": "convenience_store",
+          "types": [
+            "convenience_store",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, s/n, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 129.4,
+          "uri": "https://maps.google.com/?cid=8518082181052489422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Villa Avitan Graphite",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 144.5,
+          "uri": "https://maps.google.com/?cid=5649364302919017766&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Villa Olbia Charming Dreamview with Jacuzzi",
+          "primary_type": "service",
+          "types": [
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 16-22, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 162.0,
+          "uri": "https://maps.google.com/?cid=3405816392726655122&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Tenerife Super Villas",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 15, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 176.6,
+          "uri": "https://maps.google.com/?cid=904696181217283671&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400020": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 20 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "3895",
+      "construction_year": "2000",
+      "parcel_area_m2": "127346",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "1597",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "1670",
+          "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "256",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "188",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "60",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "06",
+          "area_m2": "78",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "07",
+          "area_m2": "46",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "107173"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "398"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "24"
+        },
+        {
+          "code": "C-",
+          "desc": "LABOR O LABRADÍO SECANO",
+          "area_m2": "15672"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400434": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 434 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Almacen agrario",
+      "built_total_m2": "753",
+      "construction_year": "1960",
+      "parcel_area_m2": "753",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "753",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": []
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Playa de las Americas heated private pool Costa Adeje south west coast of Tenerife",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 91.8,
+          "uri": "https://maps.google.com/?cid=4720020248943566686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Granja Avícola El Corral del Teide, s.l.",
+          "primary_type": "ranch",
+          "types": [
+            "ranch",
+            "farm",
+            "manufacturer",
+            "point_of_interest",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Caldera del Rey, C. Francia, S/N, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 103.2,
+          "uri": "https://maps.google.com/?cid=5818649568286229586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca verduras",
+          "primary_type": "convenience_store",
+          "types": [
+            "convenience_store",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, s/n, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 106.3,
+          "uri": "https://maps.google.com/?cid=8518082181052489422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "200m NEW A Villa with private, heated pool and amazing ocean view",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 108.3,
+          "uri": "https://maps.google.com/?cid=16433490749218481731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "200m NEW A Villa with private, heated pool and amazing ocean view",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 108.3,
+          "uri": "https://maps.google.com/?cid=15538021237242938554&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "200m NEW A Villa with private, heated pool and amazing ocean view",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 108.3,
+          "uri": "https://maps.google.com/?cid=10811489718985218445&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "S.A.T.Lo de Carta",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "wholesaler",
+            "supplier",
+            "manufacturer",
+            "point_of_interest",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Calle Francia , San Eugenio Alto, Finca La Caldera, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 111.5,
+          "uri": "https://maps.google.com/?cid=16527644663487639339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Hidroponia Tenerife",
+          "primary_type": "",
+          "types": [
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "san eugenio alto, Av. Francia, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 129.1,
+          "uri": "https://maps.google.com/?cid=11741937100865478532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Wonderful studio with sea view and community pool",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 152.1,
+          "uri": "https://maps.google.com/?cid=165600949577449458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca La Caldera",
+          "primary_type": "wholesaler",
+          "types": [
+            "juice_shop",
+            "wholesaler",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "avenida francia , san eugenio ,, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 192.7,
+          "uri": "https://maps.google.com/?cid=12525338591240363428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400462": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 462 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Industrial agrario",
+      "built_total_m2": "526",
+      "construction_year": "1960",
+      "parcel_area_m2": "1812",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "526",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "C-",
+          "desc": "LABOR O LABRADÍO SECANO",
+          "area_m2": "1017"
+        },
+        {
+          "code": "C-",
+          "desc": "LABOR O LABRADÍO SECANO",
+          "area_m2": "269"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Finca verduras",
+          "primary_type": "convenience_store",
+          "types": [
+            "convenience_store",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, s/n, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 83.5,
+          "uri": "https://maps.google.com/?cid=8518082181052489422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Playa de las Americas heated private pool Costa Adeje south west coast of Tenerife",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 85.7,
+          "uri": "https://maps.google.com/?cid=4720020248943566686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "S.A.T.Lo de Carta",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "wholesaler",
+            "supplier",
+            "manufacturer",
+            "point_of_interest",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Calle Francia , San Eugenio Alto, Finca La Caldera, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 86.1,
+          "uri": "https://maps.google.com/?cid=16527644663487639339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Hidroponia Tenerife",
+          "primary_type": "",
+          "types": [
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "san eugenio alto, Av. Francia, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 105.4,
+          "uri": "https://maps.google.com/?cid=11741937100865478532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Granja Avícola El Corral del Teide, s.l.",
+          "primary_type": "ranch",
+          "types": [
+            "ranch",
+            "farm",
+            "manufacturer",
+            "point_of_interest",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Caldera del Rey, C. Francia, S/N, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 109.0,
+          "uri": "https://maps.google.com/?cid=5818649568286229586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "200m NEW A Villa with private, heated pool and amazing ocean view",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 133.6,
+          "uri": "https://maps.google.com/?cid=16433490749218481731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "200m NEW A Villa with private, heated pool and amazing ocean view",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 133.6,
+          "uri": "https://maps.google.com/?cid=15538021237242938554&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca La Caldera",
+          "primary_type": "wholesaler",
+          "types": [
+            "juice_shop",
+            "wholesaler",
+            "point_of_interest",
+            "food_store",
+            "store",
+            "food",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "avenida francia , san eugenio ,, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 170.3,
+          "uri": "https://maps.google.com/?cid=12525338591240363428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Рынок финка",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 179.2,
+          "uri": "https://maps.google.com/?cid=1901263706323518535&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Farmářský trh",
+          "primary_type": "market",
+          "types": [
+            "market",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 192.7,
+          "uri": "https://maps.google.com/?cid=778196431003447205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400433": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 433 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "673",
+      "construction_year": "1970",
+      "parcel_area_m2": "3036",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "434",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "01",
+          "door": "01",
+          "area_m2": "154",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "85",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "2517"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Hidroponia Tenerife",
+          "primary_type": "",
+          "types": [
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "san eugenio alto, Av. Francia, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 72.3,
+          "uri": "https://maps.google.com/?cid=11741937100865478532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "S.A.T.Lo de Carta",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "supplier",
+            "wholesaler",
+            "manufacturer",
+            "service",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Calle Francia , San Eugenio Alto, Finca La Caldera, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 72.4,
+          "uri": "https://maps.google.com/?cid=16527644663487639339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Рынок финка",
+          "primary_type": "farm",
+          "types": [
+            "farm",
+            "service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 76.0,
+          "uri": "https://maps.google.com/?cid=1901263706323518535&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca La Caldera",
+          "primary_type": "wholesaler",
+          "types": [
+            "juice_shop",
+            "wholesaler",
+            "food_store",
+            "store",
+            "service",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "avenida francia , san eugenio ,, 38660 Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 83.3,
+          "uri": "https://maps.google.com/?cid=12525338591240363428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Farmářský trh",
+          "primary_type": "market",
+          "types": [
+            "market",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 22a, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 87.2,
+          "uri": "https://maps.google.com/?cid=778196431003447205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Finca verduras",
+          "primary_type": "convenience_store",
+          "types": [
+            "convenience_store",
+            "food_store",
+            "store",
+            "food",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, s/n, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 94.3,
+          "uri": "https://maps.google.com/?cid=8518082181052489422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Apartamento Julia",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 130.5,
+          "uri": "https://maps.google.com/?cid=14758449297149973518&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Villa Avitan Graphite",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 158.2,
+          "uri": "https://maps.google.com/?cid=5649364302919017766&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Playa de las Americas heated private pool Costa Adeje south west coast of Tenerife",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38660, Santa Cruz de Tenerife, Spain",
+          "dist_m": 170.7,
+          "uri": "https://maps.google.com/?cid=4720020248943566686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Villa Olbia Charming Dreamview with Jacuzzi",
+          "primary_type": "service",
+          "types": [
+            "service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. Francia, 16-22, 38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+          "dist_m": 175.7,
+          "uri": "https://maps.google.com/?cid=3405816392726655122&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38001A00400471": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 471 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "178",
+      "construction_year": "1935",
+      "parcel_area_m2": "90883",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "178",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "PASTOS",
+          "area_m2": "89068"
+        },
+        {
+          "code": "HR",
+          "desc": "HUERTA REGADÍO",
+          "area_m2": "1637"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400029": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 4 Parcela 29 CALDERA. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "101",
+      "construction_year": "1998",
+      "parcel_area_m2": "24482",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "38",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "31",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "32",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "24381"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400464": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CL FRANCIA  Polígono 4 Parcela 464 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "60",
+      "construction_year": "1998",
+      "parcel_area_m2": "249",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "60",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "139"
+        },
+        {
+          "code": "I-",
+          "desc": "IMPRODUCTIVO",
+          "area_m2": "50"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400033": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 4 Parcela 33 CALDERA. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "57",
+      "construction_year": "1987",
+      "parcel_area_m2": "30708",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "57",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "30651"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400034": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 4 Parcela 34 CALDERA. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "0",
+      "construction_year": "",
+      "parcel_area_m2": "19903",
+      "parcel_type": "",
+      "lcons": [],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANOS REGADÍO",
+          "area_m2": "19903"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38001A00400031": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 4 Parcela 31 CALDERA. ADEJE (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "40",
+      "construction_year": "1950",
+      "parcel_area_m2": "14107",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "40",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "PT",
+          "desc": "PLÁTANO",
+          "area_m2": "8557"
+        },
+        {
+          "code": "PT",
+          "desc": "PLATANERA BAJO PLÁSTICO",
+          "area_m2": "5510"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "001900100CR39G": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CR GENERAL TF-66  FARO PUNTA  DE RASCA 38632 ARONA (GUAZA) (S.C. TENERIFE)",
+      "use": "Residencial",
+      "built_total_m2": "346",
+      "construction_year": "1950",
+      "parcel_area_m2": "346",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "VIVIENDA",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "277",
+          "typology": "VIVIENDA UNIFAMILIAR"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "24",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "45",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        }
+      ],
+      "lspr": []
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Aparcamiento",
+          "primary_type": "parking_lot",
+          "types": [
+            "parking_lot",
+            "parking",
+            "transportation_service",
+            "point_of_interest",
+            "service",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Faro de la Rasca, 38632 Arona, Santa Cruz de Tenerife, Spain",
+          "dist_m": 20.7,
+          "uri": "https://maps.google.com/?cid=6819599123482816668&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Lighthouse",
+          "primary_type": "tourist_attraction",
+          "types": [
+            "tourist_attraction",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Faro de la Rasca, 38632 Arona, Santa Cruz de Tenerife, Spain",
+          "dist_m": 34.0,
+          "uri": "https://maps.google.com/?cid=10866752017135590677&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Faro de la Rasca",
+          "primary_type": "tourist_attraction",
+          "types": [
+            "tourist_attraction",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Faro de la Rasca, 38632 Arona, Santa Cruz de Tenerife, Spain",
+          "dist_m": 40.7,
+          "uri": "https://maps.google.com/?cid=9836984682806830920&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Malpais De La Rasca",
+          "primary_type": "nature_preserve",
+          "types": [
+            "nature_preserve",
+            "tourist_attraction",
+            "park",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38632 Arona, Santa Cruz de Tenerife, Spain",
+          "dist_m": 150.9,
+          "uri": "https://maps.google.com/?cid=13400211142709499545&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38005A00610375": {
+    "ovc": {
+      "http_status": 200,
+      "address": "Polígono 6 Parcela 10375 MOGAN. ARICO (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "42",
+      "construction_year": "1998",
+      "parcel_area_m2": "104035",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "AGRARIO",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "42",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "IH",
+          "desc": "INVERNADEROS HORTALIZAS",
+          "area_m2": "65446"
+        },
+        {
+          "code": "IH",
+          "desc": "INVERNADEROS HORTALIZAS",
+          "area_m2": "15177"
+        },
+        {
+          "code": "IH",
+          "desc": "INVERNADEROS HORTALIZAS",
+          "area_m2": "23370"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38017A00200083": {
+    "ovc": {
+      "http_status": 200,
+      "address": "CR ABRIGOS MEDANO (TAPADO)  Polígono 2 Parcela 83 TAPAO. 38618 GRANADILLA DE ABONA (ABRIGOS LOS) (S.C. TENERIFE)",
+      "use": "Agrario",
+      "built_total_m2": "510",
+      "construction_year": "2000",
+      "parcel_area_m2": "40000",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "OCIO HOSTEL.",
+          "floor": "00",
+          "door": "02",
+          "area_m2": "116",
+          "typology": "HOSTELERIA-RESTAURACION"
+        },
+        {
+          "lcd": "SOPORT. 50%",
+          "floor": "00",
+          "door": "03",
+          "area_m2": "27",
+          "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "04",
+          "area_m2": "233",
+          "typology": "INDUSTRIA NO FABRIL"
+        },
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "05",
+          "area_m2": "134",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": [
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "18979"
+        },
+        {
+          "code": "E-",
+          "desc": "ERIAL A PASTOS",
+          "area_m2": "20212"
+        }
+      ]
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "POWERZONE KITE SCHOOL CENTER",
+          "primary_type": "sports_school",
+          "types": [
+            "sports_school",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "Av. José Miguel Galván Bello, 7, 38612 El Médano, Santa Cruz de Tenerife, Spain",
+          "dist_m": 47.6,
+          "uri": "https://maps.google.com/?cid=18393311742021020929&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "New, Cosy Apartment at La Tejita Beach",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618, Santa Cruz de Tenerife, Spain",
+          "dist_m": 101.1,
+          "uri": "https://maps.google.com/?cid=1287284384435389867&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "La Tejita",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618, Santa Cruz de Tenerife, Spain",
+          "dist_m": 110.9,
+          "uri": "https://maps.google.com/?cid=7312048119538700101&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "La Tejita",
+          "primary_type": "bus_stop",
+          "types": [
+            "bus_stop",
+            "transit_stop",
+            "transit_station",
+            "transportation_service",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618, Santa Cruz de Tenerife, Spain",
+          "dist_m": 117.8,
+          "uri": "https://maps.google.com/?cid=4600240991671242686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Casa Alisio La Tejita - Two-Bedroom Superior Apartment",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618 La Tejita, Santa Cruz de Tenerife, Spain",
+          "dist_m": 160.2,
+          "uri": "https://maps.google.com/?cid=4433232823641547221&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Casa Alisio La Tejita",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618 La Tejita, Santa Cruz de Tenerife, Spain",
+          "dist_m": 160.6,
+          "uri": "https://maps.google.com/?cid=6750820201495823711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "La casa de Montse Vivienda Vacacional Playa de la Tejita",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618 La Tejita, Santa Cruz de Tenerife, Spain",
+          "dist_m": 176.1,
+          "uri": "https://maps.google.com/?cid=17161147054765632258&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "La casa de Montse Vivienda Vacacional Playa de la Tejita",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618 La Tejita, Santa Cruz de Tenerife, Spain",
+          "dist_m": 176.1,
+          "uri": "https://maps.google.com/?cid=3191794701147554688&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "Beautiful 2-bed townhouse near La Tejita beach/El Medano! - Apartment",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618 La Tejita, Santa Cruz de Tenerife, Spain",
+          "dist_m": 179.2,
+          "uri": "https://maps.google.com/?cid=12622485818971691548&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        },
+        {
+          "name": "MEDANO4YOU CASA AMU",
+          "primary_type": "lodging",
+          "types": [
+            "lodging",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618 La Tejita, Santa Cruz de Tenerife, Spain",
+          "dist_m": 191.1,
+          "uri": "https://maps.google.com/?cid=10726691954726157462&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "38017A00200059": {
+    "ovc": {
+      "http_status": 200,
+      "address": "AV ABRIGOS LOS  Polígono 2 Parcela 59 ROJAS. 38618 GRANADILLA DE ABONA (ABRIGOS LOS) (S.C. TENERIFE)",
+      "use": "Industrial agrario",
+      "built_total_m2": "28",
+      "construction_year": "1980",
+      "parcel_area_m2": "28",
+      "parcel_type": "Parcela construida sin división horizontal",
+      "lcons": [
+        {
+          "lcd": "ALMACEN",
+          "floor": "00",
+          "door": "01",
+          "area_m2": "28",
+          "typology": "INDUSTRIA NO FABRIL"
+        }
+      ],
+      "lspr": []
+    },
+    "places": {
+      "http_status": 200,
+      "items": [
+        {
+          "name": "Montana Roja Tenerife",
+          "primary_type": "tourist_attraction",
+          "types": [
+            "tourist_attraction",
+            "point_of_interest",
+            "establishment"
+          ],
+          "status": "OPERATIONAL",
+          "address": "38618 Granadilla de Abona, Santa Cruz de Tenerife, Spain",
+          "dist_m": 122.1,
+          "uri": "https://maps.google.com/?cid=6986926614161289166&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+        }
+      ],
+      "error": ""
+    }
+  },
+  "000500200CS30A": {
+    "ovc": {
+      "http_status": 200,
+      "address": "",
+      "use": "",
+      "built_total_m2": "",
+      "construction_year": "",
+      "parcel_area_m2": "",
+      "parcel_type": "",
+      "lcons": [],
+      "lspr": []
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38006A00200016": {
+    "ovc": {
+      "http_status": 200,
+      "address": "",
+      "use": "",
+      "built_total_m2": "",
+      "construction_year": "",
+      "parcel_area_m2": "",
+      "parcel_type": "",
+      "lcons": [],
+      "lspr": []
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  },
+  "38006A00200005": {
+    "ovc": {
+      "http_status": 200,
+      "address": "",
+      "use": "",
+      "built_total_m2": "",
+      "construction_year": "",
+      "parcel_area_m2": "",
+      "parcel_type": "",
+      "lcons": [],
+      "lspr": []
+    },
+    "places": {
+      "http_status": 200,
+      "items": [],
+      "error": ""
+    }
+  }
+}

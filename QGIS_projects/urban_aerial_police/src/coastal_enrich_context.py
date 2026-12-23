@@ -239,15 +239,17 @@ def write_enp_report_enriched(
             "",
             f"## {title} ({len(sub)})",
             "",
-            "| GID | Municipality | ENP | Zone | Area (m2) | Parcel RC | Place / Business | Pool 25m | Conf | Jump | Reason (ES) |",
-            "| ---: | :--- | :--- | :--- | ---: | :--- | :--- | ---: | ---: | :--- | :--- |",
+            "| GID | Municipality | ENP | Zone | Area (m2) | Parcel RC | Parent Yr | Place / Business | Pool 25m | Conf | Jump | Reason (ES) |",
+            "| ---: | :--- | :--- | :--- | ---: | :--- | ---: | :--- | ---: | ---: | :--- | :--- |",
         ])
         if len(sub) == 0:
-            lines.append("| - | None | - | - | - | - | - | - | - | - | - |")
+            lines.append("| - | None | - | - | - | - | - | - | - | - | - | - |")
             return
         sub_s = sub.sort_values(["enp_name", "area_m2"], ascending=[True, False])
         for _, r in sub_s.iterrows():
             rc = str(r.get("parcel_rc") or "-") or "-"
+            pyr_raw = r.get("parent_construction_year")
+            pyr_txt = str(int(pyr_raw)) if (pyr_raw is not None and str(pyr_raw) not in ("", "nan", "None", "<NA>")) else "-"
             pm2 = float(r.get("near_pool_25m_m2") or 0.0)
             pm_txt = f"{pm2:.1f}" if pm2 >= 2.5 else "-"
             place = str(r.get("place_context") or "-").replace("|", "/") or "-"
@@ -261,7 +263,7 @@ def write_enp_report_enriched(
             lines.append(
                 f"| {int(r['global_det_id'])} | {r['municipio']} | {r['enp_name']} | "
                 f"`{r.get('ETIQUETA') or 'SR'}` | {float(r['area_m2']):.1f} | `{rc}` | "
-                f"{place} | {pm_txt} | {float(r['vlm_confidence']):.2f} | {jump} | {reason} |"
+                f"{pyr_txt} | {place} | {pm_txt} | {float(r['vlm_confidence']):.2f} | {jump} | {reason} |"
             )
 
     _append_detail_table("Confirmed Dwellings (`vivienda`)", viv)

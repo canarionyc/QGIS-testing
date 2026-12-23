@@ -1,0 +1,3 @@
+Buenos dias
+Esta es una puesta al dia sobre el projecto de Policia Area del Suelo en el corredor maritimo del Sur de Tenerife, desde Radazul hasta el Acantilado de los Gigntese.
+El objectivo es mostrar los posibles usos ilegales del suelo rural, como reparcelaciones y villas de ocio, se para uso privado o para explotacion turistica. cHeho con ayua de Google Deepmind, abajo sigen cuatro ejemplos n sus fichas detalladas adjuntas.

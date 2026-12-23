@@ -1,0 +1,170 @@
+{
+  "generated_utc": "2026-12-23 04:05 UTC",
+  "scope": "Malpaís de La Rasca",
+  "count": 1,
+  "records": [
+    {
+      "enp_code": "T-7",
+      "enp_name": "Malpaís de La Rasca",
+      "enp_cat": "Reserva Natural Especial",
+      "dist_enp_m": 4.5,
+      "municipio": "Arona",
+      "listing_status": "registered_and_listed",
+      "display_name": "Villa Serena Find Luxury & Serenity in Tenerife",
+      "merged_places_count": 1,
+      "alt_pin_coords": "",
+      "lat": 28.0212173,
+      "lon": -16.6960602,
+      "cla_zone": "SRPN-2",
+      "cla_plan": "Suelos No Urbanizable de Interés Natural y Paisajístico 12b",
+      "parcel_refcat": "38006A00300211",
+      "parcel_area_m2": 756889.8,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "3209907CS3030N",
+      "bld_dist_m": 1.7,
+      "bld_current_use": "1_residential",
+      "bld_area_m2": 155.2,
+      "bld_year": 1980,
+      "newest_cluster_year": 1980,
+      "ambiguous_multi_bld": true,
+      "nearby_blds_35m": "3209907CS3030N(1.7m,Residencial,1980,155.2m2) | 3209906CS3030N(16.3m,Residencial,1980,188.1m2)",
+      "ovc_address": "CL COTORRA LA 20 38632 ARONA (PAL-MAR) (S.C. TENERIFE)",
+      "ovc_use": "Residencial",
+      "ovc_built_m2": "178",
+      "ovc_parcel_m2": "558",
+      "ovc_has_vivienda": true,
+      "ovc_has_deportivo": true,
+      "ovc_lcons": "APARCAMIENTO(36m2,p00); VIVIENDA(98m2,p00); VIVIENDA(21m2,p00); DEPORTIVO(23m2,p00)",
+      "vv_id": "VV-38-4-0099311",
+      "vv_name": "Karat Villa Punta Rasca",
+      "vv_address": "Calle La Cotorra 20",
+      "vv_localidad": "_U",
+      "vv_plazas": 8,
+      "vv_match_dist_m": 21.7,
+      "vv_name_sim": 0.255,
+      "place_id": "ChIJRbnZb3KYagwRmauqg50dovc",
+      "place_primary_type": "lodging",
+      "place_address": "38632 Palm-Mar, Santa Cruz de Tenerife, Spain",
+      "website_uri": "https://www.booking.com/hotel/es/villa-serena-find-luxury-amp-serenity-in-tenerife.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14810504&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14810504_grp-0_gendate-20261219",
+      "google_maps_uri": "https://maps.google.com/?cid=17843857235951397785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 0,
+      "stage2_max_m2": 0.0,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": false,
+      "flag_shadow_vv": false,
+      "flag_agri_disguise": false,
+      "flag_post_1994": false,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "DEFERRED_LOW_RISK",
+      "visual_review_note": "",
+      "risk_score": 10,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.021217&lng=-16.696060&zoom=19&mklat=28.021217&mklng=-16.696060",
+      "ge3d_url": "https://earth.google.com/web/@28.021217,-16.696060,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3209907CS3030N",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "38006A00300211": {
+          "http_status": 200,
+          "address": "Polígono 3 Parcela 211 ARENITA. ARONA (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "0",
+          "construction_year": "",
+          "parcel_area_m2": "756890",
+          "parcel_type": "",
+          "lcons": [],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "PASTOS",
+              "area_m2": "756890"
+            }
+          ]
+        },
+        "3209907CS3030N": {
+          "http_status": 200,
+          "address": "CL COTORRA LA 20 38632 ARONA (PAL-MAR) (S.C. TENERIFE)",
+          "use": "Residencial",
+          "built_total_m2": "178",
+          "construction_year": "1980",
+          "parcel_area_m2": "558",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "APARCAMIENTO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "36",
+              "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+            },
+            {
+              "lcd": "VIVIENDA",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "98",
+              "typology": "VIVIENDA UNIFAMILIAR"
+            },
+            {
+              "lcd": "VIVIENDA",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "21",
+              "typology": "VIVIENDA UNIFAMILIAR"
+            },
+            {
+              "lcd": "DEPORTIVO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "23",
+              "typology": "DEPORTES AIRE LIBRE"
+            }
+          ],
+          "lspr": []
+        },
+        "3209906CS3030N": {
+          "http_status": 200,
+          "address": "CL COTORRA LA 18 38632 ARONA (PAL-MAR) (S.C. TENERIFE)",
+          "use": "Residencial",
+          "built_total_m2": "170",
+          "construction_year": "1980",
+          "parcel_area_m2": "541",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "APARCAMIENTO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "30",
+              "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "21",
+              "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+            },
+            {
+              "lcd": "VIVIENDA",
+              "floor": "OD",
+              "door": "OS",
+              "area_m2": "119",
+              "typology": "VIVIENDA UNIFAMILIAR"
+            }
+          ],
+          "lspr": []
+        }
+      },
+      "case_id": "T-7-01",
+      "sv_status": "SKIPPED",
+      "sv_date": "",
+      "sv_dist_m": null,
+      "sv_heading": null,
+      "sv_jpg": "",
+      "place_photos": [],
+      "rank": 1
+    }
+  ]
+}

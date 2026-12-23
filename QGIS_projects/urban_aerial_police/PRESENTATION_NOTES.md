@@ -154,3 +154,19 @@ A `20.3 m²` kidney-shaped swimming pool was highlighted in red as part of a res
   - Published `9` spatial tables + `3` views (`v_fraud_agri_with_pool`, `v_enp_confirmed_viviendas`, `v_municipality_scoreboard`) in PostgreSQL/PostGIS `urban_aerial_police.tenerife_coast` (`EPSG:4083`, GiST indexes), queried from DataGrip.
   - Regional QGIS project `coastal_corridor/SouthTenerife_Coast.qgs` includes feature counts, Tenerife `EENNPP` Natural Reserves layer, `GRAFCAN_Callejero_POI_Overlay`, `40` Spatial Bookmarks (`Ctrl+7`), and 1-click **Open in Google Earth 3D** Actions.
   - Fixed live IDECanarias deep links (`https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=...&lng=...&zoom=19&mklat=...&mklng=...`) across all scripts, GeoPackages, reports, and PostGIS tables.
+
+
+---
+
+## 12. Reversed ENP Vacation-Home Audit, Official CEE Registry & Non-VV `SRXX` Classification (2026-12-23)
+
+- **Master close-out summary:** `MASTER_AUDIT_SUMMARY.md` (unifies Direct + Reverse findings, `10` verified ENP cases, PostGIS inventory, and close-out readiness checklist).
+- **Reversed workflow (`src/enp_reverse_vacation_audit.py`):** Audited **100%** of all **18 coastal corridor ENPs** (using full municipal Catastro + SIPU CLA, `96` deduplicated `200 m` search circles; *Corona Forestal* excluded at `0.0%` coastal; *Teno* clipped to Santiago del Teide).
+  - **`11` ENPs 100% clean (`0` hits)**; **`63` raw entities** across `7` ENPs -> visually filtered down to **`7` verified ENP/SR cases**, **`33` urban-edge overlaps (`SUC`/`SUSNO`)**, and **`23` misplaced pins** (all `6` *Caldera del Rey* hits = banana sheds/rim-road drift; `14` *Montaña de Guaza* slope geocoder drifts; `3` empty roads/cliffs).
+- **Two major new pool-free post-1994 breakthroughs (invisible to the forward pipeline):**
+  1. **Casa Martin (`38006A00200020`, `37.8 m` from Montaña de Guaza, `SRPA-1`, `1995`, `675 m²`):** Active Booking.com listing with **0 official VV registration** and **0 official CEEs**; May 2026 Street View shows unplastered raw concrete blocks, peeling plaster, and rubble (`enp_vv_reportajes/pdf/02_38006A00200020_Casa_Martin_Montana_de_Guaza.pdf`).
+  2. **Tenplata / Templata (`38001A01100082`, Barranco de Erques, `SRPN`, `2002`, `108 m² VIVIENDA` in `2_agriculture`):** Side-by-side Google Maps photo vs. June 2026 Street View proves the advertised house is `38001A01100082` (`2002`, **0 CEEs**, plus unmapped corrugated-metal porch), while official VV `A-38-4-0003832` and CEE `#398765` (rating **`G`**, `C/ Pasos Largos 10`) are registered on adjacent `38001A01100096` (`1989`) (`enp_vv_reportajes/pdf/01_38001A01100082_Tenplata_Barranco_de_Erques.pdf`).
+  3. **Jardines de Ifonche (`002400200CS31C`, `8.7 m` from Barranco del Infierno, `SRPN`, `1900`, `174 m²`):** Renovated volcanic cave-house rooms (`jardinesdeifonche.com`) with **0 hits** in VV, **0 hits** in *Extrahoteleros (Casas Rurales)*, and **0 CEEs**.
+  4. **Independent convergence:** Reverse pipeline independently flagged `Vrbo Property` (`38001A00400124`) `55 m` from forward-pipeline Case #1 (*Hacienda Barranco del Infierno*, `38001A00400128`), and `Camping Montaña Roja` (`38017A00200083`, `2000`, `0` CEEs).
+- **Official Canarias CEE Registry (`rcee_canarias.csv`, `402,363` records / `166,869` Tenerife CEEs):** **8/8** flagged/unregistered ENP cases (Direct + Reverse) have **`0` CEEs**, while **3/3** compliant/older parcels (`38001A01100096`, `002000400CS21E`, `38001A01100444`) hold active registered CEEs (`G`, `E`, `D`).
+- **Non-VV Extrahoteleros + Hoteleros classified by `SRXX` (`src/classify_novv_lodging_by_cla.py`):** `662` geocoded Tenerife establishments -> **`45` on Suelo Rústico (`SR*`)** (`25` `SRAR`, `11` `SRPA`, `3` `SRPP`, `2` `SRPN`, `2` `SRPT`, `1` `SRPC`, `1` `SRPI`; `37` *Casas Rurales*, `5` *Hoteles Rurales*, `3` other) and **`21` inside Tenerife ENPs** (`tenerife_coast.alojamientos_turisticos_novv` + `SouthTenerife_Coast.qgs`).

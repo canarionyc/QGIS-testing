@@ -1,0 +1,106 @@
+{
+  "generated_utc": "2026-12-22 04:50 UTC",
+  "refcat": "38001A00400128",
+  "source_layer": "agri_with_pool_25m",
+  "local_gis": {
+    "municipio": "Adeje",
+    "zone": "SRPN",
+    "enp_name": "Barranco del Infierno",
+    "enp_cat": "Reserva Natural Especial",
+    "currentUse": "2_agriculture",
+    "footprint_area_m2": 492.2,
+    "max_pool_m2": 126.0,
+    "lat": 28.098764,
+    "lon": -16.723936
+  },
+  "catastro_ovc": {
+    "http_status": 200,
+    "address": "CM LOMO DE LOS CARDONES 1 Polígono 4 Parcela 128 000600100CS30G - TARTAGO. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+    "use": "Agrario",
+    "built_total_m2": "800",
+    "construction_year": "1988",
+    "parcel_area_m2": "5347",
+    "parcel_type": "Parcela construida sin división horizontal",
+    "lcons": [
+      {
+        "lcd": "VIVIENDA",
+        "floor": "00",
+        "door": "01",
+        "area_m2": "452",
+        "typology": "VIVIENDA UNIFAMILIAR"
+      },
+      {
+        "lcd": "APARCAMIENTO",
+        "floor": "00",
+        "door": "02",
+        "area_m2": "40",
+        "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+      },
+      {
+        "lcd": "VIVIENDA",
+        "floor": "-1",
+        "door": "01",
+        "area_m2": "184",
+        "typology": "VIVIENDA UNIFAMILIAR"
+      },
+      {
+        "lcd": "DEPORTIVO",
+        "floor": "00",
+        "door": "03",
+        "area_m2": "124",
+        "typology": "DEPORTES AIRE LIBRE"
+      }
+    ],
+    "lspr": [
+      {
+        "code": "HR",
+        "desc": "HORTICOLAS-TIERRA ARABLE",
+        "area_m2": "4669"
+      },
+      {
+        "code": "I-",
+        "desc": "IMPRODUCTIVO",
+        "area_m2": "63"
+      }
+    ]
+  },
+  "gmp_places_nearby": {
+    "http_status": 200,
+    "places": [
+      {
+        "name": "Vrbo Property",
+        "primary_type": "lodging",
+        "types": [
+          "lodging",
+          "point_of_interest",
+          "establishment"
+        ],
+        "business_status": "OPERATIONAL",
+        "address": "38679, Santa Cruz de Tenerife, Spain",
+        "dist_m": 100.4,
+        "google_maps_uri": "https://maps.google.com/?cid=14503706685698172856&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
+      }
+    ],
+    "raw_error": ""
+  },
+  "gmp_geocoding": {
+    "http_status": 200,
+    "api_status": "REQUEST_DENIED",
+    "error_message": "You must enable Billing on the Google Cloud Project at https://console.cloud.google.com/project/_/billing/enable Learn more at https://developers.google.com/maps/gmp-get-started",
+    "top_result": {},
+    "buildings_count": 0,
+    "entrances_count": 0
+  },
+  "gmp_streetview_metadata": {
+    "http_status": 200,
+    "api_status": "REQUEST_DENIED",
+    "date": "",
+    "copyright": "",
+    "distance_m": null,
+    "error_message": "This API is not activated on your API project. You may need to enable this API in the Google Cloud Console: https://console.cloud.google.com/apis/library?filter=category:maps. Learn more at https://developers.google.com/maps/gmp-get-started#enable-api-sdk."
+  },
+  "gmp_solar": {
+    "http_status": 403,
+    "error": "{\"code\": 403, \"message\": \"Permission denied on the service.\", \"status\": \"PERMISSION_DENIED\", \"details\": [{\"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\", \"reason\": \"ACCESS_DENIED\", \"domain\": \"googleapis.com\", \"metadata\": {\"service\": \"solar.googleapis.com\"}}, {\"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\", \"locale\": \"en-US\", \"message\": \"Permission denied on the service.\"}]}"
+  }
+}

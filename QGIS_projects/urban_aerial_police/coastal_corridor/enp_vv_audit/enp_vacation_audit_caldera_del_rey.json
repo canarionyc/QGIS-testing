@@ -1,0 +1,1686 @@
+{
+  "generated_utc": "2026-12-23 04:05 UTC",
+  "scope": "Caldera del Rey",
+  "count": 6,
+  "records": [
+    {
+      "enp_code": "T-23",
+      "enp_name": "Caldera del Rey",
+      "enp_cat": "Monumento Natural",
+      "dist_enp_m": 0.0,
+      "municipio": "Adeje",
+      "listing_status": "shadow_unregistered",
+      "display_name": "Villa del sol",
+      "merged_places_count": 1,
+      "alt_pin_coords": "",
+      "lat": 28.0779495,
+      "lon": -16.7200699,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38001A00400432",
+      "parcel_area_m2": 76532.5,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "38001A00400461",
+      "bld_dist_m": 15.8,
+      "bld_current_use": "2_agriculture",
+      "bld_area_m2": 855.6,
+      "bld_year": 2011,
+      "newest_cluster_year": 2011,
+      "ambiguous_multi_bld": true,
+      "nearby_blds_35m": "38001A00400461(15.8m,Agrario,2011,855.6m2) | 38001A00400433(19.9m,Agrario,1970,519.1m2)",
+      "ovc_address": "CL FRANCIA  Polígono 4 Parcela 461 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "ovc_use": "Agrario",
+      "ovc_built_m2": "856",
+      "ovc_parcel_m2": "31998",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "AGRARIO(192m2,p00); AGRARIO(217m2,p00); AGRARIO(55m2,p00); AGRARIO(197m2,p00); AGRARIO(195m2,p00)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJqZEN-uCZagwR43IBJg-rj_s",
+      "place_primary_type": "lodging",
+      "place_address": "38660, Santa Cruz de Tenerife, Spain",
+      "website_uri": "",
+      "google_maps_uri": "https://maps.google.com/?cid=18126895106740024035&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 0,
+      "stage2_max_m2": 0.0,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": true,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": true,
+      "flag_post_1994": true,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "PENDING_VISUAL_REVIEW",
+      "visual_review_note": "",
+      "risk_score": 90,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.077949&lng=-16.720070&zoom=19&mklat=28.077949&mklng=-16.720070",
+      "ge3d_url": "https://earth.google.com/web/@28.077949,-16.720070,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38001A00400461",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "38001A00400432": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "1698",
+          "construction_year": "1994",
+          "parcel_area_m2": "76533",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "417",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "413",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "23",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "16",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "89",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "430",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "36",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "62",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "09",
+              "area_m2": "46",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "10",
+              "area_m2": "37",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "11",
+              "area_m2": "31",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "12",
+              "area_m2": "88",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "INDUSTRIAL",
+              "floor": "00",
+              "door": "13",
+              "area_m2": "10",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "60342"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "967"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "975"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "5330"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "134"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "213"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "29"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "6748"
+            }
+          ]
+        },
+        "38001A00400461": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 461 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "856",
+          "construction_year": "2011",
+          "parcel_area_m2": "31998",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "192",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "217",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "55",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "197",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "195",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "PT",
+              "desc": "PLÁTANOS REGADÍO",
+              "area_m2": "23375"
+            },
+            {
+              "code": "E-",
+              "desc": "PASTOS",
+              "area_m2": "6898"
+            },
+            {
+              "code": "HR",
+              "desc": "HUERTA REGADÍO",
+              "area_m2": "869"
+            }
+          ]
+        },
+        "38001A00400433": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 433 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "673",
+          "construction_year": "1970",
+          "parcel_area_m2": "3036",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "434",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "01",
+              "door": "01",
+              "area_m2": "154",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "VIVIENDA",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "85",
+              "typology": "VIVIENDA UNIFAMILIAR"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "PASTOS",
+              "area_m2": "2517"
+            }
+          ]
+        }
+      },
+      "case_id": "T-23-02",
+      "sv_status": "OK",
+      "sv_date": "2016-05",
+      "sv_dist_m": 42.7,
+      "sv_heading": 82.9,
+      "sv_jpg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\enp_vv_audit\\media\\caldera_del_rey\\caldera_del_rey_02_villa_del_sol_sv.jpg",
+      "place_photos": [],
+      "rank": 1
+    },
+    {
+      "enp_code": "T-23",
+      "enp_name": "Caldera del Rey",
+      "enp_cat": "Monumento Natural",
+      "dist_enp_m": 0.0,
+      "municipio": "Adeje",
+      "listing_status": "shadow_unregistered",
+      "display_name": "Apartamento Julia",
+      "merged_places_count": 1,
+      "alt_pin_coords": "",
+      "lat": 28.0787487,
+      "lon": -16.7203064,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38001A00400432",
+      "parcel_area_m2": 76532.5,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "38001A00400432",
+      "bld_dist_m": null,
+      "bld_current_use": "",
+      "bld_area_m2": null,
+      "bld_year": 1994,
+      "newest_cluster_year": 1994,
+      "ambiguous_multi_bld": false,
+      "nearby_blds_35m": "",
+      "ovc_address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "ovc_use": "Agrario",
+      "ovc_built_m2": "1698",
+      "ovc_parcel_m2": "76533",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "AGRARIO(417m2,p00); AGRARIO(413m2,p00); AGRARIO(23m2,p00); AGRARIO(16m2,p00); ALMACEN(89m2,p00); AGRARIO(430m2,p00); ALMACEN(36m2,p00); ALMACEN(62m2,p00); AGRARIO(46m2,p00); AGRARIO(37m2,p00); AGRARIO(31m2,p00); AGRARIO(88m2,p00); INDUSTRIAL(10m2,p00)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJ91upAeGZagwRDtQ8MHGL0Mw",
+      "place_primary_type": "lodging",
+      "place_address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+      "website_uri": "https://www.us.despegar.com/hotels/h-6447692",
+      "google_maps_uri": "https://maps.google.com/?cid=14758449297149973518&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 0,
+      "stage2_max_m2": 0.0,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": true,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": true,
+      "flag_post_1994": false,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "PENDING_VISUAL_REVIEW",
+      "visual_review_note": "",
+      "risk_score": 70,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.078749&lng=-16.720306&zoom=19&mklat=28.078749&mklng=-16.720306",
+      "ge3d_url": "https://earth.google.com/web/@28.078749,-16.720306,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38001A00400432",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "38001A00400432": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "1698",
+          "construction_year": "1994",
+          "parcel_area_m2": "76533",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "417",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "413",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "23",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "16",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "89",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "430",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "36",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "62",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "09",
+              "area_m2": "46",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "10",
+              "area_m2": "37",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "11",
+              "area_m2": "31",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "12",
+              "area_m2": "88",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "INDUSTRIAL",
+              "floor": "00",
+              "door": "13",
+              "area_m2": "10",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "60342"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "967"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "975"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "5330"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "134"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "213"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "29"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "6748"
+            }
+          ]
+        }
+      },
+      "case_id": "T-23-06",
+      "sv_status": "OK",
+      "sv_date": "2022-10",
+      "sv_dist_m": 87.2,
+      "sv_heading": 111.7,
+      "sv_jpg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\enp_vv_audit\\media\\caldera_del_rey\\caldera_del_rey_06_apartamento_julia_sv.jpg",
+      "place_photos": [],
+      "rank": 2
+    },
+    {
+      "enp_code": "T-23",
+      "enp_name": "Caldera del Rey",
+      "enp_cat": "Monumento Natural",
+      "dist_enp_m": 0.0,
+      "municipio": "Adeje",
+      "listing_status": "shadow_unregistered",
+      "display_name": "Playa de las Americas heated private pool Costa Adeje south west coast of Tenerife",
+      "merged_places_count": 1,
+      "alt_pin_coords": "",
+      "lat": 28.0767002,
+      "lon": -16.7211799,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38001A00400004",
+      "parcel_area_m2": 116610.6,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "38001A00400004",
+      "bld_dist_m": 6.4,
+      "bld_current_use": "2_agriculture",
+      "bld_area_m2": 908.8,
+      "bld_year": 1987,
+      "newest_cluster_year": 1994,
+      "ambiguous_multi_bld": true,
+      "nearby_blds_35m": "38001A00400004(6.4m,Agrario,1987,908.8m2) | 38001A00400432(15.0m,Agrario,1994,927.3m2)",
+      "ovc_address": "CL FRANCIA  Polígono 4 Parcela 4 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "ovc_use": "Agrario",
+      "ovc_built_m2": "656",
+      "ovc_parcel_m2": "116611",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "AGRARIO(404m2,p00); AGRARIO(58m2,p00); AGRARIO(32m2,p00); AGRARIO(8m2,p00); AGRARIO(15m2,p00); AGRARIO(22m2,p00); AGRARIO(23m2,p00); AGRARIO(13m2,p00); AGRARIO(10m2,p00); AGRARIO(18m2,p00); AGRARIO(15m2,p00); AGRARIO(27m2,p00); AGRARIO(11m2,p00)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJse3hZeCZagwRXp_unmjhgEE",
+      "place_primary_type": "lodging",
+      "place_address": "38660, Santa Cruz de Tenerife, Spain",
+      "website_uri": "",
+      "google_maps_uri": "https://maps.google.com/?cid=4720020248943566686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 1,
+      "stage2_max_m2": 21.6,
+      "agripool_hit_40m": true,
+      "agripool_max_m2": 7.3,
+      "flag_in_enp_core": true,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": true,
+      "flag_post_1994": false,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "PENDING_VISUAL_REVIEW",
+      "visual_review_note": "",
+      "risk_score": 70,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.076700&lng=-16.721180&zoom=19&mklat=28.076700&mklng=-16.721180",
+      "ge3d_url": "https://earth.google.com/web/@28.076700,-16.721180,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38001A00400004",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "38001A00400004": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 4 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "656",
+          "construction_year": "1987",
+          "parcel_area_m2": "116611",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "404",
+              "typology": "INDUSTRIA FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "58",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "32",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "8",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "15",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "22",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "23",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "13",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "09",
+              "area_m2": "10",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "10",
+              "area_m2": "18",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "13",
+              "area_m2": "15",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "11",
+              "area_m2": "27",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "12",
+              "area_m2": "11",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "IH",
+              "desc": "INVERNADEROS HORTALIZAS",
+              "area_m2": "42387"
+            },
+            {
+              "code": "IH",
+              "desc": "INVERNADEROS HORTALIZAS",
+              "area_m2": "25220"
+            },
+            {
+              "code": "CR",
+              "desc": "LABOR O LABRADÍO REGADÍO",
+              "area_m2": "1638"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "1710"
+            },
+            {
+              "code": "C-",
+              "desc": "LABOR O LABRADÍO SECANO",
+              "area_m2": "6707"
+            },
+            {
+              "code": "E-",
+              "desc": "PASTOS",
+              "area_m2": "2252"
+            },
+            {
+              "code": "PT",
+              "desc": "PLÁTANOS REGADÍO",
+              "area_m2": "35788"
+            }
+          ]
+        },
+        "38001A00400432": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "1698",
+          "construction_year": "1994",
+          "parcel_area_m2": "76533",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "417",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "413",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "23",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "16",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "89",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "430",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "36",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "62",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "09",
+              "area_m2": "46",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "10",
+              "area_m2": "37",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "11",
+              "area_m2": "31",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "12",
+              "area_m2": "88",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "INDUSTRIAL",
+              "floor": "00",
+              "door": "13",
+              "area_m2": "10",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "60342"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "967"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "975"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "5330"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "134"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "213"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "29"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "6748"
+            }
+          ]
+        }
+      },
+      "case_id": "T-23-01",
+      "sv_status": "OK",
+      "sv_date": "2016-12",
+      "sv_dist_m": 116.6,
+      "sv_heading": 83.5,
+      "sv_jpg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\enp_vv_audit\\media\\caldera_del_rey\\caldera_del_rey_01_playa_de_las_americas_heated_sv.jpg",
+      "place_photos": [],
+      "rank": 3
+    },
+    {
+      "enp_code": "T-23",
+      "enp_name": "Caldera del Rey",
+      "enp_cat": "Monumento Natural",
+      "dist_enp_m": 0.0,
+      "municipio": "Adeje",
+      "listing_status": "shadow_unregistered",
+      "display_name": "Villa Avitan Graphite",
+      "merged_places_count": 1,
+      "alt_pin_coords": "",
+      "lat": 28.0784206,
+      "lon": -16.721178,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38001A00400432",
+      "parcel_area_m2": 76532.5,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "1173802CS3017S",
+      "bld_dist_m": 48.3,
+      "bld_current_use": "1_residential",
+      "bld_area_m2": 710.4,
+      "bld_year": 2001,
+      "newest_cluster_year": 2001,
+      "ambiguous_multi_bld": false,
+      "nearby_blds_35m": "",
+      "ovc_address": "CL FRANCIA 8 (ADEJE)",
+      "ovc_use": "Residencial",
+      "ovc_built_m2": "1519",
+      "ovc_parcel_m2": "",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "RESIDENCIAL(220m2,p00); RESIDENCIAL(197m2,p00); RESIDENCIAL(195m2,p00); RESIDENCIAL(184m2,p00); RESIDENCIAL(180m2,p00); RESIDENCIAL(184m2,p00); RESIDENCIAL(163m2,p00); RESIDENCIAL(196m2,p00)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJa2u5UuCZagwRJqVC4uaSZk4",
+      "place_primary_type": "lodging",
+      "place_address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+      "website_uri": "https://www.us.despegar.com/hotels/h-5252357",
+      "google_maps_uri": "https://maps.google.com/?cid=5649364302919017766&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 1,
+      "stage2_max_m2": 695.1,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": true,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": false,
+      "flag_post_1994": true,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "PENDING_VISUAL_REVIEW",
+      "visual_review_note": "",
+      "risk_score": 70,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.078421&lng=-16.721178&zoom=19&mklat=28.078421&mklng=-16.721178",
+      "ge3d_url": "https://earth.google.com/web/@28.078421,-16.721178,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1173802CS3017S",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "1173802CS3017S": {
+          "http_status": 200,
+          "address": "CL FRANCIA 8 (ADEJE)",
+          "use": "Residencial",
+          "built_total_m2": "1519",
+          "construction_year": "2001",
+          "parcel_area_m2": "",
+          "parcel_type": "Division horizontal (8 unidades)",
+          "lcons": [
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "220",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "197",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "195",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "184",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "180",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "184",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "163",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "196",
+              "typology": "Subunidad (8 en finca)"
+            }
+          ],
+          "lspr": []
+        },
+        "38001A00400432": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "1698",
+          "construction_year": "1994",
+          "parcel_area_m2": "76533",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "417",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "413",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "23",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "16",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "89",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "430",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "36",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "62",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "09",
+              "area_m2": "46",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "10",
+              "area_m2": "37",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "11",
+              "area_m2": "31",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "12",
+              "area_m2": "88",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "INDUSTRIAL",
+              "floor": "00",
+              "door": "13",
+              "area_m2": "10",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "60342"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "967"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "975"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "5330"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "134"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "213"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "29"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "6748"
+            }
+          ]
+        }
+      },
+      "case_id": "T-23-05",
+      "sv_status": "OK",
+      "sv_date": "2022-10",
+      "sv_dist_m": 24.9,
+      "sv_heading": 119.2,
+      "sv_jpg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\enp_vv_audit\\media\\caldera_del_rey\\caldera_del_rey_05_villa_avitan_graphite_sv.jpg",
+      "place_photos": [],
+      "rank": 4
+    },
+    {
+      "enp_code": "T-23",
+      "enp_name": "Caldera del Rey",
+      "enp_cat": "Monumento Natural",
+      "dist_enp_m": 0.0,
+      "municipio": "Adeje",
+      "listing_status": "shadow_unregistered",
+      "display_name": "Villa Olbia Charming Infinity Pool sea view",
+      "merged_places_count": 3,
+      "alt_pin_coords": "",
+      "lat": 28.0780143,
+      "lon": -16.7217178,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38001A00400432",
+      "parcel_area_m2": 76532.5,
+      "parcel_dist_m": 2.8,
+      "parcel_match_type": "nearest_parcel",
+      "bld_refcat": "1173802CS3017S",
+      "bld_dist_m": 45.0,
+      "bld_current_use": "1_residential",
+      "bld_area_m2": 710.4,
+      "bld_year": 2001,
+      "newest_cluster_year": 2001,
+      "ambiguous_multi_bld": false,
+      "nearby_blds_35m": "",
+      "ovc_address": "CL FRANCIA 8 (ADEJE)",
+      "ovc_use": "Residencial",
+      "ovc_built_m2": "1519",
+      "ovc_parcel_m2": "",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "RESIDENCIAL(220m2,p00); RESIDENCIAL(197m2,p00); RESIDENCIAL(195m2,p00); RESIDENCIAL(184m2,p00); RESIDENCIAL(180m2,p00); RESIDENCIAL(184m2,p00); RESIDENCIAL(163m2,p00); RESIDENCIAL(196m2,p00)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJ3bP3XliXagwRH7QcwCOsDno",
+      "place_primary_type": "lodging",
+      "place_address": "38660 Costa Adeje, Santa Cruz de Tenerife, Spain",
+      "website_uri": "https://www.freecancellations.com/search/F2ZyS1IHTHpRDVVVDVlSEgtYChxkEFQX?lat=28.07801&lng=-16.72171&language=en",
+      "google_maps_uri": "https://maps.google.com/?cid=8795156391848096799&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 0,
+      "stage2_max_m2": 0.0,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": true,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": false,
+      "flag_post_1994": true,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "PENDING_VISUAL_REVIEW",
+      "visual_review_note": "",
+      "risk_score": 70,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.078014&lng=-16.721718&zoom=19&mklat=28.078014&mklng=-16.721718",
+      "ge3d_url": "https://earth.google.com/web/@28.078014,-16.721718,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1173802CS3017S",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "1173802CS3017S": {
+          "http_status": 200,
+          "address": "CL FRANCIA 8 (ADEJE)",
+          "use": "Residencial",
+          "built_total_m2": "1519",
+          "construction_year": "2001",
+          "parcel_area_m2": "",
+          "parcel_type": "Division horizontal (8 unidades)",
+          "lcons": [
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "220",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "197",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "195",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "184",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "180",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "184",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "163",
+              "typology": "Subunidad (8 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "196",
+              "typology": "Subunidad (8 en finca)"
+            }
+          ],
+          "lspr": []
+        },
+        "38001A00400432": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "1698",
+          "construction_year": "1994",
+          "parcel_area_m2": "76533",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "417",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "413",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "23",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "16",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "89",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "430",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "36",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "62",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "09",
+              "area_m2": "46",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "10",
+              "area_m2": "37",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "11",
+              "area_m2": "31",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "12",
+              "area_m2": "88",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "INDUSTRIAL",
+              "floor": "00",
+              "door": "13",
+              "area_m2": "10",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "60342"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "967"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "975"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "5330"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "134"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "213"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "29"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "6748"
+            }
+          ]
+        }
+      },
+      "case_id": "T-23-03",
+      "sv_status": "OK",
+      "sv_date": "2022-10",
+      "sv_dist_m": 4.2,
+      "sv_heading": 43.0,
+      "sv_jpg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\enp_vv_audit\\media\\caldera_del_rey\\caldera_del_rey_03_villa_olbia_charming_infinit_sv.jpg",
+      "place_photos": [],
+      "rank": 5
+    },
+    {
+      "enp_code": "T-23",
+      "enp_name": "Caldera del Rey",
+      "enp_cat": "Monumento Natural",
+      "dist_enp_m": 0.0,
+      "municipio": "Adeje",
+      "listing_status": "shadow_unregistered",
+      "display_name": "Wonderful studio with sea view and community pool",
+      "merged_places_count": 2,
+      "alt_pin_coords": "",
+      "lat": 28.0769806,
+      "lon": -16.7217197,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38001A00400432",
+      "parcel_area_m2": 76532.5,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "38001A00400432",
+      "bld_dist_m": 45.2,
+      "bld_current_use": "2_agriculture",
+      "bld_area_m2": 927.3,
+      "bld_year": 1994,
+      "newest_cluster_year": 1994,
+      "ambiguous_multi_bld": false,
+      "nearby_blds_35m": "",
+      "ovc_address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+      "ovc_use": "Agrario",
+      "ovc_built_m2": "1698",
+      "ovc_parcel_m2": "76533",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "AGRARIO(417m2,p00); AGRARIO(413m2,p00); AGRARIO(23m2,p00); AGRARIO(16m2,p00); ALMACEN(89m2,p00); AGRARIO(430m2,p00); ALMACEN(36m2,p00); ALMACEN(62m2,p00); AGRARIO(46m2,p00); AGRARIO(37m2,p00); AGRARIO(31m2,p00); AGRARIO(88m2,p00); INDUSTRIAL(10m2,p00)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJMa8RFl-XagwR8v8Hri9VTAI",
+      "place_primary_type": "lodging",
+      "place_address": "38660, Santa Cruz de Tenerife, Spain",
+      "website_uri": "https://www.us.despegar.com/hotels/h-7709969",
+      "google_maps_uri": "https://maps.google.com/?cid=165600949577449458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 0,
+      "stage2_max_m2": 0.0,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": true,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": true,
+      "flag_post_1994": false,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "PENDING_VISUAL_REVIEW",
+      "visual_review_note": "",
+      "risk_score": 70,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.076981&lng=-16.721720&zoom=19&mklat=28.076981&mklng=-16.721720",
+      "ge3d_url": "https://earth.google.com/web/@28.076981,-16.721720,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38001A00400432",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "38001A00400432": {
+          "http_status": 200,
+          "address": "CL FRANCIA  Polígono 4 Parcela 432 CALDERA. 38660 ADEJE (CALDERA LA) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "1698",
+          "construction_year": "1994",
+          "parcel_area_m2": "76533",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "01",
+              "area_m2": "417",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "413",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "23",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "16",
+              "typology": " OBRAS URBANIZACIÓN Y JARDINERIA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "89",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "06",
+              "area_m2": "430",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "07",
+              "area_m2": "36",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "08",
+              "area_m2": "62",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "09",
+              "area_m2": "46",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "10",
+              "area_m2": "37",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "11",
+              "area_m2": "31",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "AGRARIO",
+              "floor": "00",
+              "door": "12",
+              "area_m2": "88",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "INDUSTRIAL",
+              "floor": "00",
+              "door": "13",
+              "area_m2": "10",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "60342"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "967"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "975"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "5330"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "134"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "213"
+            },
+            {
+              "code": "I-",
+              "desc": "IMPRODUCTIVO",
+              "area_m2": "29"
+            },
+            {
+              "code": "PT",
+              "desc": "PLATANERA BAJO PLÁSTICO",
+              "area_m2": "6748"
+            }
+          ]
+        }
+      },
+      "case_id": "T-23-04",
+      "sv_status": "OK",
+      "sv_date": "2026-04",
+      "sv_dist_m": 49.4,
+      "sv_heading": 106.0,
+      "sv_jpg": "C:\\dev\\QGIS-testing\\QGIS_projects\\urban_aerial_police\\coastal_corridor\\enp_vv_audit\\media\\caldera_del_rey\\caldera_del_rey_04_wonderful_studio_with_sea_vi_sv.jpg",
+      "place_photos": [],
+      "rank": 6
+    }
+  ]
+}

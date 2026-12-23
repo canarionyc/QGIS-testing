@@ -64,6 +64,7 @@ $loads = @(
     @{ Src = (Join-Path $cdir "SouthTenerife_Coast_Stage3_VLM.gpkg"); Layer = "vlm_gemini_enp_p90"; Table = "stage3_enp_vlm"; Where = "" },
     @{ Src = (Join-Path $cdir "SouthTenerife_Coast_AgriPool_Audit.gpkg"); Layer = "agri_with_pool_25m"; Table = "agri_pool_suspects"; Where = "" },
     @{ Src = (Join-Path $cdir "SouthTenerife_Coast_AgriPool_Audit.gpkg"); Layer = "agri_nearby_pools"; Table = "agri_nearby_pools"; Where = "" },
+    @{ Src = (Join-Path $cdir "Canarias_VV_Tenerife.gpkg"); Layer = "vv_tenerife_all"; Table = "viviendas_vacacionales"; Where = "" },
     @{ Src = $enpShp; Layer = "eennpp"; Table = "eennpp_tenerife"; Where = "codigo LIKE 'T-%'" }
 )
 

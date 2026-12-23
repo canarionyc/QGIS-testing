@@ -1,0 +1,1138 @@
+{
+  "generated_utc": "2026-12-23 04:04 UTC",
+  "scope": "Teno",
+  "count": 1,
+  "records": [
+    {
+      "enp_code": "T-13",
+      "enp_name": "Teno",
+      "enp_cat": "Parque Rural",
+      "dist_enp_m": 7.5,
+      "municipio": "Santiago del Teide",
+      "listing_status": "shadow_unregistered",
+      "display_name": "Dream apartment, central, sea view, 2 bedrooms, pool",
+      "merged_places_count": 1,
+      "alt_pin_coords": "",
+      "lat": 28.2455101,
+      "lon": -16.8377095,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38040A00100872",
+      "parcel_area_m2": 21998.5,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "9755715CS1295N",
+      "bld_dist_m": 8.0,
+      "bld_current_use": "1_residential",
+      "bld_area_m2": 6320.4,
+      "bld_year": 1991,
+      "newest_cluster_year": 1991,
+      "ambiguous_multi_bld": false,
+      "nearby_blds_35m": "9755715CS1295N(8.0m,Almacen-Estacionamiento, Comercial, Residencial,1991,6320.4m2)",
+      "ovc_address": "CL GERANIO 18 (SANTIAGO DEL TEIDE)",
+      "ovc_use": "Almacen-Estacionamiento, Comercial, Residencial",
+      "ovc_built_m2": "13573",
+      "ovc_parcel_m2": "",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "ALMACEN-ESTACIONAMIENTO(623m2,p1); ALMACEN-ESTACIONAMIENTO(933m2,pSM); COMERCIAL(31m2,pSM); COMERCIAL(281m2,pSM); ALMACEN-ESTACIONAMIENTO(2.169m2,pSM); COMERCIAL(112m2,pSM); COMERCIAL(933m2,pSM); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(49m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(62m2,p01); RESIDENCIAL(73m2,p01); ALMACEN-ESTACIONAMIENTO(10m2,p01); RESIDENCIAL(60m2,p02); RESIDENCIAL(72m2,p02); RESIDENCIAL(72m2,p02); RESIDENCIAL(72m2,p02); RESIDENCIAL(72m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(72m2,p02); RESIDENCIAL(72m2,p02); RESIDENCIAL(72m2,p02); RESIDENCIAL(79m2,p02); ALMACEN-ESTACIONAMIENTO(10m2,p02); RESIDENCIAL(72m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(87m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(72m2,p03); RESIDENCIAL(79m2,p03); ALMACEN-ESTACIONAMIENTO(10m2,p03); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(72m2,p04); RESIDENCIAL(79m2,p04); ALMACEN-ESTACIONAMIENTO(10m2,p04); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(72m2,p05); RESIDENCIAL(79m2,p05); ALMACEN-ESTACIONAMIENTO(10m2,p05); RESIDENCIAL(93m2,p+1); RESIDENCIAL(93m2,p+1); RESIDENCIAL(93m2,p+1); RESIDENCIAL(93m2,p+1); RESIDENCIAL(145m2,p+1); COMERCIAL(412m2,p02); RESIDENCIAL(86m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(58m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); RESIDENCIAL(73m2,p01); ALMACEN-ESTACIONAMIENTO(12m2,p01); RESIDENCIAL(93m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(99m2,p02); RESIDENCIAL(99m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(84m2,p02); RESIDENCIAL(84m2,p02); ALMACEN-ESTACIONAMIENTO(12m2,p02); RESIDENCIAL(93m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(103m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(84m2,p03); RESIDENCIAL(84m2,p03); ALMACEN-ESTACIONAMIENTO(12m2,p03); RESIDENCIAL(93m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); RESIDENCIAL(84m2,p04); ALMACEN-ESTACIONAMIENTO(12m2,p04); RESIDENCIAL(93m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); RESIDENCIAL(84m2,p05); ALMACEN-ESTACIONAMIENTO(12m2,p05); RESIDENCIAL(171m2,p+1); RESIDENCIAL(110m2,p+1); RESIDENCIAL(110m2,p+1); RESIDENCIAL(110m2,p+1); RESIDENCIAL(110m2,p+1); COMERCIAL(210m2,p01); COMERCIAL(30m2,p01); COMERCIAL(30m2,p01); COMERCIAL(30m2,p01); COMERCIAL(30m2,p01); COMERCIAL(30m2,p01); COMERCIAL(30m2,p01)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJ51Q00xSMagwRIxIBsyrGL9I",
+      "place_primary_type": "lodging",
+      "place_address": "38683 Acantilados de Los Gigantes, Santa Cruz de Tenerife, Spain",
+      "website_uri": "",
+      "google_maps_uri": "https://maps.google.com/?cid=15145541958564385315&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 0,
+      "stage2_max_m2": 0.0,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": false,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": false,
+      "flag_post_1994": false,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "DEFERRED_LOW_RISK",
+      "visual_review_note": "",
+      "risk_score": 35,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.245510&lng=-16.837709&zoom=19&mklat=28.245510&mklng=-16.837709",
+      "ge3d_url": "https://earth.google.com/web/@28.245510,-16.837709,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9755715CS1295N",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "38040A00100872": {
+          "http_status": 200,
+          "address": "Polígono 1 Parcela 872 CERCADO. SANTIAGO DEL TEIDE (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "0",
+          "construction_year": "",
+          "parcel_area_m2": "21999",
+          "parcel_type": "",
+          "lcons": [],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "PASTOS",
+              "area_m2": "21999"
+            }
+          ]
+        },
+        "9755715CS1295N": {
+          "http_status": 200,
+          "address": "CL GERANIO 18 (SANTIAGO DEL TEIDE)",
+          "use": "Almacen-Estacionamiento, Comercial, Residencial",
+          "built_total_m2": "13573",
+          "construction_year": "1991",
+          "parcel_area_m2": "",
+          "parcel_type": "Division horizontal (147 unidades)",
+          "lcons": [
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "1",
+              "door": "01",
+              "area_m2": "623",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "SM",
+              "door": "02",
+              "area_m2": "933",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "SM",
+              "door": "03",
+              "area_m2": "31",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "SM",
+              "door": "04",
+              "area_m2": "281",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "SM",
+              "door": "05",
+              "area_m2": "2.169",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "SM",
+              "door": "06",
+              "area_m2": "112",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "SM",
+              "door": "07",
+              "area_m2": "933",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "08",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "09",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "10",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "11",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "12",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "13",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "14",
+              "area_m2": "49",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "15",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "16",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "17",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "18",
+              "area_m2": "62",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "19",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "01",
+              "door": "20",
+              "area_m2": "10",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "21",
+              "area_m2": "60",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "22",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "23",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "24",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "25",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "26",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "27",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "28",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "29",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "30",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "31",
+              "area_m2": "79",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "02",
+              "door": "32",
+              "area_m2": "10",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "33",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "34",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "35",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "36",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "37",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "38",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "39",
+              "area_m2": "87",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "40",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "41",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "42",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "43",
+              "area_m2": "79",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "03",
+              "door": "44",
+              "area_m2": "10",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "45",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "46",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "47",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "48",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "49",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "50",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "51",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "52",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "53",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "54",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "55",
+              "area_m2": "79",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "04",
+              "door": "56",
+              "area_m2": "10",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "57",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "58",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "59",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "60",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "61",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "62",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "63",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "64",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "65",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "66",
+              "area_m2": "72",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "67",
+              "area_m2": "79",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "05",
+              "door": "68",
+              "area_m2": "10",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "69",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "70",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "71",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "72",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "73",
+              "area_m2": "145",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "02",
+              "door": "74",
+              "area_m2": "412",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "75",
+              "area_m2": "86",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "76",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "77",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "78",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "79",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "80",
+              "area_m2": "58",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "81",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "82",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "83",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "84",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "85",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "01",
+              "door": "86",
+              "area_m2": "73",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "01",
+              "door": "87",
+              "area_m2": "12",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "88",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "89",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "90",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "91",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "92",
+              "area_m2": "99",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "93",
+              "area_m2": "99",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "94",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "95",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "96",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "97",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "02",
+              "door": "98",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "02",
+              "door": "99",
+              "area_m2": "12",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "100",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "101",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "102",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "103",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "104",
+              "area_m2": "103",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "105",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "106",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "107",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "108",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "109",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "03",
+              "door": "110",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "03",
+              "door": "111",
+              "area_m2": "12",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "112",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "113",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "114",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "115",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "116",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "117",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "118",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "119",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "120",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "121",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "04",
+              "door": "122",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "04",
+              "door": "123",
+              "area_m2": "12",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "124",
+              "area_m2": "93",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "125",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "126",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "127",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "128",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "129",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "130",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "131",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "132",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "133",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "05",
+              "door": "134",
+              "area_m2": "84",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "ALMACEN-ESTACIONAMIENTO",
+              "floor": "05",
+              "door": "135",
+              "area_m2": "12",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "136",
+              "area_m2": "171",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "137",
+              "area_m2": "110",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "138",
+              "area_m2": "110",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "139",
+              "area_m2": "110",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "RESIDENCIAL",
+              "floor": "+1",
+              "door": "140",
+              "area_m2": "110",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "01",
+              "door": "141",
+              "area_m2": "210",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "01",
+              "door": "142",
+              "area_m2": "30",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "01",
+              "door": "143",
+              "area_m2": "30",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "01",
+              "door": "144",
+              "area_m2": "30",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "01",
+              "door": "145",
+              "area_m2": "30",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "01",
+              "door": "146",
+              "area_m2": "30",
+              "typology": "Subunidad (147 en finca)"
+            },
+            {
+              "lcd": "COMERCIAL",
+              "floor": "01",
+              "door": "147",
+              "area_m2": "30",
+              "typology": "Subunidad (147 en finca)"
+            }
+          ],
+          "lspr": []
+        }
+      },
+      "case_id": "T-13-01",
+      "sv_status": "SKIPPED",
+      "sv_date": "",
+      "sv_dist_m": null,
+      "sv_heading": null,
+      "sv_jpg": "",
+      "place_photos": [],
+      "rank": 1
+    }
+  ]
+}

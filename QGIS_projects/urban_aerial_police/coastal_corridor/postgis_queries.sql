@@ -14,6 +14,9 @@ SELECT
     enp_name,
     enp_cat,
     etiqueta AS zone,
+    construction_year,
+    ROUND(official_area_m2::numeric, 1) AS official_area_m2,
+    era_band,
     ROUND(area_m2::numeric, 1) AS bld_m2,
     pool_count_25m,
     ROUND(max_pool_m2::numeric, 1) AS max_pool_m2,
@@ -37,6 +40,8 @@ SELECT
     enp_name,
     enp_cat,
     etiqueta AS zone,
+    parent_construction_year,
+    parent_era_band,
     ROUND(area_m2::numeric, 1) AS area_m2,
     parcel_rc,
     place_context,
@@ -97,6 +102,64 @@ LEFT JOIN s0 ON s0.codmun = z.codmun
 LEFT JOIN s2 ON s2.codmun = z.codmun
 LEFT JOIN ag ON ag.codmun = z.codmun
 ORDER BY COALESCE(s2.s2_pending_vlm, 0) DESC;
+
+-- 4. View: Unified Direct + Reverse Verified ENP Cases (with official CEE status)
+DROP VIEW IF EXISTS tenerife_coast.v_master_enp_cases;
+CREATE VIEW tenerife_coast.v_master_enp_cases AS
+SELECT
+    'REVERSE' AS pipeline_source,
+    enp_name,
+    municipio,
+    cla_zone AS zone,
+    bld_refcat AS refcat,
+    display_name AS case_name,
+    listing_status AS status,
+    bld_year::bigint AS construction_year,
+    has_official_cee,
+    cee_rating,
+    risk_score,
+    ge3d_url,
+    catastro_url,
+    geom
+FROM tenerife_coast.enp_vacation_audit
+WHERE listing_status NOT IN ('suspected_misplaced_pin', 'urban_boundary_overlap')
+UNION ALL
+SELECT
+    'DIRECT_AGRIPOOL' AS pipeline_source,
+    enp_name,
+    municipio,
+    etiqueta AS zone,
+    reference AS refcat,
+    'Agri + Pool (' || ROUND(max_pool_m2::numeric, 1) || ' m2)' AS case_name,
+    pool_size_class AS status,
+    construction_year,
+    NULL::boolean AS has_official_cee,
+    '' AS cee_rating,
+    85 AS risk_score,
+    ge3d_url,
+    catastro_url,
+    ST_Centroid(geom) AS geom
+FROM tenerife_coast.agri_pool_suspects
+WHERE COALESCE(enp_name, '') <> ''
+UNION ALL
+SELECT
+    'DIRECT_STAGE3_VLM' AS pipeline_source,
+    enp_name,
+    municipio,
+    etiqueta AS zone,
+    parcel_rc AS refcat,
+    'Unmapped Vivienda GID ' || global_det_id || ' (' || ROUND(area_m2::numeric, 0) || ' m2)' AS case_name,
+    vlm_class AS status,
+    parent_construction_year AS construction_year,
+    NULL::boolean AS has_official_cee,
+    '' AS cee_rating,
+    80 AS risk_score,
+    ge3d_url,
+    catastro_url,
+    ST_Centroid(geom) AS geom
+FROM tenerife_coast.stage3_enp_vlm
+WHERE vlm_class = 'vivienda'
+ORDER BY risk_score DESC, enp_name, refcat;
 
 -- ---------------------------------------------------------------------------
 -- SAMPLE AD-HOC QUERIES (copy-paste into workbench)

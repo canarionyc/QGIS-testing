@@ -1,0 +1,131 @@
+{
+  "generated_utc": "2026-12-23 04:05 UTC",
+  "scope": "Montaña Roja",
+  "count": 1,
+  "records": [
+    {
+      "enp_code": "T-6",
+      "enp_name": "Montaña Roja",
+      "enp_cat": "Reserva Natural Especial",
+      "dist_enp_m": 0.0,
+      "municipio": "Granadilla de Abona",
+      "listing_status": "shadow_unregistered",
+      "display_name": "New, Cosy Apartment at La Tejita Beach",
+      "merged_places_count": 1,
+      "alt_pin_coords": "",
+      "lat": 28.0333576,
+      "lon": -16.5583649,
+      "cla_zone": "SRPN",
+      "cla_plan": "Suelo Rústico de Protección Natural",
+      "parcel_refcat": "38017A00200083",
+      "parcel_area_m2": 40000.4,
+      "parcel_dist_m": 0.0,
+      "parcel_match_type": "inside_parcel",
+      "bld_refcat": "38017A00200083",
+      "bld_dist_m": 14.0,
+      "bld_current_use": "2_agriculture",
+      "bld_area_m2": 809.3,
+      "bld_year": 2000,
+      "newest_cluster_year": 2000,
+      "ambiguous_multi_bld": false,
+      "nearby_blds_35m": "38017A00200083(14.0m,Agrario,2000,809.3m2)",
+      "ovc_address": "CR ABRIGOS MEDANO (TAPADO)  Polígono 2 Parcela 83 TAPAO. 38618 GRANADILLA DE ABONA (ABRIGOS LOS) (S.C. TENERIFE)",
+      "ovc_use": "Agrario",
+      "ovc_built_m2": "510",
+      "ovc_parcel_m2": "40000",
+      "ovc_has_vivienda": false,
+      "ovc_has_deportivo": false,
+      "ovc_lcons": "OCIO HOSTEL.(116m2,p00); SOPORT. 50%(27m2,p00); ALMACEN(233m2,p00); ALMACEN(134m2,p00)",
+      "vv_id": "",
+      "vv_name": "",
+      "vv_address": "",
+      "vv_localidad": "",
+      "vv_plazas": null,
+      "vv_match_dist_m": null,
+      "vv_name_sim": null,
+      "place_id": "ChIJTxxQVfOfagwRq8Uty1Na3RE",
+      "place_primary_type": "lodging",
+      "place_address": "38618, Santa Cruz de Tenerife, Spain",
+      "website_uri": "https://www.us.despegar.com/hotels/h-2068989",
+      "google_maps_uri": "https://maps.google.com/?cid=1287284384435389867&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "photo_count": 0,
+      "stage2_hits_40m": 2,
+      "stage2_max_m2": 41.9,
+      "agripool_hit_40m": false,
+      "agripool_max_m2": 0.0,
+      "flag_in_enp_core": true,
+      "flag_shadow_vv": true,
+      "flag_agri_disguise": true,
+      "flag_post_1994": true,
+      "flag_post_2017": false,
+      "flag_unfinished_no_cee": "NO_EXTERIOR_MEDIA",
+      "visual_review_note": "",
+      "risk_score": 90,
+      "idcan_url": "https://visor.grafcan.es/?svc=svcVialOrto&srid=EPSG:4326&lat=28.033358&lng=-16.558365&zoom=19&mklat=28.033358&mklng=-16.558365",
+      "ge3d_url": "https://earth.google.com/web/@28.033358,-16.558365,150a,260d,35y,0h,45t,0r",
+      "catastro_url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=38017A00200083",
+      "photo_names": [],
+      "ovc_cluster_detail": {
+        "38017A00200083": {
+          "http_status": 200,
+          "address": "CR ABRIGOS MEDANO (TAPADO)  Polígono 2 Parcela 83 TAPAO. 38618 GRANADILLA DE ABONA (ABRIGOS LOS) (S.C. TENERIFE)",
+          "use": "Agrario",
+          "built_total_m2": "510",
+          "construction_year": "2000",
+          "parcel_area_m2": "40000",
+          "parcel_type": "Parcela construida sin división horizontal",
+          "lcons": [
+            {
+              "lcd": "OCIO HOSTEL.",
+              "floor": "00",
+              "door": "02",
+              "area_m2": "116",
+              "typology": "HOSTELERIA-RESTAURACION"
+            },
+            {
+              "lcd": "SOPORT. 50%",
+              "floor": "00",
+              "door": "03",
+              "area_m2": "27",
+              "typology": "ANEJOS DE VIVIENDA Y LOCALES EN ESTRUCTURA"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "04",
+              "area_m2": "233",
+              "typology": "INDUSTRIA NO FABRIL"
+            },
+            {
+              "lcd": "ALMACEN",
+              "floor": "00",
+              "door": "05",
+              "area_m2": "134",
+              "typology": "INDUSTRIA NO FABRIL"
+            }
+          ],
+          "lspr": [
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "18979"
+            },
+            {
+              "code": "E-",
+              "desc": "ERIAL A PASTOS",
+              "area_m2": "20212"
+            }
+          ]
+        }
+      },
+      "case_id": "T-6-01",
+      "sv_status": "ZERO_RESULTS",
+      "sv_date": "",
+      "sv_dist_m": null,
+      "sv_heading": null,
+      "sv_jpg": "",
+      "place_photos": [],
+      "rank": 1
+    }
+  ]
+}

@@ -130,17 +130,19 @@ def write_report(
         "",
         f"## ENP `2_agriculture` Buildings with Nearby Pool/Water ({len(enp_hits)})",
         "",
-        "| Reference | Municipality | ENP | Zone | Bld m2 | Max Pool m2 | Class | Dist m | Jump |",
-        "| :--- | :--- | :--- | :--- | ---: | ---: | :--- | ---: | :--- |",
+        "| Reference | Municipality | ENP | Zone | Built | Bld m2 | Max Pool m2 | Class | Dist m | Jump |",
+        "| :--- | :--- | :--- | :--- | ---: | ---: | ---: | :--- | ---: | :--- |",
     ])
     if len(enp_hits) == 0:
-        lines.append("| - | None | - | - | - | - | - | - | - |")
+        lines.append("| - | None | - | - | - | - | - | - | - | - |")
     else:
         for _, r in enp_hits.sort_values(["max_pool_m2"], ascending=False).iterrows():
             j = format_jump(r["gmaps_url"], r["ge3d_url"], r["idecan_url"], r["catastro_url"])
+            yr_raw = r.get("construction_year")
+            yr_txt = str(int(yr_raw)) if (yr_raw is not None and str(yr_raw) not in ("", "nan", "None", "<NA>")) else "-"
             lines.append(
                 f"| `{r['reference']}` | {r['municipio']} | {r['enp_name']} | `{r['ETIQUETA']}` | "
-                f"{r['area_m2']:.1f} | **{r['max_pool_m2']:.1f}** | `{r['pool_size_class']}` | "
+                f"{yr_txt} | {r['area_m2']:.1f} | **{r['max_pool_m2']:.1f}** | `{r['pool_size_class']}` | "
                 f"{r['min_pool_dist_m']:.1f} | {j} |"
             )
 
@@ -148,11 +150,11 @@ def write_report(
         "",
         f"## Top 30 Coastal `2_agriculture` Buildings with `swimming_pool` (10-150 m2) (total={len(swim_hits)})",
         "",
-        "| Reference | Municipality | ENP | Zone | Bld m2 | Max Pool m2 | Pools | Dist m | Jump |",
-        "| :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |",
+        "| Reference | Municipality | ENP | Zone | Built | Bld m2 | Max Pool m2 | Pools | Dist m | Jump |",
+        "| :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- |",
     ])
     if len(swim_hits) == 0:
-        lines.append("| - | None | - | - | - | - | - | - | - |")
+        lines.append("| - | None | - | - | - | - | - | - | - | - |")
     else:
         top30 = swim_hits.sort_values(
             by=["enp_name", "max_pool_m2"],
@@ -162,9 +164,11 @@ def write_report(
         for _, r in top30.iterrows():
             enp_txt = r["enp_name"] if r["enp_name"] else "-"
             j = format_jump(r["gmaps_url"], r["ge3d_url"], r["idecan_url"], r["catastro_url"])
+            yr_raw = r.get("construction_year")
+            yr_txt = str(int(yr_raw)) if (yr_raw is not None and str(yr_raw) not in ("", "nan", "None", "<NA>")) else "-"
             lines.append(
                 f"| `{r['reference']}` | {r['municipio']} | {enp_txt} | `{r['ETIQUETA']}` | "
-                f"{r['area_m2']:.1f} | **{r['max_pool_m2']:.1f}** | {int(r['pool_count_25m'])} | "
+                f"{yr_txt} | {r['area_m2']:.1f} | **{r['max_pool_m2']:.1f}** | {int(r['pool_count_25m'])} | "
                 f"{r['min_pool_dist_m']:.1f} | {j} |"
             )
 

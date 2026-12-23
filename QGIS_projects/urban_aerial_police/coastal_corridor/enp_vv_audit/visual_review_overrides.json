@@ -1,0 +1,114 @@
+{
+  "tenplata": {
+    "flag_unfinished_no_cee": "CONFIRMED_UNFINISHED",
+    "visual_review_note": "Visual match between Google Maps listing photos (place_0, place_3, place_5) and June 2026 Street View confirms the advertised holiday house is 38001A01100082 (built 2002, post-Ley 12/1994, 2_agriculture / VIVIENDA 108 m2), 75.8 m SW of the Google Maps pin (38001A01100096, 1989). Photos show rustic stonework, an unmapped corrugated-metal roofed outbuilding/porch inside Parcel 82, exposed unplastered perimeter masonry, and active livestock pens next door—warranting CEE (RD 390/2021) and habitability verification."
+  },
+  "38006A00200020": {
+    "flag_unfinished_no_cee": "CONFIRMED_UNFINISHED",
+    "visual_review_note": "May 2026 Street View confirms raw unplastered concrete blocks, weathered exterior metal staircase (light metal handrail present), peeling yellow plaster, and rubble/debris out front on an improvised 675 m2 compound (1995, Agrario/Residencial, SRPA-1) right at the foot of Montana de Guaza. Active Booking.com listing (Casa Martin) with zero official VV registration."
+  },
+  "002400200CS31C": {
+    "flag_unfinished_no_cee": "APPEARS_FINISHED",
+    "visual_review_note": "Google Maps photos confirm renovated boutique volcanic cave-house rooms and cactus/palm gardens (Jardines de Ifonche, 1900, 174 m2, SRPN, 8.7 m from Barranco del Infierno). No VV registration found; verify whether licensed as Casa Rural / Hotel Rural."
+  },
+  "38001A00400124": {
+    "flag_unfinished_no_cee": "NOT_CLEAR_FROM_SV",
+    "visual_review_note": "Unregistered Vrbo/Bluepillow pin dropped on access road fork 55 m south of Hacienda 38001A00400128 (636 m2 VIVIENDA + 126 m2 pool in 2_agriculture, Barranco del Infierno SRPN); independently corroborates forward-pipeline Case #1."
+  },
+  "38017A00200083": {
+    "flag_unfinished_no_cee": "NOT_CLEAR_FROM_SV",
+    "visual_review_note": "12.5 cm orthophoto confirms pin lands inside Camping Montana Roja (bungalow rows + pool, OCIO HOSTEL. 116 m2, built 2000, inside Montana Roja SRPN). Verify whether Despegar listing refers to camping bungalows or nearby La Tejita urban apartments."
+  },
+  "002000400CS21E": {
+    "flag_unfinished_no_cee": "NOT_CLEAR_FROM_SV",
+    "visual_review_note": "Street View (2024-09, 84.6 m away across banana plantation and water tank) does not show close-up facade details. Catastro OVC confirms 2-unit horizontal-division residential building (1981, Diseminado Ricasa 14) strictly inside Barranco de Erques (SRPN)."
+  },
+  "38001A01100444": {
+    "flag_unfinished_no_cee": "APPEARS_FINISHED",
+    "visual_review_note": "June 2026 Street View shows finished stone retaining wall and plastered two-story tiled-roof residence (1999, Residencial, SRPT-1), 42.6 m outside ENP boundary."
+  },
+  "38001A01100470": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "June 2026 Street View confirms empty banana-farm access road with flatbed trailer next to TF-47 bridge (0 m2 built); misplaced pin for Las Terrazas de Abama Suites."
+  },
+  "38019A00900721": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "High-res satellite confirms roadless volcanic basalt ravine slope in Vera Erques (0 m2 built, no structures within 150 m); misplaced OTA pin (Despegar)."
+  },
+  "38001A00400461": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "Street View confirms banana plantation greenhouses and agricultural packing sheds on Caldera del Rey crater floor (AGRARIO only, 0 m2 VIVIENDA); misplaced pin from Siam Park urban rim."
+  },
+  "38001A00400004": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "Street View confirms Calle Francia rim road overlooking banana greenhouses in Caldera del Rey; misplaced OTA pin from adjacent urban villas."
+  },
+  "38001A00400432": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "Street View confirms abandoned graffiti-covered shed and rim sidewalk overlooking Caldera del Rey banana plantations; misplaced urban OTA pin."
+  },
+  "1173802CS3017S": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "Street View confirms Calle Francia urban villa rim; pin drifted 45 m across the road onto Caldera del Rey cliff slope."
+  },
+  "38006A00200012": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "12.5 cm orthophoto and June 2026 Street View confirm untouched volcanic hillside of Montana de Guaza (0 buildings at pin); VV registry and OTA pins for Av. Amsterdam / Los Cristianos geocoded onto adjacent rural slope parcel."
+  },
+  "2948207CS3024N": {
+    "listing_status": "suspected_misplaced_pin",
+    "flag_unfinished_no_cee": "MISPLACED_PIN",
+    "risk_score": 15,
+    "visual_review_note": "April 2026 Street View confirms open volcanic scrubland along TF-655 (nearest building is sports facility 40 m away); misplaced urban villa pin."
+  },
+  "2813701CS3021S": {
+    "listing_status": "urban_boundary_overlap",
+    "flag_unfinished_no_cee": "URBAN_BOUNDARY_OVERLAP",
+    "risk_score": 10,
+    "visual_review_note": "Consolidated urban apartment block (Edificio Flamingo, CLA=SUC, Palm-Mar) clipped by coarse 1:25,000 ENP boundary."
+  },
+  "2615308CS3021N": {
+    "listing_status": "urban_boundary_overlap",
+    "flag_unfinished_no_cee": "URBAN_BOUNDARY_OVERLAP",
+    "risk_score": 10,
+    "visual_review_note": "Consolidated urban apartment block (La Arenita, CLA=SUC, Palm-Mar) clipped by coarse 1:25,000 ENP boundary."
+  },
+  "3112501CS3031S": {
+    "listing_status": "urban_boundary_overlap",
+    "flag_unfinished_no_cee": "URBAN_BOUNDARY_OVERLAP",
+    "risk_score": 10,
+    "visual_review_note": "Consolidated urban apartment complex (Jardines Acoran, CLA=SUC, Palm-Mar) clipped by coarse 1:25,000 ENP boundary."
+  },
+  "2948204CS3024N": {
+    "listing_status": "urban_boundary_overlap",
+    "flag_unfinished_no_cee": "URBAN_BOUNDARY_OVERLAP",
+    "risk_score": 10,
+    "visual_review_note": "Urban residential development (Av. San Francisco 30, CLA=SUSNO, Los Cristianos) touching Montana de Guaza boundary."
+  },
+  "9755715CS1295N": {
+    "listing_status": "urban_boundary_overlap",
+    "flag_unfinished_no_cee": "URBAN_BOUNDARY_OVERLAP",
+    "risk_score": 10,
+    "visual_review_note": "Urban apartment block (C/ Geranio 18, Los Gigantes, 13,573 m2) 7.5 m outside Parque Rural de Teno cliff boundary."
+  },
+  "3209907CS3030N": {
+    "listing_status": "urban_boundary_overlap",
+    "flag_unfinished_no_cee": "APPEARS_FINISHED",
+    "risk_score": 10,
+    "visual_review_note": "Registered urban-edge villa (C/ La Cotorra 20, Palm-Mar, 1980) 4.5 m outside Malpais de La Rasca boundary."
+  }
+}

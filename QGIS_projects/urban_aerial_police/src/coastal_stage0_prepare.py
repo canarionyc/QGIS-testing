@@ -406,6 +406,30 @@ def ensure_catastro_gpkg(
     return gpkg
 
 
+import re
+
+
+def _parse_construction_year(val) -> Optional[int]:
+    if val is None:
+        return None
+    s = str(val).strip()
+    m = re.search(r"((?:17|18|19|20)\d{2})", s)
+    if not m:
+        return None
+    yr = int(m.group(1))
+    return yr if 1700 <= yr <= 2030 else None
+
+
+def _classify_era(year: Optional[int]) -> str:
+    if year is None:
+        return "unknown"
+    if year < 1994:
+        return "pre_1994"
+    if year < 2017:
+        return "1994_2016"
+    return "post_2017"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Prepare planning + Catastro + Stage 0 audits for 12 coastal municipalities.")
     parser.add_argument("--out-dir", default=r"C:\dev\QGIS-testing\QGIS_projects\urban_aerial_police\coastal_corridor")
@@ -512,6 +536,17 @@ def main() -> int:
             use_c = next((c for c in bld.columns if "use" in c.lower()), None)
             bld["currentUse"] = bld[use_c].astype(str) if use_c else ""
         bld["area_m2"] = bld.geometry.area.round(1)
+        bld["construction_year"] = (
+            bld["beginning"].apply(_parse_construction_year)
+            if "beginning" in bld.columns
+            else None
+        )
+        bld["official_area_m2"] = (
+            pd.to_numeric(bld["value"], errors="coerce").round(1)
+            if "value" in bld.columns
+            else None
+        )
+        bld["era_band"] = bld["construction_year"].apply(_classify_era)
         bld["codmun"] = code
         bld["municipio"] = mname
 
@@ -530,12 +565,15 @@ def main() -> int:
             bld_pts["geometry"] = bld_pts.geometry.representative_point()
             j_sr = gpd.sjoin(bld_pts[["reference", "geometry"]], sr_c[["ETIQUETA", "TXTPLAN", "geometry"]], how="inner", predicate="within")
             j_sr = j_sr[~j_sr.index.duplicated(keep="first")]
-            sr_blds = bld.loc[j_sr.index, ["codmun", "municipio", "reference", "currentUse", "area_m2", "geometry"]].copy()
+            sr_blds = bld.loc[
+                j_sr.index,
+                ["codmun", "municipio", "reference", "currentUse", "area_m2", "construction_year", "official_area_m2", "era_band", "geometry"],
+            ].copy()
             sr_blds["ETIQUETA"] = j_sr["ETIQUETA"].values
             sr_blds["TXTPLAN"] = j_sr["TXTPLAN"].values
         else:
             sr_blds = gpd.GeoDataFrame(
-                columns=["codmun", "municipio", "reference", "currentUse", "area_m2", "ETIQUETA", "TXTPLAN", "geometry"],
+                columns=["codmun", "municipio", "reference", "currentUse", "area_m2", "construction_year", "official_area_m2", "era_band", "ETIQUETA", "TXTPLAN", "geometry"],
                 crs="EPSG:4083",
             )
 

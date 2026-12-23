@@ -27,6 +27,7 @@ from qgis.core import (
     QgsExpressionContext,
     QgsExpressionContextUtils,
     QgsFillSymbol,
+    QgsMarkerSymbol,
     QgsPalLayerSettings,
     QgsProject,
     QgsRasterLayer,
@@ -48,6 +49,9 @@ STAGE0_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_Stage0_Audit.gpkg"
 STAGE2_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_Stage2_Candidates.gpkg")
 STAGE3_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_Stage3_VLM.gpkg")
 AGRIPOOL_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_Coast_AgriPool_Audit.gpkg")
+VV_GPKG = os.path.join(CORRIDOR_DIR, "Canarias_VV_Tenerife.gpkg")
+NOVV_GPKG = os.path.join(CORRIDOR_DIR, "Canarias_Alojamientos_NoVV_Tenerife.gpkg")
+ENP_VV_AUDIT_GPKG = os.path.join(CORRIDOR_DIR, "SouthTenerife_ENP_Vacation_Audit.gpkg")
 ENP_SHP = r"H:\My Drive\Programming & GIS\GIS & Mapping\data\eennpp\eennpp.shp"
 MASTER_VRT = r"H:\My Drive\Programming & GIS\GIS & Mapping\data\ortho_cache\grafcan_cascading_cache.vrt"
 
@@ -197,6 +201,7 @@ def build_stage3_enp_layer() -> QgsVectorLayer | None:
         '<div style="font-size:10px;color:#475569;border-top:1px solid #e2e8f0;'
         'padding-top:4px;margin-bottom:5px;">'
         "RC: [% coalesce(\"parcel_rc\", '-') %] &nbsp;|&nbsp; "
+        "Parent built: [% coalesce(\"parent_construction_year\", '-') %] ([% coalesce(\"parent_era_band\", '-') %])<br/>"
         "Pool 25m: [% CASE WHEN \"near_pool_25m_m2\" >= 2.5 THEN round(\"near_pool_25m_m2\", 1) || ' m2' ELSE 'no' END %] &nbsp;|&nbsp; "
         'Green roof: [% round(coalesce("green_roof_pct", 0), 0) %]% &nbsp;|&nbsp; '
         '[% "vlm_model" %]</div>'
@@ -381,7 +386,8 @@ def main() -> int:
                     '<div style="padding:6px 8px;line-height:1.4;">'
                     '[% "municipio" %] | Zone: [% coalesce("ETIQUETA", \'SR\') %]<br/>'
                     'ENP: [% coalesce(nullif("enp_name", \'\'), \'-\') %]<br/>'
-                    'Bld: [% round("area_m2", 1) %] m2 | Max pool: <b>[% round("max_pool_m2", 1) %] m2</b><br/>'
+                    'Bld: [% round("area_m2", 1) %] m2 | Built: [% coalesce("construction_year", \'-\') %] ([% coalesce("era_band", \'-\') %])<br/>'
+                    'Max pool: <b>[% round("max_pool_m2", 1) %] m2</b> | '
                     'Pools in 25m: [% "pool_count_25m" %] | Nearest: [% round("min_pool_dist_m", 1) %] m'
                     "</div></div>",
                 )
@@ -535,6 +541,194 @@ def main() -> int:
         n_cal_full.setItemVisibilityChecked(False)
         print(f"Added GRAFCAN_Callejero_Full (valid={cal_full.isValid()})")
 
+        # 0. Reversed Workflow - ENP Vacation-Home Audit (VV / Places -> CLA + Catastro)
+        enp_vv_audit_layer = None
+        if os.path.exists(ENP_VV_AUDIT_GPKG):
+            enp_vv_audit_layer = QgsVectorLayer(
+                f"{ENP_VV_AUDIT_GPKG}|layername=enp_vacation_audit",
+                "ENP_Vacation_Audit_Reversed",
+                "ogr",
+            )
+            enp_vv_circles = QgsVectorLayer(
+                f"{ENP_VV_AUDIT_GPKG}|layername=search_circles",
+                "ENP_Vacation_Audit_SearchCircles",
+                "ogr",
+            )
+            if enp_vv_audit_layer.isValid():
+                g_rev = root.addGroup("Reversed Workflow - ENP Vacation Audit")
+                rev_cats = [
+                    (
+                        "shadow_unregistered",
+                        QgsMarkerSymbol.createSimple(
+                            {"name": "star", "color": "#dc2626", "outline_color": "#ffffff", "outline_width": "0.5", "size": "5.2"}
+                        ),
+                        "Shadow Unregistered (Google Maps only)",
+                    ),
+                    (
+                        "registered_and_listed",
+                        QgsMarkerSymbol.createSimple(
+                            {"name": "diamond", "color": "#f59e0b", "outline_color": "#1e293b", "outline_width": "0.5", "size": "4.6"}
+                        ),
+                        "Registered VV & Listed Online",
+                    ),
+                    (
+                        "registered_only",
+                        QgsMarkerSymbol.createSimple(
+                            {"name": "circle", "color": "#2563eb", "outline_color": "#ffffff", "outline_width": "0.4", "size": "3.6"}
+                        ),
+                        "Registered VV Only",
+                    ),
+                    (
+                        "suspected_misplaced_pin",
+                        QgsMarkerSymbol.createSimple(
+                            {"name": "cross2", "color": "#64748b", "outline_color": "#ffffff", "outline_width": "0.3", "size": "3.0"}
+                        ),
+                        "Misplaced Pin (visually discarded)",
+                    ),
+                    (
+                        "urban_boundary_overlap",
+                        QgsMarkerSymbol.createSimple(
+                            {"name": "square", "color": "#94a3b8", "outline_color": "#ffffff", "outline_width": "0.25", "size": "2.4"}
+                        ),
+                        "Urban Edge Overlap (SUC/SUSNO)",
+                    ),
+                ]
+                enp_vv_audit_layer.setRenderer(
+                    QgsCategorizedSymbolRenderer(
+                        "listing_status",
+                        [QgsRendererCategory(val, sym, lbl) for val, sym, lbl in rev_cats],
+                    )
+                )
+                apply_simple_labeling(enp_vv_audit_layer, "display_name", "#7c2d12", 8.5, min_scale_denom=80000.0)
+                rev_tip = (
+                    '<div style="width:340px;font-family:Segoe UI,Arial,sans-serif;font-size:12px;'
+                    'color:#0f172a;background:#ffffff;border:1px solid #cbd5e1;">'
+                    '<div style="background:#9a3412;color:#ffffff;padding:5px 8px;">'
+                    '<b>#[% "rank" %] [% "display_name" %]</b> (Risk [% "risk_score" %])</div>'
+                    '<div style="padding:6px 8px;line-height:1.4;">'
+                    'Status: <b>[% "listing_status" %]</b> | CEE: <b>[% "flag_unfinished_no_cee" %]</b><br/>'
+                    'ENP: [% "enp_name" %] (dist [% "dist_enp_m" %] m) | CLA: <b>[% "cla_zone" %]</b><br/>'
+                    'REFCAT: <b>[% "bld_refcat" %]</b> ([% coalesce("bld_current_use", \'-\') %], [% coalesce("bld_year", \'-\') %])<br/>'
+                    'OVC: [% coalesce("ovc_use", \'-\') %] | [% coalesce("ovc_built_m2", \'-\') %] m2<br/>'
+                    'VV: [% coalesce(nullif("vv_id", \'\'), \'NONE\') %] ([% coalesce("vv_plazas", \'-\') %] plazas) | '
+                    'Official CEE: <b>[% CASE WHEN "has_official_cee" THEN "cee_rating" || \' (#\' || "cee_reg_num" || \')\' ELSE \'NO (0)\' END %]</b>'
+                    "</div></div>"
+                )
+                enable_map_tip(enp_vv_audit_layer, rev_tip)
+                add_google_earth_3d_action(enp_vv_audit_layer)
+                add_vector_to_group(project, g_rev, enp_vv_audit_layer, visible=True, show_count=True)
+                print(f"Added ENP_Vacation_Audit_Reversed ({enp_vv_audit_layer.featureCount()} features)")
+
+                if enp_vv_circles.isValid():
+                    enp_vv_circles.renderer().setSymbol(
+                        make_fill_symbol("245,158,11,18", "#d97706", 0.45, outline_style="dot")
+                    )
+                    add_vector_to_group(project, g_rev, enp_vv_circles, visible=False, show_count=True)
+                    print(f"Added ENP_Vacation_Audit_SearchCircles ({enp_vv_circles.featureCount()} features)")
+
+        # 3b. Context - Viviendas Vacacionales (Gobierno de Canarias)
+        if os.path.exists(VV_GPKG):
+            vv_enp = QgsVectorLayer(f"{VV_GPKG}|layername=vv_tenerife_enp", "VV_Inside_Tenerife_ENP", "ogr")
+            vv_sr = QgsVectorLayer(f"{VV_GPKG}|layername=vv_coastal_sr", "VV_Inside_Coastal_SR", "ogr")
+            vv_all = QgsVectorLayer(f"{VV_GPKG}|layername=vv_tenerife_all", "VV_Tenerife_All_30k", "ogr")
+            if vv_enp.isValid() and vv_sr.isValid() and vv_all.isValid():
+                g_vv = root.addGroup("Context - Viviendas Vacacionales (Gobierno de Canarias)")
+                vv_tip = (
+                    '<div style="width:290px;font-family:Segoe UI,Arial,sans-serif;font-size:12px;'
+                    'color:#0f172a;background:#ffffff;border:1px solid #cbd5e1;">'
+                    '<div style="background:#7c3aed;color:#ffffff;padding:5px 8px;">'
+                    '<b>[% coalesce(nullif("nombre", \'\'), "id") %]</b></div>'
+                    '<div style="padding:6px 8px;line-height:1.4;">'
+                    'ID: [% "id" %] | Plazas: <b>[% "plazas" %]</b><br/>'
+                    '[% "municipio" %] | [% "direccion" %]<br/>'
+                    'ENP: [% coalesce(nullif("enp_name", \'\'), \'-\') %]<br/>'
+                    'Zona SR: [% coalesce(nullif("sr_zone", \'\'), \'-\') %]'
+                    "</div></div>"
+                )
+                vv_enp.renderer().setSymbol(
+                    QgsMarkerSymbol.createSimple(
+                        {"name": "diamond", "color": "#7c3aed", "outline_color": "#ffffff", "outline_width": "0.4", "size": "3.4"}
+                    )
+                )
+                enable_map_tip(vv_enp, vv_tip)
+                add_google_earth_3d_action(vv_enp)
+                add_vector_to_group(project, g_vv, vv_enp, visible=True, show_count=True)
+                print(f"Added VV_Inside_Tenerife_ENP ({vv_enp.featureCount()} features)")
+
+                vv_sr.renderer().setSymbol(
+                    QgsMarkerSymbol.createSimple(
+                        {"name": "circle", "color": "#db2777", "outline_color": "#ffffff", "outline_width": "0.3", "size": "2.4"}
+                    )
+                )
+                enable_map_tip(vv_sr, vv_tip)
+                add_google_earth_3d_action(vv_sr)
+                add_vector_to_group(project, g_vv, vv_sr, visible=True, show_count=True)
+                print(f"Added VV_Inside_Coastal_SR ({vv_sr.featureCount()} features)")
+
+                vv_all.renderer().setSymbol(
+                    QgsMarkerSymbol.createSimple(
+                        {"name": "circle", "color": "13,148,136,160", "outline_color": "#0f766e", "outline_width": "0.15", "size": "1.6"}
+                    )
+                )
+                enable_map_tip(vv_all, vv_tip)
+                add_vector_to_group(project, g_vv, vv_all, visible=False, show_count=True)
+                print(f"Added VV_Tenerife_All_30k ({vv_all.featureCount()} features)")
+
+                if os.path.exists(NOVV_GPKG):
+                    novv_sr = QgsVectorLayer(f"{NOVV_GPKG}|layername=alojamientos_novv_sr", "Alojamientos_NoVV_Suelo_Rustico_SRXX", "ogr")
+                    novv_all = QgsVectorLayer(f"{NOVV_GPKG}|layername=alojamientos_novv_all", "Alojamientos_NoVV_Tenerife_All", "ogr")
+                    novv_tip = (
+                        '<div style="width:310px;font-family:Segoe UI,Arial,sans-serif;font-size:12px;'
+                        'color:#0f172a;background:#ffffff;border:1px solid #cbd5e1;">'
+                        '<div style="background:#0f766e;color:#ffffff;padding:5px 8px;">'
+                        '<b>[% "nombre" %]</b> ([% "tipologia" %])</div>'
+                        '<div style="padding:6px 8px;line-height:1.4;">'
+                        'ID: [% "est_id" %] | Plazas: <b>[% "plazas" %]</b><br/>'
+                        '[% "municipio" %] | [% "direccion" %]<br/>'
+                        'CLA: <b>[% coalesce(nullif("cla_zone", \'\'), \'-\') %]</b> ([% "sr_bucket" %])<br/>'
+                        'ENP: [% coalesce(nullif("enp_name", \'\'), \'-\') %] | CEE: <b>[% CASE WHEN "has_official_cee" THEN "cee_rating" ELSE \'NO\' END %]</b>'
+                        "</div></div>"
+                    )
+                    if novv_sr.isValid():
+                        sr_cats = [
+                            ("SRPN", "#dc2626", "SRPN (Proteccion Natural)"),
+                            ("SRPA", "#d97706", "SRPA (Proteccion Agraria)"),
+                            ("SRPP", "#9333ea", "SRPP (Proteccion Paisajistica)"),
+                            ("SRPT", "#ea580c", "SRPT (Proteccion Territorial)"),
+                            ("SRAR", "#0d9488", "SRAR (Asentamiento Rural)"),
+                            ("SRPC", "#0284c7", "SRPC (Proteccion Costera)"),
+                            ("SRPI", "#475569", "SRPI (Infraestructuras)"),
+                        ]
+                        novv_sr.setRenderer(
+                            QgsCategorizedSymbolRenderer(
+                                "sr_bucket",
+                                [
+                                    QgsRendererCategory(
+                                        k,
+                                        QgsMarkerSymbol.createSimple(
+                                            {"name": "triangle", "color": col, "outline_color": "#ffffff", "outline_width": "0.4", "size": "4.0"}
+                                        ),
+                                        lbl,
+                                    )
+                                    for k, col, lbl in sr_cats
+                                ],
+                            )
+                        )
+                        enable_map_tip(novv_sr, novv_tip)
+                        add_google_earth_3d_action(novv_sr)
+                        add_vector_to_group(project, g_vv, novv_sr, visible=True, show_count=True)
+                        print(f"Added Alojamientos_NoVV_Suelo_Rustico_SRXX ({novv_sr.featureCount()} features)")
+                    if novv_all.isValid():
+                        novv_all.renderer().setSymbol(
+                            QgsMarkerSymbol.createSimple(
+                                {"name": "triangle", "color": "37,99,235,170", "outline_color": "#ffffff", "outline_width": "0.25", "size": "2.4"}
+                            )
+                        )
+                        enable_map_tip(novv_all, novv_tip)
+                        add_google_earth_3d_action(novv_all)
+                        add_vector_to_group(project, g_vv, novv_all, visible=False, show_count=True)
+                        print(f"Added Alojamientos_NoVV_Tenerife_All ({novv_all.featureCount()} features)")
+
         # 4. Stage 0 - Catastro & Protected Areas
         g_s0 = root.addGroup("Stage 0 - Catastro & Protected Areas")
 
@@ -640,6 +834,7 @@ def main() -> int:
             '<b>[% "reference" %]</b><br/>'
             '[% "municipio" %] | [% coalesce("currentUse", \'-\') %]<br/>'
             'Area: [% round("area_m2", 1) %] m2 | Zone: [% coalesce("ETIQUETA", \'SR\') %]<br/>'
+            'Built: [% coalesce("construction_year", \'-\') %] ([% coalesce("era_band", \'-\') %])<br/>'
             'ENP: [% coalesce(nullif("enp_name", \'\'), \'-\') %]</div>',
         )
         add_google_earth_3d_action(s0_blds)
@@ -727,6 +922,22 @@ def main() -> int:
                 bm.setName(f"{feat['reference']} | {enp_name} | pool {float(feat['max_pool_m2'] or 0):.0f} m2")
                 ext_bm = QgsRectangle(feat.geometry().boundingBox())
                 ext_bm.grow(85.0)
+                bm.setExtent(QgsReferencedRectangle(ext_bm, crs_4083))
+                bm_mgr.addBookmark(bm)
+                bm_count += 1
+
+        if enp_vv_audit_layer is not None:
+            for feat in enp_vv_audit_layer.getFeatures():
+                status = str(feat["listing_status"] or "")
+                if status in ("suspected_misplaced_pin", "urban_boundary_overlap"):
+                    continue
+                bm = QgsBookmark()
+                bm.setGroup("ENP - Reversed Vacation Audit")
+                bm.setName(
+                    f"#{int(feat['rank'])} {str(feat['display_name'])[:26]} | {feat['enp_name']} (Risk {int(feat['risk_score'])})"
+                )
+                ext_bm = QgsRectangle(feat.geometry().boundingBox())
+                ext_bm.grow(110.0)
                 bm.setExtent(QgsReferencedRectangle(ext_bm, crs_4083))
                 bm_mgr.addBookmark(bm)
                 bm_count += 1
