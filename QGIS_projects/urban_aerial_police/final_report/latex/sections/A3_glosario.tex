@@ -1,0 +1,112 @@
+% Auto-generated from annexes/A3_glosario.md via Pandoc
+\section{Anexo III --- Glosario de Siglas y Términos
+Técnicos}\label{anexo-iii-glosario-de-siglas-y-tuxe9rminos-tuxe9cnicos}
+
+\begingroup\scriptsize\renewcommand{\arraystretch}{1.04}
+
+Glosario alfabético en lenguaje claro de las siglas, formatos, organismos, categorías
+urbanísticas y tecnologías utilizados a lo largo del informe.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sigla / Término
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Significado y explicación breve
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{API} & \emph{Application Programming Interface}. Canal técnico estandarizado que
+permite a un programa consultar datos oficiales o mapas automáticamente (p.~ej., Catastro OVC o
+Google Maps Places). \\
+\textbf{CEE} & \textbf{Certificado de Eficiencia Energética}. Documento técnico oficial
+obligatorio (\emph{RD 390/2021}) que califica de la \texttt{A} (más eficiente) a la \texttt{G}
+(menos eficiente) el consumo energético de una vivienda en venta o alquiler turístico. \\
+\textbf{CKAN} & Plataforma de software libre empleada por el portal \texttt{datos.canarias.es}
+y SITCAN para publicar y consultar catálogos de datos abiertos. \\
+\textbf{CLA} & Capa cartográfica de \textbf{Clasificación del Suelo} del planeamiento
+urbanístico municipal en el formato oficial SIPU de Canarias (distingue Suelo Urbano,
+Urbanizable y categorías de Suelo Rústico \texttt{SR*}). \\
+\textbf{CRS / EPSG:4083} & \emph{Coordinate Reference System}. Sistema de referencia geográfico
+oficial de Canarias (\texttt{REGCAN95\ /\ UTM\ zona\ 28N}, código \texttt{EPSG:4083}) en el que
+todas las mediciones se expresan en metros reales. \\
+\textbf{CSV} & \emph{Comma-Separated Values}. Archivo de texto plano con tablas de datos (filas
+y columnas separadas por comas o punto y coma), compatible con Excel, Python y bases de
+datos. \\
+\textbf{DEM / MDT} & \emph{Digital Elevation Model} (Modelo Digital del Terreno). Malla de
+altitudes del relieve utilizada para generar las vistas topográficas tridimensionales a escala
+real 1:1. \\
+\textbf{DINOv2} & Modelo de visión artificial auto-supervisado (Meta AI) usado en Fase 2 para
+reconocer patrones visuales de cubiertas edificadas sobre ortofotos aéreas. \\
+\textbf{EENNPP / ENP} & \textbf{Espacios Naturales Protegidos} de Canarias (Parques Nacionales,
+Naturales y Rurales, Reservas Naturales Integrales y Especiales, Monumentos Naturales, Paisajes
+Protegidos y Sitios de Interés Científico). \\
+\textbf{GEE} & \textbf{Google Earth Engine}. Plataforma en la nube para análisis satelital
+masivo empleada en el Capítulo 1 para procesar la serie de radiancia nocturna NOAA VIIRS
+(2015--2025) en Tenerife. \\
+\textbf{GML} & \emph{Geography Markup Language}. Formato XML estándar europeo usado por el
+Catastro INSPIRE para distribuir geometrías de parcelas y edificios. \\
+\textbf{GPKG} & \textbf{GeoPackage}. Formato moderno de archivo geoespacial basado en SQLite
+capaz de almacenar múltiples capas vectoriales (puntos, polígonos y atributos) en un único
+fichero para QGIS. \\
+\textbf{GRAFCAN} & \textbf{Cartográfica de Canarias, S.A.} Empresa pública del Gobierno de
+Canarias responsable de la ortofoto oficial (\texttt{12,5\ cm/píxel}), el visor IDECanarias y
+el callejero. \\
+\textbf{HSV} & \emph{Hue, Saturation, Value} (Tono, Saturación, Brillo). Espacio de color usado
+en Fase 0b para detectar con precisión láminas de agua azul de piscinas sobre fotografía
+aérea. \\
+\textbf{INSPIRE} & Directiva europea (\emph{2007/2/CE}) que armoniza la cartografía pública en
+Europa; el Catastro español publica sus huellas de edificios y parcelas bajo este estándar. \\
+\textbf{JSON} & \emph{JavaScript Object Notation}. Formato estructurado de texto ligero usado
+para almacenar respuestas de APIs, cachés locales y metadatos del proyecto. \\
+\textbf{\texttt{lcons} / \texttt{lrcdnp}} & Bloques internos de la consulta catastral
+(\texttt{Consulta\_DNPRC}): \texttt{lcons} desglosa cada unidad constructiva de una finca
+(\texttt{VIVIENDA}, \texttt{ALMACÉN}, \texttt{DEPORTIVO}), y \texttt{lrcdnp} lista las
+subunidades en edificios con división horizontal. \\
+\textbf{OTA} & \emph{Online Travel Agency} (agencia de viajes o portal de reservas online, como
+Booking.com, Airbnb, Vrbo, Despegar o agregadores como Bluepillow). \\
+\textbf{OVC} & \textbf{Oficina Virtual del Catastro} (Sede Electrónica del Catastro). Servicio
+oficial del Ministerio de Hacienda que devuelve el uso fiscal, año de construcción, dirección y
+desglose \texttt{lcons} de cualquier referencia catastral. \\
+\textbf{PGO} & \textbf{Plan General de Ordenación}. Instrumento principal de planeamiento
+urbanístico municipal que define qué se puede construir en cada parcela. \\
+\textbf{PostGIS} & Extensión espacial de la base de datos \textbf{PostgreSQL} que permite
+ejecutar cruces geométricos (\texttt{ST\_Within}, \texttt{ST\_DWithin}, distancias y áreas)
+sobre decenas de miles de registros en segundos. \\
+\textbf{QGIS} & Sistema de Información Geográfica (SIG) de código abierto empleado para
+visualizar capas, consultar fichas interactivas y coordinar la revisión territorial. \\
+\textbf{RCEE} & \textbf{Registro de Certificados de Eficiencia Energética de Edificios de
+Canarias}, mantenido por la Dirección General de Energía y publicado como dato abierto
+(\texttt{rcee.csv}). \\
+\textbf{REFCAT} & \textbf{Referencia Catastral}. Código alfanumérico oficial único que
+identifica cada parcela (14 caracteres) o unidad inmobiliaria (20 caracteres) en España. \\
+\textbf{SAM 2.1} & \emph{Segment Anything Model 2.1} (Meta AI). Modelo de segmentación de
+imágenes que traza contornos precisos de cubiertas no catastradas a partir de los mapas de
+probabilidad de DINOv2. \\
+\textbf{SIPU} & \textbf{Sistema de Información de Planeamiento Urbanístico de Canarias}.
+Repositorio oficial de planeamiento municipal homogeneizado distribuido a través de SITCAN. \\
+\textbf{SRAR / SRPA / SRPC / SRPI / SRPN / SRPP / SRPT} & Subcategorías de \textbf{Suelo
+Rústico (\texttt{SR*})} en Canarias: \textbf{SRAR} (Asentamiento Rural), \textbf{SRPA}
+(Protección Agraria), \textbf{SRPC} (Protección Costera), \textbf{SRPI} (Protección de
+Infraestructuras), \textbf{SRPN} (Protección Natural), \textbf{SRPP} (Protección Paisajística)
+y \textbf{SRPT} (Protección Territorial). \\
+\textbf{SUC / SUNP / SUSNO} & Categorías de suelo no rústico: \textbf{SUC} (Suelo Urbano
+Consolidado), \textbf{SUNP} (Suelo Urbanizable No Programado) y \textbf{SUSNO} (Suelo
+Urbanizable Sectorizado No Ordenado). \\
+\textbf{VIIRS (DNB)} & \emph{Visible Infrared Imaging Radiometer Suite --- Day/Night Band}
+(NOAA). Sensor satelital de radiancia nocturna (\textasciitilde{}\texttt{460\ m}) usado para
+medir la expansión urbana y turística activa evitando falsos positivos de invernaderos. \\
+\textbf{VLM} & \emph{Vision-Language Model} (modelo multimodal visión-lenguaje, como Gemini)
+capaz de examinar imágenes aéreas y razonar en texto si una detección es una vivienda, un
+almacén o un falso positivo. \\
+\textbf{VRT} & \emph{GDAL Virtual Raster}. Índice ligero que agrupa miles de teselas de
+ortofoto en un único mosaico virtual continuo sin duplicar archivos en disco. \\
+\textbf{VV} & \textbf{Vivienda Vacacional}. Vivienda particular cedida temporalmente con fines
+turísticos bajo el \emph{Decreto 113/2015} de Canarias. \\
+\end{longtable}
+
+\endgroup

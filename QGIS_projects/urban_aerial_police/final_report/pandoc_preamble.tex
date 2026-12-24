@@ -1,4 +1,5 @@
-% Pandoc + XeLaTeX publication preamble (authentic LaTeX typography & HarfBuzz kerning)
+% Modular XeLaTeX publication preamble (used directly by final_report/latex/main.tex)
+\usepackage[a4paper,top=15.5mm,bottom=16.5mm,left=15.5mm,right=15.5mm]{geometry}
 \usepackage{fontspec}
 \defaultfontfeatures{Ligatures=TeX, Scale=MatchLowercase}
 \setmainfont{Latin Modern Roman}
@@ -10,15 +11,34 @@
 \usepackage{xcolor}
 \usepackage{graphicx}
 \usepackage{float}
+\usepackage{calc}
 \usepackage{booktabs}
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{colortbl}
+\usepackage{needspace}
 \usepackage{titlesec}
 \usepackage{fancyhdr}
 \usepackage{tcolorbox}
 \tcbuselibrary{skins,breakable}
 \usepackage{hyperref}
+
+% Pandoc 3.x fragment compatibility helpers (allows compiling pandoc --to=latex fragments directly)
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\makeatletter
+\@ifundefined{c@none}{\newcounter{none}}{}
+% Native Catastro OVCListaBienes macro: splits any 14-char REFCAT into RC1 (7 chars) + RC2 (7 chars)
+% Uses \& inside \href so the macro works cleanly inside longtable cells & \textbf{} (hyperref emits literal '&' in PDF URIs)
+\def\rc@split#1#2#3#4#5#6#7#8\relax{%
+  \href{https://www1.sedecatastro.gob.es/cycbieninmueble/OVCListaBienes.aspx?RC1=#1#2#3#4#5#6#7\&RC2=#8\&RC3=\&RC4=\&esBice=\&RCBice1=\&RCBice2=\&DenoBice=\&pest=rc\&final=\&RCCompleta=#1#2#3#4#5#6#7#8\&from=OVCBusqueda\&tipoCarto=nuevo\&ZV=NO\&ZR=NO\&anyoZV=\&strFechaVR=\&tematicos=\&anyotem=\&historica=\&coordinadas=\&antecedentes=\&emergencias=\&ambiental=}{\texttt{#1#2#3#4#5#6#7#8}}%
+}
+\def\rc@splitwhite#1#2#3#4#5#6#7#8\relax{%
+  \href{https://www1.sedecatastro.gob.es/cycbieninmueble/OVCListaBienes.aspx?RC1=#1#2#3#4#5#6#7\&RC2=#8\&RC3=\&RC4=\&esBice=\&RCBice1=\&RCBice2=\&DenoBice=\&pest=rc\&final=\&RCCompleta=#1#2#3#4#5#6#7#8\&from=OVCBusqueda\&tipoCarto=nuevo\&ZV=NO\&ZR=NO\&anyoZV=\&strFechaVR=\&tematicos=\&anyotem=\&historica=\&coordinadas=\&antecedentes=\&emergencias=\&ambiental=}{\textcolor{white}{\texttt{#1#2#3#4#5#6#7#8}}}%
+}
+\newcommand{\rc}[1]{\rc@split#1\relax}
+\newcommand{\rcwhite}[1]{\rc@splitwhite#1\relax}
+\makeatother
+\providecommand{\pandocbounded}[1]{#1}
 
 % Brand palette
 \definecolor{navy}{HTML}{1B365D}
@@ -40,25 +60,35 @@
   urlcolor=linkblue,
   citecolor=tealaccent,
   pdftitle={Policía Aérea del Suelo — Informe Final},
-  pdfauthor={Trabajo de Fin de Asignatura · Tenerife}
+  pdfauthor={Tomás González Llarena}
 }
 
-% Clean typography & spacing
+% Clean typography & spacing (discourage widows & orphans)
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4.5pt}
-\renewcommand{\baselinestretch}{1.12}
+\setlength{\parskip}{4.2pt}
+\renewcommand{\baselinestretch}{1.11}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
 \color{slatebody}
 
-% Section styling
+% Section styling (keep headings attached to following paragraphs)
 \titleformat{\section}{\Large\sffamily\bfseries\color{navy}}{}{0pt}{}[\vspace{2pt}{\color{navy}\titlerule[1.2pt]}]
-\titlespacing*{\section}{0pt}{4pt}{7pt}
+\titlespacing*{\section}{0pt}{4pt}{6pt}
 \titleformat{\subsection}{\large\sffamily\bfseries\color{navy}}{}{0pt}{}[\vspace{1pt}{\color{bordergray}\titlerule[0.5pt]}]
-\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
 \titleformat{\subsubsection}{\normalsize\sffamily\bfseries\color{tealaccent}}{}{0pt}{}
-\titlespacing*{\subsubsection}{0pt}{7pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{3pt}
+
+% Prevent headings at the very bottom of a page
+\let\oldsubsection\subsection
+\renewcommand{\subsection}{\needspace{5\baselineskip}\oldsubsection}
+\let\oldsubsubsection\subsubsection
+\renewcommand{\subsubsection}{\needspace{4\baselineskip}\oldsubsubsection}
 
 % Running headers & footers (suppressed on cover and personal page)
 \pagestyle{fancy}
+\setlength{\headheight}{19pt}
 \fancyhf{}
 \fancyhead[L]{\footnotesize\sffamily\color{slatemuted}Policía Aérea del Suelo · Corredor Costero Sur y Oeste de Tenerife}
 \fancyhead[R]{\footnotesize\sffamily\color{slatemuted}\thepage}
@@ -68,11 +98,11 @@
 
 % Compact table defaults & single-level TOC so Cover + TOC fit cleanly on Page 1
 \setcounter{tocdepth}{1}
-\renewcommand{\arraystretch}{1.15}
+\renewcommand{\arraystretch}{1.14}
 \setlength{\LTpre}{4pt}
 \setlength{\LTpost}{5pt}
 
-% Keep figures right where placed & nicely scaled
+% Keep figures right where placed
 \makeatletter
 \def\fps@figure{H}
 \makeatother

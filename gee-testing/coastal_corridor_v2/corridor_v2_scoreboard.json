@@ -1,0 +1,641 @@
+[
+  {
+    "municipio": "Adeje",
+    "corridor_km2": 32.37,
+    "urban_2017_ha": 688.9,
+    "expansion_raw_ha": 23.39,
+    "expansion_clean_ha": 22.48,
+    "patch_count": 44,
+    "largest_patch_ha": 12.27,
+    "growth_pct": 3.26,
+    "top_patches": [
+      {
+        "patch_id": 1,
+        "area_m2": 122700.0,
+        "area_ha": 12.27,
+        "cx": 328564.2,
+        "cy": 3111939.4,
+        "lon": -16.74542,
+        "lat": 28.12192
+      },
+      {
+        "patch_id": 2,
+        "area_m2": 29400.0,
+        "area_ha": 2.94,
+        "cx": 330664.8,
+        "cy": 3106394.1,
+        "lon": -16.72325,
+        "lat": 28.07216
+      },
+      {
+        "patch_id": 10,
+        "area_m2": 9700.0,
+        "area_ha": 0.97,
+        "cx": 328474.2,
+        "cy": 3111104.0,
+        "lon": -16.74622,
+        "lat": 28.11437
+      },
+      {
+        "patch_id": 13,
+        "area_m2": 8700.0,
+        "area_ha": 0.87,
+        "cx": 324862.1,
+        "cy": 3113484.0,
+        "lon": -16.78333,
+        "lat": 28.13537
+      },
+      {
+        "patch_id": 16,
+        "area_m2": 7600.0,
+        "area_ha": 0.76,
+        "cx": 324827.9,
+        "cy": 3113325.4,
+        "lon": -16.78366,
+        "lat": 28.13394
+      },
+      {
+        "patch_id": 18,
+        "area_m2": 5900.0,
+        "area_ha": 0.59,
+        "cx": 328787.9,
+        "cy": 3111116.9,
+        "lon": -16.74303,
+        "lat": 28.11453
+      }
+    ]
+  },
+  {
+    "municipio": "Granadilla de Abona",
+    "corridor_km2": 38.31,
+    "urban_2017_ha": 412.6,
+    "expansion_raw_ha": 9.92,
+    "expansion_clean_ha": 9.54,
+    "patch_count": 23,
+    "largest_patch_ha": 2.15,
+    "growth_pct": 2.31,
+    "top_patches": [
+      {
+        "patch_id": 3,
+        "area_m2": 21500.0,
+        "area_ha": 2.15,
+        "cx": 352317.0,
+        "cy": 3106874.0,
+        "lon": -16.50303,
+        "lat": 28.07908
+      },
+      {
+        "patch_id": 4,
+        "area_m2": 18100.0,
+        "area_ha": 1.81,
+        "cx": 346461.9,
+        "cy": 3101750.1,
+        "lon": -16.56193,
+        "lat": 28.03217
+      },
+      {
+        "patch_id": 7,
+        "area_m2": 14400.0,
+        "area_ha": 1.44,
+        "cx": 348725.3,
+        "cy": 3105885.5,
+        "lon": -16.53944,
+        "lat": 28.06975
+      },
+      {
+        "patch_id": 19,
+        "area_m2": 5800.0,
+        "area_ha": 0.58,
+        "cx": 349093.4,
+        "cy": 3103855.2,
+        "lon": -16.53544,
+        "lat": 28.05147
+      },
+      {
+        "patch_id": 26,
+        "area_m2": 3300.0,
+        "area_ha": 0.33,
+        "cx": 352558.9,
+        "cy": 3106947.7,
+        "lon": -16.50058,
+        "lat": 28.07977
+      },
+      {
+        "patch_id": 27,
+        "area_m2": 3300.0,
+        "area_ha": 0.33,
+        "cx": 347835.6,
+        "cy": 3105126.8,
+        "lon": -16.5484,
+        "lat": 28.0628
+      }
+    ]
+  },
+  {
+    "municipio": "Arona",
+    "corridor_km2": 35.32,
+    "urban_2017_ha": 699.4,
+    "expansion_raw_ha": 4.88,
+    "expansion_clean_ha": 4.33,
+    "patch_count": 21,
+    "largest_patch_ha": 0.89,
+    "growth_pct": 0.62,
+    "top_patches": [
+      {
+        "patch_id": 12,
+        "area_m2": 8900.0,
+        "area_ha": 0.89,
+        "cx": 334963.3,
+        "cy": 3099897.6,
+        "lon": -16.67861,
+        "lat": 28.01408
+      },
+      {
+        "patch_id": 14,
+        "area_m2": 8600.0,
+        "area_ha": 0.86,
+        "cx": 333550.0,
+        "cy": 3101049.5,
+        "lon": -16.69314,
+        "lat": 28.0243
+      },
+      {
+        "patch_id": 17,
+        "area_m2": 6400.0,
+        "area_ha": 0.64,
+        "cx": 335835.8,
+        "cy": 3101573.6,
+        "lon": -16.66997,
+        "lat": 28.02931
+      },
+      {
+        "patch_id": 35,
+        "area_m2": 2600.0,
+        "area_ha": 0.26,
+        "cx": 331536.5,
+        "cy": 3104826.2,
+        "lon": -16.71415,
+        "lat": 28.05812
+      },
+      {
+        "patch_id": 38,
+        "area_m2": 2500.0,
+        "area_ha": 0.25,
+        "cx": 332492.2,
+        "cy": 3101300.2,
+        "lon": -16.70393,
+        "lat": 28.02643
+      },
+      {
+        "patch_id": 44,
+        "area_m2": 2100.0,
+        "area_ha": 0.21,
+        "cx": 331465.5,
+        "cy": 3104867.4,
+        "lon": -16.71488,
+        "lat": 28.05848
+      }
+    ]
+  },
+  {
+    "municipio": "Candelaria",
+    "corridor_km2": 19.82,
+    "urban_2017_ha": 565.6,
+    "expansion_raw_ha": 3.15,
+    "expansion_clean_ha": 3.82,
+    "patch_count": 31,
+    "largest_patch_ha": 1.24,
+    "growth_pct": 0.68,
+    "top_patches": [
+      {
+        "patch_id": 9,
+        "area_m2": 12400.0,
+        "area_ha": 1.24,
+        "cx": 364906.0,
+        "cy": 3135641.0,
+        "lon": -16.37827,
+        "lat": 28.34003
+      },
+      {
+        "patch_id": 22,
+        "area_m2": 3500.0,
+        "area_ha": 0.35,
+        "cx": 363597.0,
+        "cy": 3136861.3,
+        "lon": -16.39176,
+        "lat": 28.3509
+      },
+      {
+        "patch_id": 48,
+        "area_m2": 1800.0,
+        "area_ha": 0.18,
+        "cx": 363672.8,
+        "cy": 3138569.4,
+        "lon": -16.39119,
+        "lat": 28.36632
+      },
+      {
+        "patch_id": 52,
+        "area_m2": 1600.0,
+        "area_ha": 0.16,
+        "cx": 363907.5,
+        "cy": 3136860.0,
+        "lon": -16.38859,
+        "lat": 28.35092
+      },
+      {
+        "patch_id": 55,
+        "area_m2": 1500.0,
+        "area_ha": 0.15,
+        "cx": 365327.7,
+        "cy": 3138946.3,
+        "lon": -16.37435,
+        "lat": 28.3699
+      },
+      {
+        "patch_id": 62,
+        "area_m2": 1200.0,
+        "area_ha": 0.12,
+        "cx": 364102.5,
+        "cy": 3137992.5,
+        "lon": -16.38674,
+        "lat": 28.36116
+      }
+    ]
+  },
+  {
+    "municipio": "Guia de Isora",
+    "corridor_km2": 25.49,
+    "urban_2017_ha": 109.8,
+    "expansion_raw_ha": 3.86,
+    "expansion_clean_ha": 3.54,
+    "patch_count": 11,
+    "largest_patch_ha": 1.7,
+    "growth_pct": 3.22,
+    "top_patches": [
+      {
+        "patch_id": 5,
+        "area_m2": 17000.0,
+        "area_ha": 1.7,
+        "cx": 321306.3,
+        "cy": 3119227.5,
+        "lon": -16.8204,
+        "lat": 28.18672
+      },
+      {
+        "patch_id": 15,
+        "area_m2": 7900.0,
+        "area_ha": 0.79,
+        "cx": 324320.3,
+        "cy": 3117525.6,
+        "lon": -16.78945,
+        "lat": 28.17177
+      },
+      {
+        "patch_id": 36,
+        "area_m2": 2500.0,
+        "area_ha": 0.25,
+        "cx": 325191.0,
+        "cy": 3117662.2,
+        "lon": -16.78061,
+        "lat": 28.17312
+      },
+      {
+        "patch_id": 39,
+        "area_m2": 2400.0,
+        "area_ha": 0.24,
+        "cx": 325320.4,
+        "cy": 3117647.5,
+        "lon": -16.77929,
+        "lat": 28.173
+      },
+      {
+        "patch_id": 42,
+        "area_m2": 2200.0,
+        "area_ha": 0.22,
+        "cx": 325276.8,
+        "cy": 3117733.2,
+        "lon": -16.77974,
+        "lat": 28.17377
+      },
+      {
+        "patch_id": 91,
+        "area_m2": 800.0,
+        "area_ha": 0.08,
+        "cx": 325177.5,
+        "cy": 3117707.5,
+        "lon": -16.78075,
+        "lat": 28.17352
+      }
+    ]
+  },
+  {
+    "municipio": "Guimar",
+    "corridor_km2": 28.93,
+    "urban_2017_ha": 324.6,
+    "expansion_raw_ha": 2.52,
+    "expansion_clean_ha": 2.4,
+    "patch_count": 7,
+    "largest_patch_ha": 1.43,
+    "growth_pct": 0.74,
+    "top_patches": [
+      {
+        "patch_id": 8,
+        "area_m2": 14300.0,
+        "area_ha": 1.43,
+        "cx": 364110.6,
+        "cy": 3133618.1,
+        "lon": -16.38614,
+        "lat": 28.32169
+      },
+      {
+        "patch_id": 25,
+        "area_m2": 3400.0,
+        "area_ha": 0.34,
+        "cx": 364283.8,
+        "cy": 3132333.5,
+        "lon": -16.38422,
+        "lat": 28.31011
+      },
+      {
+        "patch_id": 43,
+        "area_m2": 2100.0,
+        "area_ha": 0.21,
+        "cx": 364547.4,
+        "cy": 3134147.9,
+        "lon": -16.38175,
+        "lat": 28.32651
+      },
+      {
+        "patch_id": 56,
+        "area_m2": 1500.0,
+        "area_ha": 0.15,
+        "cx": 364131.0,
+        "cy": 3132131.7,
+        "lon": -16.38576,
+        "lat": 28.30828
+      },
+      {
+        "patch_id": 59,
+        "area_m2": 1300.0,
+        "area_ha": 0.13,
+        "cx": 362843.5,
+        "cy": 3131465.0,
+        "lon": -16.39881,
+        "lat": 28.30213
+      },
+      {
+        "patch_id": 87,
+        "area_m2": 900.0,
+        "area_ha": 0.09,
+        "cx": 362211.7,
+        "cy": 3128960.6,
+        "lon": -16.40495,
+        "lat": 28.27946
+      }
+    ]
+  },
+  {
+    "municipio": "El Rosario",
+    "corridor_km2": 9.21,
+    "urban_2017_ha": 223.8,
+    "expansion_raw_ha": 2.02,
+    "expansion_clean_ha": 1.82,
+    "patch_count": 7,
+    "largest_patch_ha": 0.94,
+    "growth_pct": 0.81,
+    "top_patches": [
+      {
+        "patch_id": 11,
+        "area_m2": 9400.0,
+        "area_ha": 0.94,
+        "cx": 370706.6,
+        "cy": 3143453.2,
+        "lon": -16.31997,
+        "lat": 28.41111
+      },
+      {
+        "patch_id": 41,
+        "area_m2": 2300.0,
+        "area_ha": 0.23,
+        "cx": 370585.4,
+        "cy": 3143987.2,
+        "lon": -16.32127,
+        "lat": 28.41592
+      },
+      {
+        "patch_id": 45,
+        "area_m2": 2000.0,
+        "area_ha": 0.2,
+        "cx": 369352.5,
+        "cy": 3143183.5,
+        "lon": -16.33376,
+        "lat": 28.40854
+      },
+      {
+        "patch_id": 47,
+        "area_m2": 1800.0,
+        "area_ha": 0.18,
+        "cx": 369103.9,
+        "cy": 3143500.0,
+        "lon": -16.33634,
+        "lat": 28.41137
+      },
+      {
+        "patch_id": 58,
+        "area_m2": 1300.0,
+        "area_ha": 0.13,
+        "cx": 369051.2,
+        "cy": 3143461.2,
+        "lon": -16.33687,
+        "lat": 28.41102
+      },
+      {
+        "patch_id": 85,
+        "area_m2": 900.0,
+        "area_ha": 0.09,
+        "cx": 367618.3,
+        "cy": 3142482.8,
+        "lon": -16.35138,
+        "lat": 28.40204
+      }
+    ]
+  },
+  {
+    "municipio": "Arafo",
+    "corridor_km2": 3.57,
+    "urban_2017_ha": 207.4,
+    "expansion_raw_ha": 2.82,
+    "expansion_clean_ha": 1.68,
+    "patch_count": 2,
+    "largest_patch_ha": 1.57,
+    "growth_pct": 0.81,
+    "top_patches": [
+      {
+        "patch_id": 6,
+        "area_m2": 15700.0,
+        "area_ha": 1.57,
+        "cx": 364271.2,
+        "cy": 3134914.0,
+        "lon": -16.38466,
+        "lat": 28.3334
+      },
+      {
+        "patch_id": 71,
+        "area_m2": 1100.0,
+        "area_ha": 0.11,
+        "cx": 364140.5,
+        "cy": 3134485.0,
+        "lon": -16.38594,
+        "lat": 28.32951
+      }
+    ]
+  },
+  {
+    "municipio": "Arico",
+    "corridor_km2": 33.96,
+    "urban_2017_ha": 184.4,
+    "expansion_raw_ha": 1.39,
+    "expansion_clean_ha": 1.22,
+    "patch_count": 7,
+    "largest_patch_ha": 0.43,
+    "growth_pct": 0.66,
+    "top_patches": [
+      {
+        "patch_id": 21,
+        "area_m2": 4300.0,
+        "area_ha": 0.43,
+        "cx": 358045.9,
+        "cy": 3115872.4,
+        "lon": -16.44583,
+        "lat": 28.16091
+      },
+      {
+        "patch_id": 23,
+        "area_m2": 3500.0,
+        "area_ha": 0.35,
+        "cx": 357973.0,
+        "cy": 3113921.9,
+        "lon": -16.44633,
+        "lat": 28.1433
+      },
+      {
+        "patch_id": 49,
+        "area_m2": 1800.0,
+        "area_ha": 0.18,
+        "cx": 359449.4,
+        "cy": 3119902.2,
+        "lon": -16.43202,
+        "lat": 28.19742
+      },
+      {
+        "patch_id": 79,
+        "area_m2": 1000.0,
+        "area_ha": 0.1,
+        "cx": 358261.0,
+        "cy": 3113752.0,
+        "lon": -16.44338,
+        "lat": 28.14179
+      },
+      {
+        "patch_id": 108,
+        "area_m2": 600.0,
+        "area_ha": 0.06,
+        "cx": 354480.0,
+        "cy": 3111210.0,
+        "lon": -16.48156,
+        "lat": 28.11844
+      },
+      {
+        "patch_id": 109,
+        "area_m2": 600.0,
+        "area_ha": 0.06,
+        "cx": 353653.3,
+        "cy": 3110578.3,
+        "lon": -16.48989,
+        "lat": 28.11265
+      }
+    ]
+  },
+  {
+    "municipio": "Fasnia",
+    "corridor_km2": 10.99,
+    "urban_2017_ha": 22.2,
+    "expansion_raw_ha": 0.17,
+    "expansion_clean_ha": 0.16,
+    "patch_count": 2,
+    "largest_patch_ha": 0.11,
+    "growth_pct": 0.72,
+    "top_patches": [
+      {
+        "patch_id": 72,
+        "area_m2": 1100.0,
+        "area_ha": 0.11,
+        "cx": 360227.7,
+        "cy": 3119861.4,
+        "lon": -16.42409,
+        "lat": 28.19714
+      },
+      {
+        "patch_id": 122,
+        "area_m2": 500.0,
+        "area_ha": 0.05,
+        "cx": 361441.0,
+        "cy": 3123363.0,
+        "lon": -16.41214,
+        "lat": 28.22886
+      }
+    ]
+  },
+  {
+    "municipio": "San Miguel de Abona",
+    "corridor_km2": 10.67,
+    "urban_2017_ha": 249.8,
+    "expansion_raw_ha": 0.38,
+    "expansion_clean_ha": 0.13,
+    "patch_count": 2,
+    "largest_patch_ha": 0.09,
+    "growth_pct": 0.05,
+    "top_patches": [
+      {
+        "patch_id": 89,
+        "area_m2": 900.0,
+        "area_ha": 0.09,
+        "cx": 340839.4,
+        "cy": 3101591.7,
+        "lon": -16.61909,
+        "lat": 28.03008
+      },
+      {
+        "patch_id": 154,
+        "area_m2": 400.0,
+        "area_ha": 0.04,
+        "cx": 341840.0,
+        "cy": 3101860.0,
+        "lon": -16.60895,
+        "lat": 28.03262
+      }
+    ]
+  },
+  {
+    "municipio": "Santiago del Teide",
+    "corridor_km2": 14.72,
+    "urban_2017_ha": 131.6,
+    "expansion_raw_ha": 0.08,
+    "expansion_clean_ha": 0.05,
+    "patch_count": 1,
+    "largest_patch_ha": 0.05,
+    "growth_pct": 0.04,
+    "top_patches": [
+      {
+        "patch_id": 121,
+        "area_m2": 500.0,
+        "area_ha": 0.05,
+        "cx": 319973.0,
+        "cy": 3124943.0,
+        "lon": -16.83486,
+        "lat": 28.2381
+      }
+    ]
+  }
+]

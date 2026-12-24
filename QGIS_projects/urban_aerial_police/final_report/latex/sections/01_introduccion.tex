@@ -1,0 +1,118 @@
+% Auto-generated from chapters/01_introduccion_presion_territorial.md via Pandoc
+\section{Capítulo 1 --- Introducción: Presión Territorial y Ámbito del Corredor
+Costero}\label{capuxedtulo-1-introducciuxf3n-presiuxf3n-territorial-y-uxe1mbito-del-corredor-costero}
+
+\subsection{1.1 Crecimiento asimétrico en Tenerife: luces nocturnas NOAA VIIRS
+(2015--2025)}\label{crecimiento-asimuxe9trico-en-tenerife-luces-nocturnas-noaa-viirs-20152025}
+
+En una isla de relieve abrupto y superficie estrictamente finita (\texttt{2.024,6\ km²}), donde
+casi la mitad del territorio goza de alguna figura de protección ambiental, el crecimiento
+sostenido de la población residente y de la actividad turística no se absorbe únicamente
+mediante la densificación de los núcleos urbanos consolidados (\texttt{SUC}). Cuando el suelo
+urbano y urbanizable disponible se satura o se encarece, la presión residencial y alojativa
+tiende a \textbf{desbordarse hacia el Suelo Rústico (\texttt{SR*})} ---históricamente agrario o
+de protección territorial--- y hacia los bordes e interior de los \textbf{Espacios Naturales
+Protegidos (\texttt{EENNPP})}.
+
+Para cuantificar esta dinámica a escala insular sin las confusiones ópticas que generan los
+invernaderos de platanera y las cubiertas agrícolas en clasificadores satelitales
+convencionales, se analizó la serie multitemporal de \textbf{radiancia nocturna NOAA VIIRS DNB}
+en \textbf{Google Earth Engine} (\texttt{NOAA/VIIRS/DNB/MONTHLY\_V1/VCMSLCFG}, mediana anual de
+12 meses a \textasciitilde{}\texttt{460\ m}, \textbf{2015--2025}). Dado que los invernaderos
+agrícolas y las plantas fotovoltaicas permanecen apagados de noche, la luz nocturna mide de
+forma directa la \textbf{huella urbana y turística activa}, mientras que las zonas en descenso
+reflejan el apantallamiento LED promovido por la \emph{Ley del Cielo}:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Zona analizada en Tenerife (mediana anual VIIRS)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Radiancia 2015 \emph{(nW/cm²/sr)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Radiancia 2025 \emph{(nW/cm²/sr)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Variación 2015--2025
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Granadilla / San Isidro / Puerto de Granadilla} & 3.343,2 & 4.245,7 & \textbf{+27,0
+\%} \\
+\textbf{Costa Adeje / El Madroñal} & 3.732,3 & 4.112,8 & \textbf{+10,2 \%} \\
+\textbf{Arona / Las Chafiras / Los Cristianos} & 4.767,4 & 4.966,6 & \textbf{+4,2 \%} \\
+\textbf{Total Sur de Tenerife} & \textbf{15.208,6} & \textbf{17.025,5} & \textbf{+11,9 \%} \\
+\textbf{Área Metropolitana Norte (Santa Cruz--La Laguna)} & 17.613,9 & 14.309,5 & \textbf{-18,8
+\%} \\
+\textbf{Conjunto insular (Tenerife completo)} & 44.403,1 & 42.802,1 & \textbf{-3,6 \%} \\
+\end{longtable}
+
+El resultado revela un \textbf{vuelco territorial claro}: mientras el conjunto de la isla
+redujo su emisión nocturna un \texttt{-3,6\ \%} y el Área Metropolitana Norte bajó un
+\texttt{-18,8\ \%} gracias al apantallamiento lumínico y a un tejido urbano ya consolidado, el
+\textbf{Sur de Tenerife creció un \texttt{+11,9\ \%} y superó en radiancia total al Norte},
+liderado por el eje Granadilla--San Isidro (\texttt{+27,0\ \%}) y Costa Adeje
+(\texttt{+10,2\ \%}).
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=0.92\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_viirs_trend_es.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 1.1: Evolución del índice de radiancia nocturna (2015 = 100) en las principales zonas de Tenerife entre 2015 y 2025 (NOAA VIIRS DNB). Tras el bache turístico de 2020–2021, el Sur de Tenerife supera al Área Metropolitana Norte.}
+\end{minipage}
+\end{center}
+
+\newpage
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[height=20.8cm,keepaspectratio]{C:/dev/QGIS-testing/gee-testing/viirs_nightlights/south_tenerife_viirs_2015_2025_map.png}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 1.2: Huella nocturna en 2025 (arriba) y cambio neto de radiancia 2015–2025 (abajo) en el Sur de Tenerife (NOAA VIIRS DNB, ~460 m). Tonos cálidos: expansión urbana y turística activa; tonos azules: reducción lumínica por apantallamiento LED (Ley del Cielo). Los invernaderos agrícolas permanecen oscuros.}
+\end{minipage}
+\end{center}
+
+\newpage
+
+\subsection{1.2 Del fenómeno macro al problema de disciplina
+urbanística}\label{del-fenuxf3meno-macro-al-problema-de-disciplina-urbanuxedstica}
+
+El crecimiento difuso sobre el suelo rústico adopta tres formas difíciles de vigilar únicamente
+con inspecciones tradicionales sobre el terreno:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Edificaciones y ampliaciones no cartografiadas:} construcciones nuevas o alas
+  adosadas sin huella en Catastro.
+\item
+  \textbf{Viviendas encubiertas bajo uso agrario:} fincas declaradas fiscalmente como almacenes
+  o cuartos de aperos que ocultan chalets y piscinas recreativas.
+\item
+  \textbf{Explotación turística sin control en suelos protegidos:} viviendas anunciadas online
+  en \texttt{EENNPP} o su borde rústico sin registro de Vivienda Vacacional (\texttt{VV}) ni
+  Certificado de Eficiencia Energética (\texttt{CEE}).
+\end{enumerate}
+
+\subsection{1.3 Ámbito territorial del corredor
+costero}\label{uxe1mbito-territorial-del-corredor-costero}
+
+Para descender de la escala satelital a la inspección parcelaria de alta resolución
+(\texttt{12,5\ cm/píxel}), el estudio cubre \textbf{12 municipios costeros} del Sur y Oeste de
+Tenerife ---desde \textbf{El Rosario (Radazul)} hasta \textbf{Santiago del Teide (Acantilado de
+Los Gigantes)}--- en una franja de \texttt{2,5\ km} hacia el interior (\texttt{263,4\ km²}
+totales, de los cuales \texttt{208,3\ km²} son Suelo Rústico \texttt{SR*}), junto con el
+\textbf{100 \% de los 18 Espacios Naturales Protegidos} del corredor. Todo el material
+cartográfico y los dosieres individuales se publican en
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura}{structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo\_Fin\_Asignatura}.
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=0.95\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_corridor_overview_map.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 1.3: Ámbito territorial del estudio en Tenerife (EPSG:4083): franja costera de 2,5 km en los 12 municipios analizados, los 18 Espacios Naturales Protegidos auditados, el piloto diagnóstico de El Fraile (Arona) y la localización de los 10 casos verificados (8 con alertas y sin CEE; 2 conformes con CEE vigente).}
+\end{minipage}
+\end{center}

@@ -1,0 +1,130 @@
+% Auto-generated from annexes/A2_logica_indice_riesgo.md via Pandoc
+\section{\texorpdfstring{Anexo II --- Lógica del Índice de Riesgo Territorial
+(\texttt{0–100})}{Anexo II --- Lógica del Índice de Riesgo Territorial (0--100)}}\label{anexo-ii-luxf3gica-del-uxedndice-de-riesgo-territorial-0100}
+
+El índice de riesgo (\texttt{risk\_score}, escala entera \texttt{0–100}) implementado en
+\texttt{src/enp\_reverse\_vacation\_audit.py} permite ordenar los expedientes por prioridad
+inspectora de forma \textbf{determinista, auditable y reproducible}, sin cajas negras
+estadísticas.
+
+\subsection{A2.1 Fórmula aditiva y criterios de
+activación}\label{a2.1-fuxf3rmula-aditiva-y-criterios-de-activaciuxf3n}
+
+Para toda entidad turística válida (no descartada como marcador erróneo ni solape urbano), la
+puntuación es la suma de las alertas activas, acotada en un máximo de \texttt{100} puntos:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Alerta / Factor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Peso
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Regla determinista de activación
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Fundamento normativo / territorial
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Ubicación en ENP (\texttt{flag\_in\_enp\_core})} & \textbf{+25} \emph{(o +10)} &
+\texttt{+25} si el inmueble se halla estrictamente dentro del ENP
+(\texttt{dist\_enp\_m\ =\ 0,0\ m}); \texttt{+10} si se ubica en la franja perimetral de
+\texttt{0–50\ m} en Suelo Rústico (\texttt{SR*}) & Protección reforzada en Espacios Naturales
+Protegidos (\emph{Ley 12/1994} y \emph{Ley 4/2017}) \\
+\textbf{Alojamiento no registrado (\texttt{flag\_shadow\_vv})} & \textbf{+25} & Anuncio activo
+en Google Maps / portales OTA sin ninguna Vivienda Vacacional inscrita compatible en un radio
+de \texttt{110\ m} & Posible explotación turística clandestina sin declaración responsable
+(\emph{Decreto 113/2015}) \\
+\textbf{Disfraz agrario (\texttt{flag\_agri\_disguise})} & \textbf{+20} & Edificación
+clasificada como \texttt{2\_agriculture} o \texttt{Agrario} que alberga uso turístico o
+unidades \texttt{VIVIENDA} en el desglose fiscal (\texttt{lcons}) & Discrepancia grave entre
+uso agrario declarado y explotación residencial/turística \\
+\textbf{Construcción posterior a 1994 (\texttt{flag\_post\_1994})} & \textbf{+20} & Año de
+construcción en Catastro \texttt{\textgreater{}\ 1994} (edificio principal o de la misma
+parcela \texttt{\textless{}=\ 25\ m}) o ampliación no catastrada Fase 2
+\texttt{\textgreater{}=\ 25\ m²} & Obra ejecutada tras la declaración de la Red Canaria de
+EENNPP (\emph{Ley 12/1994}) \\
+\textbf{Construcción posterior a 2017 (\texttt{flag\_post\_2017})} & \textbf{+5} & Año de
+construcción \texttt{\textgreater{}\ 2017} & Obra reciente posterior a la \emph{Ley 4/2017} del
+Suelo de Canarias \\
+\textbf{Obra inacabada / estado exterior (\texttt{CONFIRMED\_UNFINISHED})} & \textbf{+15} &
+Confirmación visual directa (Street View / fotos del anuncio) de fábrica en bloque visto sin
+enfoscar, anexos precarios o acabados inacabados & Incompatibilidad potencial con habitabilidad
+(\emph{Decreto 117/2006}) y CEE (\emph{RD 390/2021}) \\
+\end{longtable}
+
+\emph{Nota sobre el Registro Oficial de CEE:} La verificación contra
+\texttt{rcee\_canarias.csv} (\texttt{has\_official\_cee}, \texttt{cee\_rating}) se adjunta como
+columna probatoria independiente junto al índice para distinguir con rigor entre evidencia
+física y situación documental.
+
+\subsection{A2.2 Reglas de depuración y degradación por Control de Calidad
+Visual}\label{a2.2-reglas-de-depuraciuxf3n-y-degradaciuxf3n-por-control-de-calidad-visual}
+
+Para evitar que errores de geocodificación o solapes de borde contaminen la lista prioritaria,
+se aplican dos degradaciones explícitas:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{suspected\_misplaced\_pin} \(\rightarrow\) \texttt{risk\_score\ =\ 15}:}
+  Asignado automáticamente si el marcador carece de edificio catastral en \texttt{35\ m}, de
+  detecciones Fase 2 en \texttt{40\ m} y de superficie construida (\texttt{0\ m²}), o tras
+  confirmación visual de parcela vacía / nave agrícola (\emph{Caldera del Rey}, ladera de
+  \emph{Montaña de Guaza}, camino agrícola de \emph{Erques}).
+\item
+  \textbf{\texttt{urban\_boundary\_overlap} \(\rightarrow\) \texttt{risk\_score\ =\ 10}:}
+  Asignado cuando el inmueble pertenece a un bloque urbano consolidado (\texttt{SUC} /
+  \texttt{SUSNO}) de Palm-Mar, Los Cristianos o Los Gigantes rozado por la geometría 1:25.000
+  del límite del ENP.
+\end{itemize}
+
+\subsection{A2.3 Ejemplos de cálculo
+verificados}\label{a2.3-ejemplos-de-cuxe1lculo-verificados}
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=0.86\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_risk_breakdown.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura A2.1: Composición aditiva de la puntuación de riesgo (0–100) en cinco fincas representativas identificadas por su Referencia Catastral y efecto de las reglas de depuración por control visual.}
+\end{minipage}
+\end{center}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Ref. Catastral y caso
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Desglose de puntos
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Puntuación final
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\rc{38006A00200020}} --- Casa Martin (Guaza) & Perímetro \texttt{SRPA-1}
+(\texttt{+10}) + \texttt{SHADOW\_VV} (\texttt{+25}) + \texttt{AGRI\_DISGUISE} (\texttt{+20}) +
+\texttt{POST\_1994} (\texttt{+20}, 1995) + \texttt{CONFIRMED\_UNFINISHED} (\texttt{+15}) &
+\textbf{90} \\
+\textbf{\rc{38001A01100082}} --- Tenplata (Erques; VV en \rc{38001A01100096}) &
+Interior ENP (\texttt{+25}) + inscrito (\texttt{0}) + \texttt{AGRI\_DISGUISE} (\texttt{+20}) +
+\texttt{POST\_1994} (\texttt{+20}, 2002/2006) + \texttt{CONFIRMED\_UNFINISHED} (\texttt{+15}) &
+\textbf{80} \\
+\textbf{\rc{002400200CS31C}} --- Jardines de Ifonche (Infierno) & Perímetro \texttt{SRPN}
+(\texttt{+10}) + \texttt{SHADOW\_VV} (\texttt{+25}) + residencial 1900 (\texttt{0}) + acabado
+(\texttt{0}) & \textbf{35} \\
+\textbf{\rc{38001A00400461}} --- Villa del Sol (\emph{Caldera del Rey}, pin erróneo) &
+Descartado visualmente (invernaderos de platanera) \(\rightarrow\)
+\texttt{suspected\_misplaced\_pin} & \textbf{15} \\
+\textbf{\rc{2813701CS3021S}} --- Edificio Flamingo (\emph{Palm-Mar}, borde Guaza) & Bloque
+urbano \texttt{SUC} \(\rightarrow\) \texttt{urban\_boundary\_overlap} & \textbf{10} \\
+\end{longtable}

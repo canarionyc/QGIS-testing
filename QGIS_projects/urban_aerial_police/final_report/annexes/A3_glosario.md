@@ -15,7 +15,7 @@ Glosario alfabético en lenguaje claro de las siglas, formatos, organismos, cate
 | **DEM / MDT** | *Digital Elevation Model* (Modelo Digital del Terreno). Malla de altitudes del relieve utilizada para generar las vistas topográficas tridimensionales a escala real 1:1. |
 | **DINOv2** | Modelo de visión artificial auto-supervisado (Meta AI) usado en Fase 2 para reconocer patrones visuales de cubiertas edificadas sobre ortofotos aéreas. |
 | **EENNPP / ENP** | **Espacios Naturales Protegidos** de Canarias (Parques Nacionales, Naturales y Rurales, Reservas Naturales Integrales y Especiales, Monumentos Naturales, Paisajes Protegidos y Sitios de Interés Científico). |
-| **GEE** | **Google Earth Engine**. Plataforma en la nube para análisis satelital masivo empleada en el Capítulo 1 para medir la expansión rural → urbana de Tenerife (2017–2025). |
+| **GEE** | **Google Earth Engine**. Plataforma en la nube para análisis satelital masivo empleada en el Capítulo 1 para procesar la serie de radiancia nocturna NOAA VIIRS (2015–2025) en Tenerife. |
 | **GML** | *Geography Markup Language*. Formato XML estándar europeo usado por el Catastro INSPIRE para distribuir geometrías de parcelas y edificios. |
 | **GPKG** | **GeoPackage**. Formato moderno de archivo geoespacial basado en SQLite capaz de almacenar múltiples capas vectoriales (puntos, polígonos y atributos) en un único fichero para QGIS. |
 | **GRAFCAN** | **Cartográfica de Canarias, S.A.** Empresa pública del Gobierno de Canarias responsable de la ortofoto oficial (`12,5 cm/píxel`), el visor IDECanarias y el callejero. |
@@ -34,6 +34,7 @@ Glosario alfabético en lenguaje claro de las siglas, formatos, organismos, cate
 | **SIPU** | **Sistema de Información de Planeamiento Urbanístico de Canarias**. Repositorio oficial de planeamiento municipal homogeneizado distribuido a través de SITCAN. |
 | **SRAR / SRPA / SRPC / SRPI / SRPN / SRPP / SRPT** | Subcategorías de **Suelo Rústico (`SR*`)** en Canarias: **SRAR** (Asentamiento Rural), **SRPA** (Protección Agraria), **SRPC** (Protección Costera), **SRPI** (Protección de Infraestructuras), **SRPN** (Protección Natural), **SRPP** (Protección Paisajística) y **SRPT** (Protección Territorial). |
 | **SUC / SUNP / SUSNO** | Categorías de suelo no rústico: **SUC** (Suelo Urbano Consolidado), **SUNP** (Suelo Urbanizable No Programado) y **SUSNO** (Suelo Urbanizable Sectorizado No Ordenado). |
+| **VIIRS (DNB)** | *Visible Infrared Imaging Radiometer Suite — Day/Night Band* (NOAA). Sensor satelital de radiancia nocturna (~`460 m`) usado para medir la expansión urbana y turística activa evitando falsos positivos de invernaderos. |
 | **VLM** | *Vision-Language Model* (modelo multimodal visión-lenguaje, como Gemini) capaz de examinar imágenes aéreas y razonar en texto si una detección es una vivienda, un almacén o un falso positivo. |
 | **VRT** | *GDAL Virtual Raster*. Índice ligero que agrupa miles de teselas de ortofoto en un único mosaico virtual continuo sin duplicar archivos en disco. |
 | **VV** | **Vivienda Vacacional**. Vivienda particular cedida temporalmente con fines turísticos bajo el *Decreto 113/2015* de Canarias. |

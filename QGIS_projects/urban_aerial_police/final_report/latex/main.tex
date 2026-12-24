@@ -1,0 +1,20 @@
+% Master XeLaTeX document — editable and auditable directly in TeXstudio / VS Code
+% Partial builds toggle \includeonly{...} in _includeonly.tex (or via build_final_report.py --only ...)
+\documentclass[10pt,a4paper]{article}
+\input{../pandoc_preamble.tex}
+\IfFileExists{_includeonly.tex}{\input{_includeonly.tex}}{}
+
+\begin{document}
+\include{sections/00_cover}
+\include{sections/00_hallazgos}
+\include{sections/01_introduccion}
+\include{sections/02_metodologia}
+\include{sections/03_piloto_el_fraile}
+\include{sections/04_resultados}
+\include{sections/05_conclusiones}
+\include{sections/05b_personales}
+\include{sections/A1_alojamientos}
+\include{sections/A2_indice_riesgo}
+\include{sections/A3_glosario}
+\include{sections/A4_bibliografia}
+\end{document}

@@ -1,0 +1,76 @@
+% Auto-generated from chapters/02_metodologia_doble_flujo.md via Pandoc
+\section{Capítulo 2 --- Metodología de Doble Flujo (Directo e
+Inverso)}\label{capuxedtulo-2-metodologuxeda-de-doble-flujo-directo-e-inverso}
+
+La experiencia del piloto de \textbf{El Fraile (Arona)} demostró que el barrido aéreo clásico
+no detecta viviendas ya catastradas sin piscina, mientras que el rastreo turístico no detecta
+villas privadas no alquiladas. Por ello, el sistema fusiona \textbf{dos flujos complementarios}
+sobre el sistema de referencia oficial \texttt{EPSG:4083} (\texttt{REGCAN95\ /\ UTM\ 28N}),
+integrados en \textbf{PostgreSQL/PostGIS} y \textbf{QGIS Desktop}.
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=0.88\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_workflow_dual.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 2.1: Arquitectura completa de doble flujo integrando detección aérea (DINOv2 + SAM 2.1 + HSV + VLM), auditoría turística inversa (VV + no-VV + Google Maps Places), cruce oficial CEE (402.363 registros) y control de calidad visual.}
+\end{minipage}
+\end{center}
+
+\subsection{2.1 Arquitectura operativa de cada rama}\label{arquitectura-operativa-de-cada-rama}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Rama Directa (Fases 0, 0b, 2 y 3 --- del territorio a la anomalía física):} Parte de
+  la cartografía oficial de planeamiento municipal homogeneizado (\texttt{CLA.shp}, aplicando
+  en Arona el PGO de 1994 tras la anulación del PGO de 2011 por el TSJC en 2014) cruzada con
+  \textbf{Catastro INSPIRE} (\texttt{4.678} edificios en \texttt{SR*}, \texttt{1.579} de uso
+  agrario). En paralelo, la \textbf{Fase 0b} escanea piscinas en el espacio de color
+  \textbf{HSV} en un anillo de \texttt{25\ m} alrededor de edificaciones agrarias (\texttt{420}
+  sospechosos, \texttt{5} en EENNPP), mientras la \textbf{Fase 2} segmenta obra no catastrada
+  sobre la ortofoto oficial de GRAFCAN (\texttt{12,5\ cm/px}) mediante \textbf{DINOv2 + SAM
+  2.1} (\texttt{2.535} polígonos \texttt{strict\_p90}), auditados en EENNPP (\texttt{44}
+  detecciones) por \textbf{Gemini VLM} en Fase 3.
+\item
+  \textbf{Rama Inversa (Pasos 1 a 4 --- del mercado turístico al territorio y CEE):} Sustituye
+  los cruces imprecisos por radio desde un edificio por la atribución directa
+  \textbf{alojamiento \(\rightarrow\) parcela y planeamiento}. Cubre el \textbf{100 \%} de los
+  \texttt{18} EENNPP costeros más una franja de \texttt{50\ m} en Suelo Rústico mediante
+  \texttt{96} círculos deduplicados de \texttt{200\ m}, integra los registros oficiales
+  (\texttt{30.416} VV y \texttt{662} alojamientos no-VV) con \emph{Google Maps Places API
+  (New)}, enlaza exactamente con \texttt{CLA.shp} y Catastro OVC (\texttt{Consulta\_DNPRC} +
+  división horizontal \texttt{lrcdnp}), cruza con el \textbf{Registro Oficial de CEE de
+  Canarias} (\texttt{402.363} expedientes) y aplica \textbf{control visual obligatorio} sobre
+  ortofoto y pie de calle (\emph{Street View}).
+\end{itemize}
+
+\subsection{2.2 Parámetros de detección, filtrado y
+atribución}\label{paruxe1metros-de-detecciuxf3n-filtrado-y-atribuciuxf3n}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Umbrales de segmentación y prefiltrado determinista (Fase 2):} El mapa de
+  probabilidad de cubiertas de \texttt{DINOv2} se binariza en el percentil estricto
+  \texttt{p90} (\texttt{strict\_p90}) antes de delinear contornos con \texttt{SAM\ 2.1}. Sobre
+  las \texttt{2.535} detecciones totales del corredor costero, un prefiltro determinista separa
+  \textbf{\texttt{118} casos} ---\texttt{61} solapes/ampliaciones parciales sobre huellas
+  catastrales existentes y \texttt{57} láminas de piscina segmentadas de forma aislada---
+  dejando exactamente \textbf{\texttt{2.417} polígonos en cola VLM} (incluidos los \texttt{44}
+  ubicados en EENNPP). En Fase 3 se aplica la superficie útil mínima de \texttt{25\ m²}
+  (\emph{Decreto 117/2006}, Anexo I) como criterio orientativo junto al contexto de parcela en
+  tarjetas duales (\texttt{896×448\ px}).
+\item
+  \textbf{Detección de piscinas en suelo agrario (Fase 0b):} El filtro HSV aísla láminas azules
+  homogéneas (\texttt{\textgreater{}=\ 2,5\ m²}) aplicando criterios morfológicos de compacidad
+  y compresión para descartar sombras estrechas y reflejos dispersos; no obstante, las
+  \texttt{420} fincas señaladas a escala comarcal constituyen una lista de priorización que
+  requiere contraste visual individual frente a posibles lonas o balsas revestidas.
+\item
+  \textbf{Rejilla ENP y reglas de depuración inversa:} Los \texttt{96} círculos de
+  \texttt{200\ m} se centran exclusivamente sobre agrupaciones de edificaciones catastrales o
+  accesos rodados dentro de cada ENP (evitando consumo de cuota API sobre acantilados vacíos).
+  Para marcar un anuncio como sin registro (\texttt{flag\_shadow\_vv}) se exige ausencia de VV
+  inscrita compatible en \texttt{110\ m}; inversamente, todo marcador sin edificio catastral en
+  \texttt{35\ m} ni detección Fase 2 en \texttt{40\ m} se degrada automáticamente como posible
+  error de geocodificación (\texttt{suspected\_misplaced\_pin}, ver Anexo II).
+\end{itemize}

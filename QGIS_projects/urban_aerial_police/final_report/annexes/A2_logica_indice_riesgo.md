@@ -27,12 +27,12 @@ Para evitar que errores de geocodificación o solapes de borde contaminen la lis
 ## A2.3 Ejemplos de cálculo verificados
 
 ![Desglose del índice de riesgo en 5 casos tipo](../figures/fig_risk_breakdown.svg)
-*Figura A2.1: Composición aditiva de la puntuación de riesgo (0–100) en los cinco casos representativos y efecto de las reglas de depuración por control visual.*
+*Figura A2.1: Composición aditiva de la puntuación de riesgo (0–100) en cinco fincas representativas identificadas por su Referencia Catastral y efecto de las reglas de depuración por control visual.*
 
-| Caso verificado | Desglose de puntos | Puntuación final |
+| Ref. Catastral y caso | Desglose de puntos | Puntuación final |
 | :--- | :--- | ---: |
-| **Casa Martin** (`38006A00200020`, Guaza) | Perímetro `SRPA-1` (`+10`) + `SHADOW_VV` (`+25`) + `AGRI_DISGUISE` (`+20`) + `POST_1994` (`+20`, 1995) + `CONFIRMED_UNFINISHED` (`+15`) | **90** |
-| **Tenplata** (`38001A01100082` / `00096`, Erques) | Interior ENP (`+25`) + inscrito (`0`) + `AGRI_DISGUISE` (`+20`) + `POST_1994` (`+20`, 2002/2006) + `CONFIRMED_UNFINISHED` (`+15`) | **80** |
-| **Jardines de Ifonche** (`002400200CS31C`, Infierno) | Perímetro `SRPN` (`+10`) + `SHADOW_VV` (`+25`) + residencial 1900 (`0`) + acabado (`0`) | **35** |
-| **Villa del Sol** (*Caldera del Rey*, pin erróneo) | Descartado visualmente (invernaderos de platanera) → `suspected_misplaced_pin` | **15** |
-| **Edificio Flamingo** (*Palm-Mar*, borde Guaza) | Bloque urbano `SUC` → `urban_boundary_overlap` | **10** |
+| **`38006A00200020`** — Casa Martin (Guaza) | Perímetro `SRPA-1` (`+10`) + `SHADOW_VV` (`+25`) + `AGRI_DISGUISE` (`+20`) + `POST_1994` (`+20`, 1995) + `CONFIRMED_UNFINISHED` (`+15`) | **90** |
+| **`38001A01100082`** — Tenplata (Erques; VV en `38001A01100096`) | Interior ENP (`+25`) + inscrito (`0`) + `AGRI_DISGUISE` (`+20`) + `POST_1994` (`+20`, 2002/2006) + `CONFIRMED_UNFINISHED` (`+15`) | **80** |
+| **`002400200CS31C`** — Jardines de Ifonche (Infierno) | Perímetro `SRPN` (`+10`) + `SHADOW_VV` (`+25`) + residencial 1900 (`0`) + acabado (`0`) | **35** |
+| **`38001A00400461`** — Villa del Sol (*Caldera del Rey*, pin erróneo) | Descartado visualmente (invernaderos de platanera) → `suspected_misplaced_pin` | **15** |
+| **`2813701CS3021S`** — Edificio Flamingo (*Palm-Mar*, borde Guaza) | Bloque urbano `SUC` → `urban_boundary_overlap` | **10** |

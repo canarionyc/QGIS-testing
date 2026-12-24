@@ -1,0 +1,175 @@
+% Auto-generated from chapters/03_resultados_corredor_costero.md via Pandoc
+\section{Capítulo 4 --- Resultados Consolidados del Corredor
+Costero}\label{capuxedtulo-4-resultados-consolidados-del-corredor-costero}
+
+\subsection{4.1 Depuración visual, embudo ENP y separación por Registro Oficial de
+CEE}\label{depuraciuxf3n-visual-embudo-enp-y-separaciuxf3n-por-registro-oficial-de-cee}
+
+El barrido inverso integral de los \texttt{18} EENNPP del corredor (\texttt{96} círculos)
+confirmó que \textbf{\texttt{11} espacios naturales están completamente libres} de alojamientos
+turísticos. Sobre las \texttt{63} entidades halladas en los \texttt{7} ENP restantes, el
+control visual descartó \textbf{56 falsos positivos (\texttt{88,9\ \%})} ---\texttt{33} bloques
+urbanos en bordes \texttt{SUC/SUSNO} (Palm-Mar, Los Cristianos, Los Gigantes) y \texttt{23}
+pines mal geolocalizados (\emph{Caldera del Rey}, ladera virgen de \emph{Guaza})---, aislando
+\textbf{7 casos reales ENP/SR} sin ruido (\texttt{5} con alerta y \texttt{2} conformes).
+
+En paralelo, el \textbf{Flujo Directo} dentro de los EENNPP aportó dos vías complementarias: la
+Fase 0b aisló \texttt{5} fincas agrarias con piscina en EENNPP ---de las que se documentaron en
+dosier completo las \textbf{3 fincas con mayor superficie de vivienda oculta}
+(\rc{38001A00400128}, \rc{38001A00400123} y \rc{38001A01100074}, convergiendo
+\rc{38001A00400128} con el flujo inverso)---, mientras que la Fase 3 (Gemini VLM sobre
+\texttt{44} detecciones sin catastrar en EENNPP) clasificó \textbf{\texttt{8} viviendas},
+\texttt{17} almacenes y \texttt{19} falsos positivos; su hallazgo principal ---la ampliación no
+catastrada de \texttt{358\ m²} en Montaña de Guaza (\rc{38006A00200016})--- pasó a la tabla
+maestra, quedando las otras \texttt{7} detecciones (\texttt{24–325\ m²} en Montaña Roja, Guaza,
+Erques y Caldera del Rey) registradas en QGIS como cartera secundaria de inspección.
+
+Al cruzar las \textbf{11 parcelas verificadas} resultantes (las \texttt{8} fincas con alertas
+frente a \texttt{3} parcelas registradas: las \texttt{2} fincas conformes
+\rc{002000400CS21E} y \rc{38001A01100444}, más la parcela vecina
+\rc{38001A01100096} donde figura inscrita la VV de \emph{Tenplata}) contra los
+\texttt{166.869} CEE de Tenerife, \textbf{el 100 \% (\texttt{8/8}) de las fincas con alertas
+carecen de CEE}, frente al \textbf{100 \% (\texttt{3/3})} de las parcelas registradas, que sí
+poseen certificado vigente (\texttt{D}, \texttt{E}, \texttt{G}).
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=0.95\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_enp_funnel_cee.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 4.1: Izquierda — depuración visual de 63 entidades brutas en 18 EENNPP hasta 7 casos reales verificados. Derecha — separación perfecta en el Registro Autonómico: 8/8 fincas con alerta sin CEE frente a 3/3 parcelas registradas con CEE vigente (*002000400CS21E, 38001A01100444 y la parcela vecina 38001A01100096 vinculada a Tenplata).}
+\end{minipage}
+\end{center}
+
+\subsection{\texorpdfstring{4.2 Distribución municipal en Suelo Rústico (\texttt{12}
+municipios)}{4.2 Distribución municipal en Suelo Rústico (12 municipios)}}\label{distribuciuxf3n-municipal-en-suelo-ruxfastico-12-municipios}
+
+De las \textbf{\texttt{2.535} obras sin catastrar} (\texttt{strict\_p90}) detectadas en Fase 2
+a lo largo de los 12 municipios, \texttt{118} se resuelven en el prefiltro determinista
+(\texttt{61} ampliaciones/solapes sobre huellas catastrales y \texttt{57} láminas de piscina
+aisladas), quedando \textbf{\texttt{2.417} polígonos en cola VLM} cuya distribución municipal
+se compara a continuación con los \textbf{\texttt{420} edificios agrarios con piscina en
+\texttt{25\ m}}:
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=0.95\linewidth]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/final_report/figures/fig_municipality_sr_bars.pdf}\\[3pt]
+{\footnotesize\itshape\color{slatemuted} Figura 4.2: Distribución por municipio de los 2.417 candidatos Fase 2 en cola VLM (de 2.535 totales, izquierda) y los 420 edificios declarados como agrarios con piscina en 25 m (derecha) en el corredor costero Sur y Oeste.}
+\end{minipage}
+\end{center}
+
+\newpage
+
+\subsection{4.3 Tabla Maestra Unificada de los 10 Casos Verificados en
+EENNPP}\label{tabla-maestra-unificada-de-los-10-casos-verificados-en-eennpp}
+
+\begingroup\scriptsize\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.12}
+
+Cada expediente se indexa directamente por su \textbf{Referencia Catastral (\texttt{REFCAT})}
+como identificador único. Los casos destacados enlazan de vuelta a su fotografía en
+\textbf{Hallazgos Destacados} y a su dosier completo en el
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura}{portal
+web}. La columna \textbf{Riesgo} muestra la puntuación determinista \texttt{0–100} del Flujo
+Inverso (Anexo II):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 18\tabcolsep) * \real{0.1000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Ref. Catastral
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Flujo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+ENP / Suelo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Inmueble / Caso
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Año
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Turismo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+CEE
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Riesgo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Enlaces
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Hallazgo clave
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\rc{38001A00400128}} & \textbf{AMBOS} & Bco. Infierno \emph{(0 m, \texttt{SRPN})} &
+\textbf{Hacienda Lomo Cardón} & 1988 & Sin VV (Vrbo) & \textbf{NO} & \textbf{90} &
+\hyperlink{hl-38001A00400128}{\underline{Ficha}} ·
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/01_38001A00400128_Barranco_del_Infierno.pdf}{PDF}
+& Uso agrario con \texttt{636\ m²} vivienda + piscina \texttt{126\ m²} \\
+\textbf{\rc{38006A00200020}} & \textbf{INVERSO} & Mta. Guaza \emph{(37,8 m,
+\texttt{SRPA-1})} & \textbf{Casa Martin} & \textbf{1995} & Sin VV (Booking) & \textbf{NO} &
+\textbf{90} & \hyperlink{hl-38006A00200020}{\underline{Ficha}} ·
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/02_38006A00200020_Casa_Martin_Montana_de_Guaza.pdf}{PDF}
+& \texttt{675\ m²}, bloque visto sin revestir y escombros \\
+\textbf{\rc{38001A01100082}} & \textbf{INVERSO} & Bco. Erques \emph{(0 m, \texttt{SRPN})} &
+\textbf{Tenplata / Templata} & \textbf{2002} & VV \texttt{0003832} \emph{(en \texttt{00096})} &
+\textbf{NO} \emph{(\texttt{00096}: G)} & \textbf{80} &
+\hyperlink{hl-38001A01100082}{\underline{Ficha}} ·
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/01_38001A01100082_Tenplata_Barranco_de_Erques.pdf}{PDF}
+& Casa pos-1994 en agrario (\texttt{108\ m²}) + porche sin catastrar \\
+\textbf{\rc{38001A00400123}} & \textbf{DIRECTO} & Bco. Infierno \emph{(0 m, \texttt{SRPN})}
+& \textbf{Villa Diana} & 1987 & 5 VV en entorno \emph{(150 m)} & \textbf{NO} & --- &
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/02_38001A00400123_Barranco_del_Infierno.pdf}{PDF}
+& Uso agrario con \texttt{344\ m²} vivienda + piscina \texttt{46,5\ m²} \\
+\textbf{\rc{38006A00200016}} & \textbf{DIRECTO} & Mta. Guaza \emph{(0 m, \texttt{SRPN-1})}
+& \textbf{Ampliación Palm-Mar} & 1990 & Ninguno & \textbf{NO} & --- &
+\hyperlink{hl-38006A00200016}{\underline{Ficha}} ·
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/04_38006A00200016_Montana_de_Guaza.pdf}{PDF}
+& Núcleo \texttt{117\ m²} + \textbf{ala no catastrada \texttt{358\ m²}} \\
+\textbf{\rc{38001A01100074}} & \textbf{DIRECTO} & Bco. Erques \emph{(0 m, \texttt{SRPN})} &
+\textbf{Finca con piscina} & 1993 & Ninguno & \textbf{NO} & --- &
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/03_38001A01100074_Barranco_de_Erques.pdf}{PDF}
+& Uso agrario con \texttt{65\ m²} vivienda + piscina \texttt{12,9\ m²} \\
+\textbf{\rc{38017A00200083}} & \textbf{INVERSO} & Mta. Roja \emph{(0 m, \texttt{SRPN})} &
+\textbf{Camping Mta. Roja} & \textbf{2000} & Sin VV (Despegar) & \textbf{NO} & \textbf{90} &
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/Informe_Corredor_18_EENNPP.pdf}{Res.}
+& Ocio/hostel. \texttt{116\ m²} + bungalows y piscina en RNE \\
+\textbf{\rc{002400200CS31C}} & \textbf{INVERSO} & Bco. Infierno \emph{(8,7 m,
+\texttt{SRPN})} & \textbf{Jardines de Ifonche} & 1900 & 0 VV y 0 C. Rural & \textbf{NO} &
+\textbf{35} & \hyperlink{hl-002400200CS31C}{\underline{Ficha}} ·
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/Informe_Corredor_18_EENNPP.pdf}{Res.}
+& Habitaciones cueva boutique (\texttt{174\ m²}, web propia) \\
+\textbf{\rc{002000400CS21E}} & \textbf{INVERSO} & Bco. Erques \emph{(0 m, \texttt{SRPN})} &
+\textbf{G. Inmob. Elodiaz} & 1981 & VV \texttt{0095936} & \textbf{SÍ (E)} & \textbf{25} &
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/Informe_Corredor_18_EENNPP.pdf}{Res.}
+& Residencial 2 unidades (\texttt{328\ m²}), pre-1994, 2 CEE \\
+\textbf{\rc{38001A01100444}} & \textbf{INVERSO} & Bco. Erques \emph{(42,6 m,
+\texttt{SRPT-1})} & \textbf{VV \texttt{A-38-4-0009267}} & 1999 & VV \texttt{0009267} &
+\textbf{SÍ (D)} & \textbf{30} &
+\href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/Informe_Corredor_18_EENNPP.pdf}{Res.}
+& Residencia acabada (\texttt{274\ m²}) fuera de ENP; CEE vigente \\
+\end{longtable}
+
+\endgroup
+\vspace{4pt}
+\noindent
+\begin{minipage}[t]{0.488\linewidth}
+\begin{casecard}{riskmed}{\rcwhite{38001A00400123} \textperiodcentered\ Villa Diana — Bco. del Infierno}
+\includegraphics[width=\linewidth,height=3.8cm,keepaspectratio=false]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_44_reportajes/img/38001A00400123_streetview.jpg}\\[3pt]
+\sffamily\footnotesize
+Muro opaco y barrera de acceso (Street View mayo 2026) ocultando vivienda de 344~m\textsuperscript{2} y piscina de 46,5~m\textsuperscript{2} bajo etiqueta agraria (0 CEE). \href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/02_38001A00400123_Barranco_del_Infierno.pdf}{\underline{Ver PDF}}
+\end{casecard}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.488\linewidth}
+\begin{casecard}{tealaccent}{\rcwhite{38001A01100074} \textperiodcentered\ Finca con piscina — Bco. de Erques}
+\includegraphics[width=\linewidth,height=3.8cm,keepaspectratio=false]{C:/dev/QGIS-testing/QGIS_projects/urban_aerial_police/coastal_corridor/enp_44_reportajes/img/38001A01100074_vista_3d.jpg}\\[3pt]
+\sffamily\footnotesize
+Tres volúmenes residenciales y piscina (1993) enclavados entre invernaderos de platanera dentro del Paisaje Protegido (0 CEE oficiales). \href{https://structuredguy.github.io/Canary-Islands-Land-Classification/Tareas/Trabajo_Fin_Asignatura/casos/03_38001A01100074_Barranco_de_Erques.pdf}{\underline{Ver PDF}}
+\end{casecard}
+\end{minipage}

@@ -237,6 +237,7 @@ def copy_assets() -> None:
     shutil.copy2(GEE_ROOT / "tenerife_urban_expansion_2017_2025.png", ASSETS_DIR / "tenerife_urban_expansion_2017_2025.png")
     shutil.copy2(PROJECT_ROOT / "PoC_Arona_ElFraile_Catastro_SR.png", ASSETS_DIR / "PoC_Arona_ElFraile_Catastro_SR.png")
     shutil.copy2(REPORT_ROOT / "figures/fig_elfraile_pool_002200800CS30B.jpg", ASSETS_DIR / "fig_elfraile_pool_002200800CS30B.jpg")
+    shutil.copy2(REPORT_ROOT / "figures/fig_elfraile_reparcelacion.jpg", ASSETS_DIR / "fig_elfraile_reparcelacion.jpg")
     shutil.copy2(PROJECT_ROOT / "vlm_cards_ctx/det_0026.jpg", ASSETS_DIR / "elfraile_det_0026.jpg")
     shutil.copy2(PROJECT_ROOT / "vlm_cards_ctx/det_0093.jpg", ASSETS_DIR / "elfraile_det_0093.jpg")
 
@@ -264,11 +265,19 @@ def clean_chapter_for_web(md_path: Path) -> str:
 
 
 def build_gallery_html() -> str:
+    anchor_map = {
+        "38006A00200020": "hl-casamartin",
+        "38001A00400128": "hl-hacienda",
+        "38001A01100082": "hl-tenplata",
+        "38006A00200016": "hl-guaza",
+        "002400200CS31C": "hl-ifonche",
+    }
     cards = []
     for i, c in enumerate(CASE_GALLERY, start=1):
         cee_cls = "badge-ok" if c["cee_ok"] else "badge-no"
+        aid = f' id="{anchor_map[c["refcat"]]}"' if c["refcat"] in anchor_map else ""
         cards.append(
-            f'<div class="uap-card">'
+            f'<div class="uap-card"{aid}>'
             f'  <div class="uap-head {c["risk_cls"]}">'
             f'    <span>#{i} · {c["title"]}</span>'
             f'    <span class="uap-score">Riesgo {c["risk"]}</span>'
@@ -276,7 +285,6 @@ def build_gallery_html() -> str:
             f'  <img src="web_assets/{c["thumb_name"]}" alt="{c["title"]}" loading="lazy"/>'
             f'  <div class="uap-body">'
             f'    <div class="uap-badges">'
-            f'      <span class="badge-pipe">{c["pipeline"]}</span>'
             f'      <span class="{cee_cls}">{c["cee"]}</span>'
             f'      <span class="badge-cla">{c["cla"]}</span>'
             f'    </div>'
@@ -286,6 +294,25 @@ def build_gallery_html() -> str:
             f'      <a class="btn-pdf" href="{c["pdf"]}">Dosier PDF</a>'
             f'      <a class="btn-ge" href="{c["ge3d"]}" target="_blank" rel="noopener">Google Earth 3D</a>'
             f'    </div>'
+            f'  </div>'
+            f'</div>'
+        )
+    # Append the 3 El Fraile highlight cards with anchors (single property per card, no duplicate photos later)
+    fraile_extras = [
+        ("hl-alberca", "risk-30", "El Fraile · Piscina «alberca» orgánica", "fig_elfraile_pool_002200800CS30B.jpg", "SRPA-1", "002200800CS30B", "1997", "Piscina recreativa orgánica (20,3 m², floors=0) fusionada en Catastro con vivienda de 184 m² en Estrella del Sur."),
+        ("hl-reparcelacion", "risk-80", "Estrella del Sur · Parcelaciones informales", "fig_elfraile_reparcelacion.jpg", "SRPA-1", "38006A00400359 / 00358", "Indivisas", "Fincas rústicas de 4.846 a 16.146 m² divididas de facto con calles pavimentadas, chalets y piscinas sin segregación legal."),
+        ("hl-caravanas", "risk-85", "El Fraile · Parque de caravanas y bungalows", "elfraile_det_0026.jpg", "SRPA-1", "38006A00400280", "16.464 m²", "Asentamiento informal denso con 32 viviendas/bungalows sin catastrar (4.150,1 m²) ausente de Catastro."),
+    ]
+    for fid, rcls, title, imgf, cla, refc, yr, desc in fraile_extras:
+        cards.append(
+            f'<div class="uap-card" id="{fid}">'
+            f'  <div class="uap-head {rcls}"><span>{title}</span><span class="uap-score">El Fraile</span></div>'
+            f'  <img src="web_assets/{imgf}" alt="{title}" loading="lazy"/>'
+            f'  <div class="uap-body">'
+            f'    <div class="uap-badges"><span class="badge-cla">{cla}</span></div>'
+            f'    <div class="uap-meta"><strong>El Fraile</strong> · Arona<br/>Ref. <code>{refc}</code> · <strong>{yr}</strong></div>'
+            f'    <p>{desc}</p>'
+            f'    <div class="uap-links"><a class="btn-pdf" href="map.html">Ver en Mapa Interactivo</a></div>'
             f'  </div>'
             f'</div>'
         )
@@ -331,14 +358,7 @@ def main() -> int:
 
     ch1 = clean_chapter_for_web(REPORT_ROOT / "chapters/01_introduccion_presion_territorial.md")
     ch2 = clean_chapter_for_web(REPORT_ROOT / "chapters/02_metodologia_doble_flujo.md")
-    ch2b = clean_chapter_for_web(REPORT_ROOT / "chapters/02b_piloto_el_fraile.md")
-    ch2b += (
-        '\n\n<div class="uap-grid">'
-        '<div class="uap-card"><div class="uap-head risk-30">Piscina «alberca» (002200800CS30B)</div><img src="web_assets/fig_elfraile_pool_002200800CS30B.jpg" alt="Piscina 002200800CS30B"/><div class="uap-body"><p>Piscina orgánica/riñón de 20,3 m² (<code>floors = 0</code>) codificada dentro de un edificio residencial en Estrella del Sur.</p></div></div>'
-        '<div class="uap-card"><div class="uap-head risk-80">Parque caravanas/bungalows (38006A00400280)</div><img src="web_assets/elfraile_det_0026.jpg" alt="Parque caravanas ID 26"/><div class="uap-body"><p>32 viviendas/bungalows sin catastrar (4.150 m²) recuperados al dividir clústeres &gt; 1.500 m².</p></div></div>'
-        '<div class="uap-card"><div class="uap-head risk-35">Cubierta verde + piscina 3 m (ID 93)</div><img src="web_assets/elfraile_det_0093.jpg" alt="Cubierta verde ID 93"/><div class="uap-body"><p>Cubierta plana verde (254 m²) + piscina de 5,6 m²: separación estadística 4,5× entre vivienda y almacén.</p></div></div>'
-        '</div>'
-    )
+    ch2b = clean_chapter_for_web(REPORT_ROOT / "chapters/02b_piloto_el_fraile.md").replace("web_assets/det_0093.jpg", "web_assets/elfraile_det_0093.jpg")
     ch3 = clean_chapter_for_web(REPORT_ROOT / "chapters/03_resultados_corredor_costero.md")
     ch4 = clean_chapter_for_web(REPORT_ROOT / "chapters/04_conclusiones_y_recomendaciones.md")
     a1 = clean_chapter_for_web(REPORT_ROOT / "annexes/A1_clasificacion_alojamientos_y_estadisticas.md")
