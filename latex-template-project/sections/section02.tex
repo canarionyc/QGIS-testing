@@ -1,0 +1,67 @@
+% Activate PDF/UA-2 tagging for standalone LuaLaTeX builds of this section
+\ifdefined\directlua
+  \ifnum\outputmode=1
+    \makeatletter
+    \ifdefined\subfiles@documentclass\else
+      \DocumentMetadata{
+        lang = en,
+        pdfstandard = ua-2,
+        tagging = on,
+        tagging-setup = { math/setup = {mathml-SE} }
+      }
+    \fi
+    \makeatother
+  \fi
+\fi
+\documentclass[../master.tex]{subfiles}
+
+% Pull global cross-references from the last full master build when standalone
+\ifSubfilesClassLoaded{%
+  \externaldocument{../build/master}%
+}{}
+
+\begin{document}
+
+\chapter{Methods}
+\label{ch:methods}
+
+Following the structured authoring approach popularized by
+Lamport~\cite{lamport1994latex}, every chapter remains valid LaTeX on its own
+while reusing a single preamble and bibliography from the project root.
+
+This chapter builds on Chapter~\ref{ch:intro}, specifically the response curve
+in Figure~\ref{fig:diagram01} and the amplitude model in
+Equation~\eqref{eq:damped}. Taking the time derivative gives the instantaneous
+rate of change:
+\begin{align}
+  \dot{y}(t) &= -\zeta e^{-\zeta t}\sin(2\pi f t)
+                + 2\pi f e^{-\zeta t}\cos(2\pi f t) \nonumber \\
+             &= e^{-\zeta t}\bigl[2\pi f \cos(2\pi f t) - \zeta \sin(2\pi f t)\bigr].
+  \label{eq:damped-deriv}
+\end{align}
+
+Table~\ref{tab:targets} summarizes the configured output targets for this
+template.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Configured PDF and HTML5 build targets.}
+  \label{tab:targets}
+  \begin{tabular}{lll}
+    \toprule
+    Target & Engine & Primary Use \\
+    \midrule
+    Tagged PDF & LuaLaTeX & PDF/UA-2, MathML-SE, Acrobat Reflow \\
+    Standard PDF & XeLaTeX & Classic Unicode PDF builds \\
+    HTML5 (full) & make4ht & Cross-refs, biblatex, MathML web view \\
+    HTML5 (fast) & Pandoc & Single-file embedded responsive HTML5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% Print a local bibliography only during standalone section builds
+\ifSubfilesClassLoaded{%
+  \printbibliography%
+}{}
+
+\end{document}

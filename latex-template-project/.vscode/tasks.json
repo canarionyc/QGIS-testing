@@ -1,0 +1,129 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "LaTeX: Master + Current Section",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/build.ps1",
+                "only",
+                "${file}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "LaTeX: Full Master",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/build.ps1",
+                "pdf"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "LaTeX: Section 01",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section01.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 02",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section02.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 03",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section03.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 04",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section04.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 05",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section05.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 06",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section06.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 07",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section07.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 08",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section08.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 09",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section09.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 10",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section10.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 11",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section11.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        },
+        {
+            "label": "LaTeX: Section 12",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/build.ps1", "only", "sections/section12.tex"],
+            "presentation": { "reveal": "silent", "panel": "shared" }
+        }
+    ]
+}

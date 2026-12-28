@@ -1,0 +1,61 @@
+% Activate PDF/UA-2 tagging for standalone LuaLaTeX builds of this section
+\ifdefined\directlua
+  \ifnum\outputmode=1
+    \makeatletter
+    \ifdefined\subfiles@documentclass\else
+      \DocumentMetadata{
+        lang = en,
+        pdfstandard = ua-2,
+        tagging = on,
+        tagging-setup = { math/setup = {mathml-SE} }
+      }
+    \fi
+    \makeatother
+  \fi
+\fi
+\documentclass[../master.tex]{subfiles}
+
+% Pull global cross-references from the last full master build when standalone
+\ifSubfilesClassLoaded{%
+  \externaldocument{../build/master}%
+}{}
+
+\begin{document}
+
+\chapter{Introduction}
+\label{ch:intro}
+
+This template organizes large technical documents into independent chapters that
+compile either together via \texttt{master.tex} or individually for fast edits.
+It supports Tagged PDF/UA-2 (LuaLaTeX), XeLaTeX PDF, and responsive HTML5 output
+for mobile and desktop browsers. The foundational typesetting model originates
+from the work of Knuth~\cite{knuth1984texbook}.
+
+As an example of a shared vector asset, Figure~\ref{fig:diagram01} plots a
+damped harmonic oscillator response. Because the figure is included without a
+file extension, PDF builds select \texttt{diagram01.pdf} while HTML5 builds
+select \texttt{diagram01.svg}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{diagram01}
+  \caption{Damped harmonic response envelope and oscillation.}
+  \label{fig:diagram01}
+\end{figure}
+
+For a decay constant $\zeta = 0.35\,\mathrm{s}^{-1}$ and frequency
+$f = 0.75\,\mathrm{Hz}$, the instantaneous amplitude is modeled by
+\begin{equation}
+  y(t) = e^{-\zeta t} \sin(2\pi f t).
+  \label{eq:damped}
+\end{equation}
+
+The comparative build pipeline and parameter summary appear in
+Chapter~\ref{ch:methods}.
+
+% Print a local bibliography only during standalone section builds
+\ifSubfilesClassLoaded{%
+  \printbibliography%
+}{}
+
+\end{document}

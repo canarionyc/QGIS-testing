@@ -1,0 +1,33 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{preamble}[2026/12/25 Shared project preamble]
+
+% Engine detection so Unicode font setup runs only under LuaLaTeX/XeLaTeX PDF builds
+\usepackage{iftex}
+\ifdefined\HCode
+  % TeX4ht (make4ht): avoid LaTeX2e 2026 \partokencontext=2 infinite loop in tabular/maketitle
+  \ifdefined\partokencontext
+    \partokencontext=0
+  \fi
+\else
+  \ifTUTeX
+    \usepackage{fontspec}
+  \fi
+\fi
+
+% Core document packages compatible with LuaLaTeX tagging, XeLaTeX, make4ht, and Pandoc
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{csquotes}
+
+% Modern bibliography (BibLaTeX + Biber)
+\usepackage[backend=biber,style=numeric]{biblatex}
+
+% Cross-file references (skip under TeX4ht to avoid xrhyper-hooks/xr-hooks clash)
+\ifdefined\HCode\else
+  \usepackage{xr-hyper}
+\fi
+
+% Hyperlinks (load late in preamble)
+\usepackage{hyperref}

@@ -1,0 +1,64 @@
+{
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.latex.rootFile.doNotPrompt": true,
+    "latex-workshop.latex.tools": [
+        {
+            "name": "only-current-xelatex",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "only",
+                "%DOC_EXT%"
+            ]
+        },
+        {
+            "name": "full-main-xelatex",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "pdf"
+            ]
+        },
+        {
+            "name": "sync-md-to-tex",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "sync"
+            ]
+        }
+    ],
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "Main + Current Section (XeLaTeX)",
+            "tools": [
+                "only-current-xelatex"
+            ]
+        },
+        {
+            "name": "Full Report (XeLaTeX)",
+            "tools": [
+                "full-main-xelatex"
+            ]
+        },
+        {
+            "name": "Sync Markdown -> TeX + Current Section",
+            "tools": [
+                "sync-md-to-tex",
+                "only-current-xelatex"
+            ]
+        }
+    ]
+}

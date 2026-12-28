@@ -1,0 +1,141 @@
+{
+    "editor.formatOnSave": true,
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.latex.rootFile.doNotPrompt": true,
+    "latex-workshop.latex.rootFile.useSubFile": true,
+    "latex-workshop.latex.tools": [
+        {
+            "name": "only-current-lualatex",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "only",
+                "%DOC_EXT%"
+            ]
+        },
+        {
+            "name": "only-current-xelatex",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "only",
+                "%DOC_EXT%",
+                "-Engine",
+                "xelatex"
+            ]
+        },
+        {
+            "name": "full-master-lualatex",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "pdf"
+            ]
+        },
+        {
+            "name": "full-master-xelatex",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "xelatex"
+            ]
+        },
+        {
+            "name": "latexmk-lualatex",
+            "command": "latexmk",
+            "args": [
+                "-lualatex",
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "-outdir=%OUTDIR%",
+                "%DOC%"
+            ]
+        },
+        {
+            "name": "html5-make4ht",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "html"
+            ]
+        },
+        {
+            "name": "html5-pandoc",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "%WORKSPACE_FOLDER%/build.ps1",
+                "pandoc"
+            ]
+        }
+    ],
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "Master + Current Section (LuaLaTeX)",
+            "tools": [
+                "only-current-lualatex"
+            ]
+        },
+        {
+            "name": "Full Master (LuaLaTeX - Tagged PDF)",
+            "tools": [
+                "full-master-lualatex"
+            ]
+        },
+        {
+            "name": "Standalone Current File (LuaLaTeX)",
+            "tools": [
+                "latexmk-lualatex"
+            ]
+        },
+        {
+            "name": "Master + Current Section (XeLaTeX)",
+            "tools": [
+                "only-current-xelatex"
+            ]
+        },
+        {
+            "name": "Full Master (XeLaTeX)",
+            "tools": [
+                "full-master-xelatex"
+            ]
+        },
+        {
+            "name": "HTML5 (make4ht)",
+            "tools": [
+                "html5-make4ht"
+            ]
+        },
+        {
+            "name": "HTML5 (Pandoc)",
+            "tools": [
+                "html5-pandoc"
+            ]
+        }
+    ]
+}

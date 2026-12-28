@@ -1,0 +1,6 @@
+-- make4ht build file: run biber against the _work build dir and resolve TOC/refs/citations
+Make:add("biber_work", "biber --output-directory=html/make4ht/_work html/make4ht/_work/${input}")
+Make:htlatex {}
+Make:biber_work {}
+Make:htlatex {}
+Make:htlatex {}

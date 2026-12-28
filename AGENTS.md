@@ -93,3 +93,10 @@ The following OSGeo4W tools are available for terminal execution:
    - This prevents locking the QGIS desktop UI and avoids memory management issues with unparented Qt/SIP objects.
 3. **Data Preprocessing & Transformations**:
    - Use OSGeo4W CLI utilities (`ogr2ogr`, `gdalwarp`, `pdal`) directly when converting or projecting spatial datasets.
+
+---
+
+## 6. Workspace Glossary Maintenance
+
+- Maintain the shared workspace glossary at `c:\dev\QGIS-testing\glossary.md`.
+- Whenever new geospatial, remote-sensing, GIS, or urban-planning acronyms are introduced or used in a conversation, add them to `glossary.md` in alphabetical order (without duplicating existing entries) with their full expansion and a brief practical definition.

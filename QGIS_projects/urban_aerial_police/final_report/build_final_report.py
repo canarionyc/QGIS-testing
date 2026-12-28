@@ -110,7 +110,7 @@ def _idecan_url(lat: float, lon: float) -> str:
 def _size_opt(p: Path) -> str:
     name = p.name
     if "south_tenerife_viirs_2015_2025_map" in name:
-        return "height=20.8cm,keepaspectratio"
+        return "height=15.4cm,keepaspectratio"
     if "El_Fraile_reparcelacion" in name:
         return "height=10.0cm,keepaspectratio"
     if "fig_viirs_trend_es" in name:
@@ -406,8 +406,8 @@ Capa \emph{{Registro de la Propiedad}} (GRAFCAN): frente a las fincas individual
 \includegraphics[width=\linewidth,height=4.7cm,keepaspectratio=false]{{{img_cn}}}\\[4pt]
 \sffamily\footnotesize
 \textbf{{Arona (\texttt{{SRPT}}/\texttt{{SRPA-1}}, 1988) \textperiodcentered\ 65.709~m\textsuperscript{{2}} (Cl. Braulio Lorenzo)}}\\[2pt]
-Complejo reglado (5.867~m\textsuperscript{{2}} Deportivo/Hostelería + piscina en trébol al SO) cuya mitad este (\texttt{{SRPA-1}}) suma \textbf{{32 caravanas/bungalows sin catastrar}} (contorno rojo) y \textbf{{4 anuncios en Google Maps}} con \textbf{{0 VV}} y \textbf{{0 CEE}}.\\[2pt]
-\href{{{WEB_URL}/map.html?refcat=38006A00400280}}{{\underline{{Abrir en Leaflet}}}} \textperiodcentered\ \href{{{ide_cn}}}{{\underline{{Ver en IDECanarias}}}}
+Complejo reglado (5.867~m\textsuperscript{{2}} Deportivo/Hostelería + piscina en trébol al SO; \textbf{{0~m\textsuperscript{{2}} Vivienda}}) cuya mitad este (\texttt{{SRPA-1}}) suma \textbf{{32 caravanas/bungalows sin catastrar}} (contorno rojo) y \textbf{{4 anuncios en Google Maps}} con \textbf{{0 VV}} y \textbf{{0 CEE}}.\\[2pt]
+\href{{{WEB_URL}/map.html?refcat=38006A00400280}}{{\underline{{Leaflet}}}} \textperiodcentered\ \href{{{ide_cn}}}{{\underline{{IDECanarias}}}} \textperiodcentered\ \href{{https://sunwavetenerife.com/}}{{\underline{{SunWaveTenerife}}}} \textperiodcentered\ \href{{https://stays.dogfriendlyretreats.com/hotel/arona/casa-soleada-433887}}{{\underline{{Casa Soleada}}}}
 \end{{casecard}}
 \end{{minipage}}\hfill
 \begin{{minipage}}[t]{{0.488\linewidth}}

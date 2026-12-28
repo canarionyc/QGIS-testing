@@ -1,0 +1,60 @@
+% Activate PDF/UA-2 tagging only when compiled directly with LuaLaTeX in PDF mode
+% (skipped for XeLaTeX, make4ht DVI mode, subfiles child builds, and Pandoc).
+\ifdefined\directlua
+  \ifnum\outputmode=1
+    \makeatletter
+    \ifdefined\subfiles@documentclass\else
+      \DocumentMetadata{
+        lang = en,
+        pdfstandard = ua-2,
+        tagging = on,
+        tagging-setup = { math/setup = {mathml-SE} }
+      }
+    \fi
+    \makeatother
+  \fi
+\fi
+\documentclass[11pt,a4paper]{report}
+
+\usepackage{preamble} % Load preamble (including graphicx) BEFORE subfiles
+\usepackage{subfiles} % Automatically patches \graphicspath and provides \subfix
+
+% Optional single-section build (written transiently to build/only.tex by build.ps1,
+% skipped under TeX4ht so HTML5 builds always include all sections)
+\ifdefined\HCode\else
+  \IfFileExists{build/only.tex}{\input{build/only.tex}}{}
+  \ifdefined\OnlySection
+    \includeonly{\OnlySection}
+  \fi
+\fi
+
+% Shared asset paths (work from both master.tex and standalone sections/*.tex)
+\graphicspath{{figures/}}
+\addbibresource{\subfix{bib/references.bib}}
+
+% Document metadata
+\title{Modular Technical Document Template}
+\author{Author Name}
+\date{\today}
+
+\hypersetup{
+  pdftitle={Modular Technical Document Template},
+  pdfauthor={Author Name},
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+% Use \subfileinclude{...} so \includeonly works for master + single-section builds
+\subfileinclude{sections/section01}
+\subfileinclude{sections/section02}
+
+\printbibliography
+
+\end{document}

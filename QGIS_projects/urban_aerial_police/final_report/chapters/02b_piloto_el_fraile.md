@@ -29,7 +29,28 @@ Al superponer la capa oficial de **Registro de la Propiedad de GRAFCAN (`FincasR
 
 ## 3.3 Complejo `38006A00400280` (Camping Nauta) y validación VLM (`191` tarjetas)
 
-El mayor bloque de obra no cartografiada en El Fraile corresponde a la parcela **`38006A00400280`** (`65.709 m²`, *Cl. Braulio Lorenzo*, *Camping Nauta*). En Catastro OVC consta desde `1988` como complejo **`Deportivo / Ocio y Hostelería` (`5.867 m²`)** sobre su mitad oeste (`SRPT`), donde figuran la piscina en forma de trébol, pistas deportivas y edificio principal; sin embargo, su mitad este (`SRPA-1`) concentra decenas de caravanas estáticas y bungalows sin huella catastral individual. Al segmentar el bloque mediante máximos locales `5×5` se aislaron **`32` cubiertas no catastradas (`4.150,1 m²`)**, demostrando por qué las detecciones Fase 2 deben contrastarse siempre con Catastro OVC y ortofoto completa — [ver `38006A00400280` en Hallazgos](#hl-38006A00400280).
+El mayor bloque de obra no cartografiada en El Fraile corresponde a la parcela única **`38006A00400280`** (`65.709 m²`, *Cl. Braulio Lorenzo, Cañada Blanca, Arona*, *Camping Nauta*), que integra en una misma finca tanto el complejo deportivo-recreativo del cuadrante suroeste (`SRPT`, con la piscina en forma de trébol y las pistas deportivas) como el parque de caravanas y bungalows de la mitad norte y este (`SRPA-1`).
+
+En la consulta oficial a Catastro OVC (`Consulta_DNPRC`) la parcela figura desde **`1988`** como *"Parcela construida sin división horizontal"* con uso principal **`Deportivo`** y **`5.867 m²`** tributados repartidos en `11` unidades constructivas —y **`0 m²` de uso `VIVIENDA`**:
+
+| Uso catastral (`lcons` OVC) | Tipología declarada | Unidades | Superficie (`m²`) |
+| :--- | :--- | ---: | ---: |
+| **`DEPORTIVO`** | Deportes al aire libre (pistas `2.000 m²`, piscina en trébol `811 m²`, piscina infantil `111 m²`) | 3 | **2.922** |
+| **`AGRARIO`** | Obras de urbanización y jardinería | 1 | **1.705** |
+| **`ALMACEN`** | Anejos y locales en estructura (`120` + `4 × 155 m²`) | 5 | **740** |
+| **`OCIO HOSTEL.`** | Hostelería y restauración | 1 | **410** |
+| **`OFICINA`** | Oficinas / recepción | 1 | **90** |
+| **Total oficial Catastro OVC** | **Uso principal: `Deportivo` (`1988`) — `0 m²` `VIVIENDA`** | **11** | **5.867** |
+
+Sin embargo, al segmentar la mitad este (`SRPA-1`) mediante máximos locales `5×5` se aislaron **`32` cubiertas no catastradas (`4.150,1 m²`)** correspondientes a bungalows y caravanas estáticas, junto con **`4` anuncios activos de alquiler vacacional** detectados en Google Maps dentro de la propia parcela `38006A00400280` con **`0` VV** y **`0` CEE** — [ver `38006A00400280` en Hallazgos](#hl-38006A00400280):
+
+- **SunWaveTenerife** (`SRPA-1`, `0` VV, `0` CEE): [sunwavetenerife.com](https://sunwavetenerife.com/) · [Google Maps](https://maps.google.com/?cid=5458979114629843242)
+- **Casa Soleada** (`SRPT`, `0` VV, `0` CEE): [stays.dogfriendlyretreats.com/.../casa-soleada-433887](https://stays.dogfriendlyretreats.com/hotel/arona/casa-soleada-433887) · [BluePillow (Two-Bedroom House)](https://www.bluepillow.com/search/6398ec31c551970d3c748ae1) · [Google Maps](https://maps.google.com/?cid=2386390235524678870)
+- **Private Paradise on cozy Campsite, Jacuzzi, Netflix** (`SRPT`, `0` VV, `0` CEE): [Google Maps](https://maps.google.com/?cid=13189218539343941267)
+- *(Nota cartográfica: el marcador general de [campingnauta.es](https://campingnauta.es/) en Google Maps cae `28 m` al oeste, sobre la parcela colindante `38006A00300198`, registrada en Catastro como `12.365 m²` de `PASTOS` con `0 m²` construidos).*
+
+![Ortofoto anotada de la parcela 38006A00400280 Camping Nauta en El Fraile](../figures/fig_elfraile_camping_nauta_38006A00400280.jpg)
+*Figura 3.3: Parcela única `38006A00400280` (`65.709 m²`, contorno amarillo) en El Fraile (Arona). En el cuadrante suroeste (`SRPT`) se ubican la piscina en trébol (`811 m²`), pistas deportivas (`2.000 m²`) y edificio principal (`1988`); en la mitad este (`SRPA-1`), los contornos rojos muestran las `32` cubiertas de bungalows y caravanas estáticas no cartografiadas en Catastro.*
 
 | Métrica de validación en El Fraile (`191` detecciones `strict_p90`) | `vivienda` | `almacen_o_cobertizo` | `no_edificacion_fp` |
 | :--- | ---: | ---: | ---: |
@@ -39,7 +60,7 @@ El mayor bloque de obra no cartografiada en El Fraile corresponde a la parcela *
 En la comparativa sobre `N = 70` tarjetas duales (`896×448 px`, 6-shot), **`Gemini 3.5 Flash-Lite`** fue ~`15×` más rápido que **`Qwen2.5-VL-7B`** local en RTX 5070 (`74,3 s` frente a `~16 s/tarjeta`) y alcanzó **`10/10`** en el conjunto visual de control (`60,0 %` acuerdo 3 clases / `81,4 %` binario con el modelo local).
 
 ![Ejemplo técnico de tarjeta dual-view VLM para 38006A00400306 en El Fraile](../figures/fig_elfraile_vlm_card_38006A00400306.jpg)
-*Figura 3.3: Tarjeta dual-view (`CLOSE-UP` + `CONTEXT`) correspondiente a la parcela `38006A00400306` (`254 m²` detectados sobre `SRPA-1`): cubierta plana pintada de verde y piscina circular de `3 m` (`5,6 m²`), pista contextual clave que permite al modelo VLM distinguir viviendas rurales de almacenes agrícolas.*
+*Figura 3.4: Tarjeta dual-view (`CLOSE-UP` + `CONTEXT`) correspondiente a la parcela `38006A00400306` (`254 m²` detectados sobre `SRPA-1`): cubierta plana pintada de verde y piscina circular de `3 m` (`5,6 m²`), pista contextual clave que permite al modelo VLM distinguir viviendas rurales de almacenes agrícolas.*
 
 ## 3.4 Auditoría turística (VV oficiales y Google Maps) en El Fraile `SRPA-1`
 
